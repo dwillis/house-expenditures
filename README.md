@@ -138,6 +138,42 @@ Staffers are assigned a party based on their office:
 
 The House publishes quarterly CSV files at [house.gov](https://www.house.gov/the-house-explained/open-government/statement-of-disbursements). CSV data is available from Q1 2016 onward. The tool includes a hardcoded registry of all known download URLs (which are inconsistently formatted) with a scraper fallback for new quarters.
 
+## Anomaly detection
+
+`anomaly/run_anomaly.py` scans the enriched output for unusual spending, such as rare vendors, large one-off transactions, vendor concentration and election-year mail surges. It ranks the results into story leads. Findings are statistical flags to check against the detail records, not evidence of wrongdoing.
+
+### Report on a single quarter
+
+```bash
+uv run python anomaly/run_anomaly.py --quarter 2026Q3
+```
+
+This reports only findings and leads that involve 2026 Q3. It compares that quarter against the eight quarters before it, and ignores later quarters, so a past quarter's report doesn't change as new data arrives. Leads are ranked with that full history, so a pattern that began earlier still counts. Output goes to `anomaly_2026Q3_report.txt`, `anomaly_2026Q3_flagged.csv` and `anomaly_2026Q3_leads.csv`.
+
+To compare against a different window, add `--since`:
+
+```bash
+uv run python anomaly/run_anomaly.py --quarter 2026Q3 --since 2023Q1
+```
+
+### Report on a range of quarters
+
+```bash
+uv run python anomaly/run_anomaly.py --since 2024Q4
+```
+
+Without `--quarter`, findings for every loaded quarter are reported to `anomaly_report.txt`, `anomaly_flagged.csv` and `anomaly_leads.csv`.
+
+| Option | Description |
+|---|---|
+| `--quarter QUARTER` | Report only findings involving this quarter (e.g. `2026Q3`) |
+| `--since QUARTER` | Ignore quarters before this one |
+| `--max-leads N` | Number of ranked story leads (default: 50) |
+| `--all-offices` | Include committee and administrative offices (default: member offices only) |
+| `--report`, `--flagged-csv`, `--leads-csv` | Override output paths |
+
+Run `uv run python anomaly/run_anomaly.py --help` for detector threshold options.
+
 ## Development
 
 ```bash
