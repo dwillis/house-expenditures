@@ -5,6 +5,7 @@ Detect anomalous spending in House expenditure data.
 Usage:
     uv run python anomaly/run_anomaly.py
     uv run python anomaly/run_anomaly.py --since 2022Q1
+    uv run python anomaly/run_anomaly.py --quarter 2026Q3
     uv run python anomaly/run_anomaly.py --output-dir output/ --report report.txt
 """
 
@@ -19,6 +20,12 @@ sys.path.insert(0, str(Path(__file__).parent.parent))
 from anomaly import triage, vendors
 from anomaly.config import AnomalyConfig
 from anomaly.detectors import category, insider, negative, timing, transactions, vendor
+from anomaly.focus import (
+    DEFAULT_LOOKBACK_QUARTERS,
+    finding_involves_quarter,
+    parse_quarter,
+    shift_quarter,
+)
 from anomaly.loader import load_data
 from anomaly.report import build_report
 
@@ -35,10 +42,21 @@ def parse_args() -> argparse.Namespace:
         help="Only analyse quarters at or after this label, e.g. 2022Q1"
     )
     p.add_argument(
-        "--report", default="anomaly_report.txt", help="Path for text report output"
+        "--quarter", default=None, metavar="QUARTER",
+        help=(
+            "Report only findings involving this quarter, e.g. 2026Q3. Later quarters "
+            f"are ignored; unless --since is given, the {DEFAULT_LOOKBACK_QUARTERS} "
+            "quarters before it are loaded for comparison. Output files default to "
+            "anomaly_<QUARTER>_*.csv/txt."
+        ),
     )
     p.add_argument(
-        "--flagged-csv", default="anomaly_flagged.csv", help="Path for flagged findings CSV"
+        "--report", default=None,
+        help="Path for text report output (default: anomaly_report.txt)",
+    )
+    p.add_argument(
+        "--flagged-csv", default=None,
+        help="Path for flagged findings CSV (default: anomaly_flagged.csv)",
     )
     p.add_argument(
         "--all-offices", action="store_true",
@@ -56,9 +74,25 @@ def parse_args() -> argparse.Namespace:
         help="Number of ranked story leads to include in the report"
     )
     p.add_argument(
-        "--leads-csv", default="anomaly_leads.csv", help="Path for ranked story leads CSV"
+        "--leads-csv", default=None,
+        help="Path for ranked story leads CSV (default: anomaly_leads.csv)",
     )
-    return p.parse_args()
+    args = p.parse_args()
+
+    prefix = "anomaly"
+    if args.quarter:
+        try:
+            year, q = parse_quarter(args.quarter)
+        except ValueError as exc:
+            p.error(str(exc))
+        args.quarter = f"{year}Q{q}"
+        if args.since is None:
+            args.since = shift_quarter(args.quarter, -DEFAULT_LOOKBACK_QUARTERS)
+        prefix = f"anomaly_{args.quarter}"
+    args.report = args.report or f"{prefix}_report.txt"
+    args.flagged_csv = args.flagged_csv or f"{prefix}_flagged.csv"
+    args.leads_csv = args.leads_csv or f"{prefix}_leads.csv"
+    return args
 
 
 def _step(label: str) -> None:
@@ -71,6 +105,7 @@ def main() -> None:
     config = AnomalyConfig(
         output_dir=Path(args.output_dir),
         since_quarter=args.since,
+        focus_quarter=args.quarter,
         member_only=not args.all_offices,
         report_path=Path(args.report),
         flagged_csv_path=Path(args.flagged_csv),
@@ -91,6 +126,10 @@ def main() -> None:
 
     if detail_df.empty:
         print("No detail data found — check --output-dir and --since.")
+        sys.exit(1)
+
+    if args.quarter and not (detail_df["quarter_label"] == args.quarter).any():
+        print(f"No detail data for {args.quarter} in {args.output_dir}.")
         sys.exit(1)
 
     # Data-driven institutional vendor set (ubiquitous vendors are not stories)
@@ -181,6 +220,12 @@ def main() -> None:
     _step("Triaging findings into story leads")
     leads = triage.build_leads(all_findings, config)
     print(f"  {len(leads)} leads")
+
+    if args.quarter:
+        _step(f"Keeping findings that involve {args.quarter}")
+        total = len(all_findings)
+        all_findings = [f for f in all_findings if finding_involves_quarter(f, args.quarter)]
+        print(f"  {len(all_findings)} of {total} findings")
 
     _step("Writing outputs")
     build_report(all_findings, config, leads)

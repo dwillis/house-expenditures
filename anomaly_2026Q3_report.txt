@@ -1,0 +1,4573 @@
+========================================================================
+HOUSE EXPENDITURE ANOMALY REPORT
+Generated: 2026-12-09 10:37
+Quarter: 2026Q3 (findings involving this quarter only)
+Compared against: 2024Q3 – 2026Q3
+========================================================================
+
+SUMMARY
+------------------------------------------------------------------------
+Detector                                            HIGH   MED   LOW   TOTAL
+------------------------------------------------------------------------
+A. Office negative AP rate                             4    18     0      22
+B. Cross-quarter negative vendor pattern               2    18     0      20
+D. Rare category dominance                            34     2     0      36
+E. Rare vendor                                       601   682     0    1283
+F. Vendor concentration                                1     0    14      15
+G. New expensive vendor                                7    27     0      34
+H. Large single transaction                           15    11     0      26
+I. Round number clustering                             0     4     1       5
+J. Wash transaction pair                               2    50     0      52
+K. Transaction velocity outlier                        1     3     0       4
+L. Member-name vendor match                            2     0     0       2
+M. Person-shaped payee                                56    65     0     121
+N. Pre-election communications surge                 150    69     0     219
+------------------------------------------------------------------------
+TOTAL                                                875   949    15    1839
+
+
+========================================================================
+STORY LEADS — top 50 by newsworthiness score
+========================================================================
+
+#1 [score 19.0] Jared Moskowitz: $180,568 (2025Q1–2026Q3) — unusually high refund/reversal rate; rare spending category dominates; pre-election communications surge; year-end budget-exhaustion spree
+    [HIGH] A. Office negative AP rate — 2025Q4
+      Negative AP rate 9.9% (z=5.2, peer median 1.1%)
+    [MEDIUM] A. Office negative AP rate — 2025Q2
+      Negative AP rate 7.9% (z=4.8, peer median 1.0%)
+    [MEDIUM] A. Office negative AP rate — 2025Q1
+      Negative AP rate 5.9% (z=3.7, peer median 0.9%)
+    [MEDIUM] A. Office negative AP rate — 2026Q1
+      Negative AP rate 6.6% (z=3.1, peer median 1.2%)
+    [MEDIUM] A. Office negative AP rate — 2026Q2
+      Negative AP rate 8.3% (z=4.8, peer median 1.2%)
+    [HIGH] D. Rare category dominance — 2026Q3
+      FRANKED MAIL is 40.5% of non-personnel QTD spend [ELECTION YEAR — franked mail prohibited near election day]
+    [MEDIUM] N. Pre-election communications surge — 2026Q2–Q3
+      Election-year mail/printing spend $180,568 in 2026 Q2–Q3, 3.4× own off-year Q2+Q3 mean of $53,161
+    [MEDIUM] P. Year-end budget exhaustion — 2025Q4
+      Q4 equipment/supplies spend $24,570 is 2.6× own Q1–Q3 average $9,295
+
+#2 [score 16.6] Jake Auchincloss: $178,424 (2024Q2–Q3–2026Q3) — rare spending category dominates; pre-election communications surge; year-end budget-exhaustion spree
+    [HIGH] D. Rare category dominance — 2024Q3
+      FRANKED MAIL is 31.3% of non-personnel QTD spend [ELECTION YEAR — franked mail prohibited near election day]
+    [HIGH] D. Rare category dominance — 2026Q3
+      FRANKED MAIL is 34.9% of non-personnel QTD spend [ELECTION YEAR — franked mail prohibited near election day]
+    [MEDIUM] N. Pre-election communications surge — 2026Q2–Q3
+      Election-year mail/printing spend $178,424 in 2026 Q2–Q3, 3.2× own off-year Q2+Q3 mean of $56,241
+    [MEDIUM] N. Pre-election communications surge — 2024Q2–Q3
+      Election-year mail/printing spend $121,935 in 2024 Q2–Q3, 2.2× own off-year Q2+Q3 mean of $56,241
+    [MEDIUM] P. Year-end budget exhaustion — 2025Q4
+      Q4 equipment/supplies spend $24,217 is 3.0× own Q1–Q3 average $8,066
+
+#3 [score 16.5] Kevin Kiley: $879,798 to POLLING AMERICA COMMUNICATIONS (2024Q3–2026Q3) — vendor used by almost no other offices; vendor dominates the office's spending; outsized single transaction
+    [MEDIUM] E. Rare vendor
+      Paid POLLING AMERICA COMMUNICATIONS $879,798 — vendor used by only 2 office(s) total
+    [LOW] F. Vendor concentration — 2026Q3
+      POLLING AMERICA COMMUNICATIONS received 86.7% of non-personnel spend ($299,399 of $345,180)
+    [LOW] F. Vendor concentration — 2024Q4
+      POLLING AMERICA COMMUNICATIONS received 76.0% of non-personnel spend ($199,470 of $262,380)
+    [HIGH] H. Large single transaction — 2026Q3
+      $224,950.00 in PRINTING AND REPRODUCTION (z=14.0, category median $36,562.43)
+
+#4 [score 16.0] Lance Gooden: $387,148 to VISIBLE DIALOGUE (2024Q3–2026Q3) — vendor used by almost no other offices; vendor dominates the office's spending; outsized single transaction
+    [HIGH] E. Rare vendor
+      Paid VISIBLE DIALOGUE $387,148 — vendor used by only 1 office(s) total
+    [LOW] F. Vendor concentration — 2026Q3
+      VISIBLE DIALOGUE received 72.9% of non-personnel spend ($130,430 of $179,005)
+    [HIGH] H. Large single transaction — 2026Q3
+      $130,429.59 in PRINTING AND REPRODUCTION (z=7.0, category median $36,562.43)
+    [HIGH] H. Large single transaction — 2026Q1
+      $113,429.59 in PRINTING AND REPRODUCTION (z=5.7, category median $36,562.43)
+
+#5 [score 16.0] Laurel M. Lee: $118,473 (2024Q3–2026Q3) — rare spending category dominates; pre-election communications surge; year-end budget-exhaustion spree
+    [HIGH] D. Rare category dominance — 2024Q3
+      FRANKED MAIL is 43.6% of non-personnel QTD spend [ELECTION YEAR — franked mail prohibited near election day]
+    [HIGH] D. Rare category dominance — 2026Q3
+      FRANKED MAIL is 32.1% of non-personnel QTD spend [ELECTION YEAR — franked mail prohibited near election day]
+    [MEDIUM] N. Pre-election communications surge — 2026Q2–Q3
+      Election-year mail/printing spend $118,473 in 2026 Q2–Q3, 2.2× own off-year Q2+Q3 mean of $53,009
+    [MEDIUM] P. Year-end budget exhaustion — 2025Q4
+      Q4 equipment/supplies spend $37,154 is 3.1× own Q1–Q3 average $11,927
+
+#6 [score 15.9] Dina Titus: $744,907 to THE STRATEGY DIVISION (2024Q3–2026Q3) — vendor used by almost no other offices; vendor dominates the office's spending; outsized single transaction
+    [HIGH] E. Rare vendor
+      Paid THE STRATEGY DIVISION $744,907 — vendor used by only 1 office(s) total
+    [LOW] F. Vendor concentration — 2024Q3
+      THE STRATEGY DIVISION received 81.7% of non-personnel spend ($280,000 of $342,888)
+    [HIGH] H. Large single transaction — 2026Q3
+      $144,212.00 in PRINTING AND REPRODUCTION (z=8.0, category median $36,562.43)
+    [HIGH] H. Large single transaction — 2024Q3
+      $127,894.40 in PRINTING AND REPRODUCTION (z=6.8, category median $36,562.43)
+    [HIGH] H. Large single transaction — 2026Q3
+      $120,709.00 in PRINTING AND REPRODUCTION (z=6.2, category median $36,562.43)
+    [MEDIUM] H. Large single transaction — 2025Q4
+      $102,334.71 in PRINTING AND REPRODUCTION (z=4.9, category median $36,562.43)
+    [MEDIUM] H. Large single transaction — 2026Q1
+      $97,651.77 in PRINTING AND REPRODUCTION (z=4.5, category median $36,562.43)
+
+#7 [score 15.8] Anna Paulina Luna: $398,372 (2025Q3–2026Q3) — unusually high refund/reversal rate; rare spending category dominates; pre-election communications surge
+    [HIGH] A. Office negative AP rate — 2026Q3
+      Negative AP rate 15.6% (z=9.1, peer median 1.1%)
+    [MEDIUM] D. Rare category dominance — 2025Q3
+      FRANKED MAIL is 35.4% of non-personnel QTD spend
+    [MEDIUM] D. Rare category dominance — 2025Q4
+      FRANKED MAIL is 39.9% of non-personnel QTD spend
+    [MEDIUM] D. Rare category dominance — 2026Q1
+      FRANKED MAIL is 57.8% of non-personnel QTD spend
+    [MEDIUM] D. Rare category dominance — 2026Q2
+      FRANKED MAIL is 33.1% of non-personnel QTD spend
+    [MEDIUM] N. Pre-election communications surge — 2026Q2–Q3
+      Election-year mail/printing spend $398,372 in 2026 Q2–Q3, 2.9× own off-year Q2+Q3 mean of $137,306
+
+#8 [score 15.7] Derrick Van Orden: $167,769 (2024Q2–Q3–2026Q3) — unusually high refund/reversal rate; rare spending category dominates; pre-election communications surge
+    [MEDIUM] A. Office negative AP rate — 2025Q4
+      Negative AP rate 6.6% (z=3.3, peer median 1.1%)
+    [MEDIUM] A. Office negative AP rate — 2026Q2
+      Negative AP rate 5.7% (z=3.0, peer median 1.2%)
+    [MEDIUM] A. Office negative AP rate — 2025Q1
+      Negative AP rate 5.4% (z=3.3, peer median 0.9%)
+    [HIGH] D. Rare category dominance — 2024Q3
+      FRANKED MAIL is 68.5% of non-personnel QTD spend [ELECTION YEAR — franked mail prohibited near election day]
+    [HIGH] D. Rare category dominance — 2026Q3
+      FRANKED MAIL is 82.5% of non-personnel QTD spend [ELECTION YEAR — franked mail prohibited near election day]
+    [HIGH] N. Pre-election communications surge — 2026Q2–Q3
+      Election-year mail/printing spend $167,769 in 2026 Q2–Q3, 10.0× own off-year Q2+Q3 mean of $16,735
+    [HIGH] N. Pre-election communications surge — 2024Q2–Q3
+      Election-year mail/printing spend $83,495 in 2024 Q2–Q3, 5.0× own off-year Q2+Q3 mean of $16,735
+
+#9 [score 15.7] Marie Gluesenkamp Perez: $210,522 (2024Q3–2026Q2–Q3) — rare spending category dominates; pre-election communications surge; year-end budget-exhaustion spree
+    [HIGH] D. Rare category dominance — 2024Q3
+      FRANKED MAIL is 37.1% of non-personnel QTD spend [ELECTION YEAR — franked mail prohibited near election day]
+    [MEDIUM] N. Pre-election communications surge — 2026Q2–Q3
+      Election-year mail/printing spend $210,522 in 2026 Q2–Q3, 3.6× own off-year Q2+Q3 mean of $58,442
+    [MEDIUM] P. Year-end budget exhaustion — 2025Q4
+      Q4 equipment/supplies spend $29,427 is 3.1× own Q1–Q3 average $9,638
+
+#10 [score 15.6] Michael Lawler: $342,906 (2024Q3–2026Q3) — unusually high refund/reversal rate; rare spending category dominates; pre-election communications surge
+    [MEDIUM] A. Office negative AP rate — 2025Q1
+      Negative AP rate 6.5% (z=4.1, peer median 0.9%)
+    [HIGH] D. Rare category dominance — 2024Q3
+      FRANKED MAIL is 30.3% of non-personnel QTD spend [ELECTION YEAR — franked mail prohibited near election day]
+    [HIGH] D. Rare category dominance — 2024Q4
+      FRANKED MAIL is 44.6% of non-personnel QTD spend [ELECTION YEAR — franked mail prohibited near election day]
+    [MEDIUM] D. Rare category dominance — 2025Q4
+      FRANKED MAIL is 38.1% of non-personnel QTD spend
+    [HIGH] D. Rare category dominance — 2026Q3
+      FRANKED MAIL is 51.0% of non-personnel QTD spend [ELECTION YEAR — franked mail prohibited near election day]
+    [MEDIUM] N. Pre-election communications surge — 2026Q2–Q3
+      Election-year mail/printing spend $342,906 in 2026 Q2–Q3, 2.3× own off-year Q2+Q3 mean of $147,030
+
+#11 [score 15.5] Lois Frankel: $196,703 (2024Q2–Q3–2026Q3) — unusually high refund/reversal rate; rare spending category dominates; pre-election communications surge
+    [HIGH] A. Office negative AP rate — 2026Q1
+      Negative AP rate 9.8% (z=5.0, peer median 1.2%)
+    [MEDIUM] A. Office negative AP rate — 2026Q2
+      Negative AP rate 7.9% (z=4.5, peer median 1.2%)
+    [MEDIUM] A. Office negative AP rate — 2025Q1
+      Negative AP rate 6.6% (z=4.2, peer median 0.9%)
+    [MEDIUM] A. Office negative AP rate — 2025Q3
+      Negative AP rate 7.8% (z=4.0, peer median 1.5%)
+    [HIGH] A. Office negative AP rate — 2025Q2
+      Negative AP rate 11.0% (z=6.9, peer median 1.0%)
+    [MEDIUM] A. Office negative AP rate — 2026Q3
+      Negative AP rate 6.5% (z=3.4, peer median 1.1%)
+    [HIGH] D. Rare category dominance — 2024Q3
+      FRANKED MAIL is 41.1% of non-personnel QTD spend [ELECTION YEAR — franked mail prohibited near election day]
+    [HIGH] D. Rare category dominance — 2026Q3
+      FRANKED MAIL is 51.9% of non-personnel QTD spend [ELECTION YEAR — franked mail prohibited near election day]
+    [HIGH] N. Pre-election communications surge — 2024Q2–Q3
+      Election-year mail/printing spend $196,703 in 2024 Q2–Q3, 54.3× own off-year Q2+Q3 mean of $3,624
+    [HIGH] N. Pre-election communications surge — 2026Q2–Q3
+      Election-year mail/printing spend $97,876 in 2026 Q2–Q3, 27.0× own off-year Q2+Q3 mean of $3,624
+
+#12 [score 15.5] Ron Estes: $132,859 (2024Q2–Q3–2026Q2–Q3) — unusually high refund/reversal rate; rare spending category dominates; pre-election communications surge
+    [MEDIUM] A. Office negative AP rate — 2024Q4
+      Negative AP rate 7.4% (z=4.5, peer median 1.6%)
+    [MEDIUM] A. Office negative AP rate — 2025Q1
+      Negative AP rate 5.2% (z=3.1, peer median 0.9%)
+    [HIGH] D. Rare category dominance — 2024Q3
+      FRANKED MAIL is 54.2% of non-personnel QTD spend [ELECTION YEAR — franked mail prohibited near election day]
+    [HIGH] N. Pre-election communications surge — 2024Q2–Q3
+      Election-year mail/printing spend $132,859 in 2024 Q2–Q3, 6.2× own off-year Q2+Q3 mean of $21,384
+    [MEDIUM] N. Pre-election communications surge — 2026Q2–Q3
+      Election-year mail/printing spend $62,290 in 2026 Q2–Q3, 2.9× own off-year Q2+Q3 mean of $21,384
+
+#13 [score 15.3] Susie Lee: $142,478 (2024Q2–Q3–2026Q2–Q3) — unusually high refund/reversal rate; rare spending category dominates; pre-election communications surge
+    [HIGH] A. Office negative AP rate — 2025Q3
+      Negative AP rate 12.5% (z=6.9, peer median 1.5%)
+    [MEDIUM] A. Office negative AP rate — 2025Q2
+      Negative AP rate 6.6% (z=3.9, peer median 1.0%)
+    [HIGH] D. Rare category dominance — 2024Q3
+      FRANKED MAIL is 38.7% of non-personnel QTD spend [ELECTION YEAR — franked mail prohibited near election day]
+    [HIGH] N. Pre-election communications surge — 2026Q2–Q3
+      Election-year mail/printing spend $142,478 in 2026 Q2–Q3, 6.3× own off-year Q2+Q3 mean of $22,469
+    [HIGH] N. Pre-election communications surge — 2024Q2–Q3
+      Election-year mail/printing spend $134,340 in 2024 Q2–Q3, 6.0× own off-year Q2+Q3 mean of $22,469
+
+#14 [score 15.3] Kevin Mullin: $145,513 (2024Q2–Q3–2026Q2–Q3) — unusually high refund/reversal rate; rare spending category dominates; pre-election communications surge
+    [MEDIUM] A. Office negative AP rate — 2025Q4
+      Negative AP rate 8.8% (z=4.6, peer median 1.1%)
+    [MEDIUM] A. Office negative AP rate — 2025Q2
+      Negative AP rate 7.1% (z=4.3, peer median 1.0%)
+    [MEDIUM] A. Office negative AP rate — 2026Q2
+      Negative AP rate 5.8% (z=3.1, peer median 1.2%)
+    [HIGH] A. Office negative AP rate — 2025Q3
+      Negative AP rate 9.6% (z=5.1, peer median 1.5%)
+    [HIGH] D. Rare category dominance — 2024Q3
+      FRANKED MAIL is 36.0% of non-personnel QTD spend [ELECTION YEAR — franked mail prohibited near election day]
+    [HIGH] N. Pre-election communications surge — 2024Q2–Q3
+      Election-year mail/printing spend $145,513 in 2024 Q2–Q3, 83.5× own off-year Q2+Q3 mean of $1,742
+    [HIGH] N. Pre-election communications surge — 2026Q2–Q3
+      Election-year mail/printing spend $55,115 in 2026 Q2–Q3, 31.6× own off-year Q2+Q3 mean of $1,742
+
+#15 [score 15.2] Al Green: $212,167 to BUFFALO SPEEDWAY (2024Q3–2026Q3) — vendor used by almost no other offices; near-exact offsetting transaction pair; payee appears to be an individual, not a firm
+    [HIGH] E. Rare vendor
+      Paid BUFFALO SPEEDWAY $212,167 — vendor used by only 1 office(s) total
+    [MEDIUM] J. Wash transaction pair
+      Near-exact offset pair with BUFFALO SPEEDWAY: +$5,076.57 and -$5,076.57, 0 days apart
+    [MEDIUM] M. Person-shaped payee
+      Paid $12,728 to BUFFALO SPEEDWAY (EQUIPMENT, OTHER SERVICES) — payee appears to be an individual, not a firm
+
+#16 [score 15.2] Carlos A. Gimenez: $203,764 to AM STRATEGIES (2024Q3–2026Q3) — vendor used by almost no other offices; near-exact offsetting transaction pair; payee appears to be an individual, not a firm
+    [MEDIUM] E. Rare vendor
+      Paid AM STRATEGIES $203,764 — vendor used by only 2 office(s) total
+    [MEDIUM] J. Wash transaction pair
+      Near-exact offset pair with AM STRATEGIES: +$33,500.00 and -$33,500.00, 0 days apart
+    [HIGH] M. Person-shaped payee
+      Paid $67,000 to AM STRATEGIES (OTHER SERVICES) — payee appears to be an individual, not a firm
+
+#17 [score 15.2] Steven Horsford: $111,596 (2024Q2–Q3–2026Q2–Q3) — unusually high refund/reversal rate; rare spending category dominates; pre-election communications surge
+    [MEDIUM] A. Office negative AP rate — 2025Q4
+      Negative AP rate 9.3% (z=4.9, peer median 1.1%)
+    [MEDIUM] A. Office negative AP rate — 2025Q1
+      Negative AP rate 6.7% (z=4.3, peer median 0.9%)
+    [MEDIUM] A. Office negative AP rate — 2025Q2
+      Negative AP rate 5.7% (z=3.3, peer median 1.0%)
+    [HIGH] D. Rare category dominance — 2024Q3
+      FRANKED MAIL is 32.9% of non-personnel QTD spend [ELECTION YEAR — franked mail prohibited near election day]
+    [HIGH] N. Pre-election communications surge — 2026Q2–Q3
+      Election-year mail/printing spend $111,596 in 2026 Q2–Q3, 45.9× own off-year Q2+Q3 mean of $2,429
+    [HIGH] N. Pre-election communications surge — 2024Q2–Q3
+      Election-year mail/printing spend $79,303 in 2024 Q2–Q3, 32.6× own off-year Q2+Q3 mean of $2,429
+
+#18 [score 15.2] Sheila Cherfilus-McCormick: $74,866 (2025Q1–2026Q2–Q3) — unusually high refund/reversal rate; rare spending category dominates; pre-election communications surge
+    [HIGH] A. Office negative AP rate — 2026Q1
+      Negative AP rate 13.0% (z=6.9, peer median 1.2%)
+    [MEDIUM] A. Office negative AP rate — 2025Q3
+      Negative AP rate 7.6% (z=3.8, peer median 1.5%)
+    [MEDIUM] A. Office negative AP rate — 2025Q2
+      Negative AP rate 6.2% (z=3.6, peer median 1.0%)
+    [MEDIUM] A. Office negative AP rate — 2026Q2
+      Negative AP rate 6.6% (z=3.6, peer median 1.2%)
+    [MEDIUM] D. Rare category dominance — 2025Q1
+      FRANKED MAIL is 47.3% of non-personnel QTD spend
+    [MEDIUM] N. Pre-election communications surge — 2026Q2–Q3
+      Election-year mail/printing spend $52,368 in 2026 Q2–Q3, 3.2× own off-year Q2+Q3 mean of $16,459
+
+#19 [score 15.1] Vicente Gonzalez: $293,258 (2024Q2–Q3–2026Q3) — unusually high refund/reversal rate; rare spending category dominates; pre-election communications surge
+    [MEDIUM] A. Office negative AP rate — 2026Q3
+      Negative AP rate 5.9% (z=3.0, peer median 1.1%)
+    [HIGH] D. Rare category dominance — 2024Q3
+      FRANKED MAIL is 31.9% of non-personnel QTD spend [ELECTION YEAR — franked mail prohibited near election day]
+    [HIGH] N. Pre-election communications surge — 2026Q2–Q3
+      Election-year mail/printing spend $293,258 in 2026 Q2–Q3, 28.2× own off-year Q2+Q3 mean of $10,384
+    [HIGH] N. Pre-election communications surge — 2024Q2–Q3
+      Election-year mail/printing spend $164,998 in 2024 Q2–Q3, 15.9× own off-year Q2+Q3 mean of $10,384
+
+#20 [score 15.0] John B. Larson: $165,202 (2024Q4–2026Q3) — unusually high refund/reversal rate; rare spending category dominates; pre-election communications surge
+    [HIGH] A. Office negative AP rate — 2026Q2
+      Negative AP rate 9.7% (z=5.7, peer median 1.2%)
+    [MEDIUM] A. Office negative AP rate — 2026Q3
+      Negative AP rate 7.1% (z=3.8, peer median 1.1%)
+    [HIGH] D. Rare category dominance — 2024Q4
+      FRANKED MAIL is 47.9% of non-personnel QTD spend [ELECTION YEAR — franked mail prohibited near election day]
+    [HIGH] N. Pre-election communications surge — 2026Q2–Q3
+      Election-year mail/printing spend $165,202 in 2026 Q2–Q3, 253.2× own off-year Q2+Q3 mean of $652
+
+#21 [score 15.0] John James: $209,104 (2024Q4–2026Q2–Q3) — unusually high refund/reversal rate; rare spending category dominates; pre-election communications surge
+    [MEDIUM] A. Office negative AP rate — 2024Q4
+      Negative AP rate 6.0% (z=3.4, peer median 1.6%)
+    [MEDIUM] A. Office negative AP rate — 2025Q1
+      Negative AP rate 5.7% (z=3.5, peer median 0.9%)
+    [MEDIUM] A. Office negative AP rate — 2025Q4
+      Negative AP rate 6.2% (z=3.0, peer median 1.1%)
+    [MEDIUM] D. Rare category dominance — 2025Q4
+      FRANKED MAIL is 37.8% of non-personnel QTD spend
+    [MEDIUM] N. Pre-election communications surge — 2026Q2–Q3
+      Election-year mail/printing spend $209,104 in 2026 Q2–Q3, 3.0× own off-year Q2+Q3 mean of $68,710
+
+#22 [score 14.8] Frank J. Mrvan: $126,257 (2024Q2–Q3–2026Q2–Q3) — unusually high refund/reversal rate; rare spending category dominates; pre-election communications surge
+    [MEDIUM] A. Office negative AP rate — 2025Q3
+      Negative AP rate 6.3% (z=3.0, peer median 1.5%)
+    [HIGH] D. Rare category dominance — 2024Q3
+      FRANKED MAIL is 44.3% of non-personnel QTD spend [ELECTION YEAR — franked mail prohibited near election day]
+    [HIGH] N. Pre-election communications surge — 2024Q2–Q3
+      Election-year mail/printing spend $126,257 in 2024 Q2–Q3, 27.8× own off-year Q2+Q3 mean of $4,540
+    [HIGH] N. Pre-election communications surge — 2026Q2–Q3
+      Election-year mail/printing spend $87,924 in 2026 Q2–Q3, 19.4× own off-year Q2+Q3 mean of $4,540
+
+#23 [score 14.8] Michael R. Turner: $46,137 (2024Q2–Q3–2026Q3) — unusually high refund/reversal rate; rare spending category dominates; pre-election communications surge
+    [MEDIUM] A. Office negative AP rate — 2025Q2
+      Negative AP rate 8.0% (z=4.9, peer median 1.0%)
+    [HIGH] A. Office negative AP rate — 2026Q2
+      Negative AP rate 12.4% (z=7.6, peer median 1.2%)
+    [MEDIUM] A. Office negative AP rate — 2026Q1
+      Negative AP rate 8.8% (z=4.4, peer median 1.2%)
+    [HIGH] A. Office negative AP rate — 2025Q4
+      Negative AP rate 12.1% (z=6.5, peer median 1.1%)
+    [MEDIUM] A. Office negative AP rate — 2026Q3
+      Negative AP rate 8.7% (z=4.8, peer median 1.1%)
+    [MEDIUM] A. Office negative AP rate — 2024Q3
+      Negative AP rate 6.6% (z=3.7, peer median 1.0%)
+    [MEDIUM] D. Rare category dominance — 2025Q1
+      FRANKED MAIL is 35.0% of non-personnel QTD spend
+    [HIGH] N. Pre-election communications surge — 2026Q2–Q3
+      Election-year mail/printing spend $41,508 in 2026 Q2–Q3, 6.6× own off-year Q2+Q3 mean of $6,277
+    [HIGH] N. Pre-election communications surge — 2024Q2–Q3
+      Election-year mail/printing spend $38,797 in 2024 Q2–Q3, 6.2× own off-year Q2+Q3 mean of $6,277
+
+#24 [score 14.7] Jack Bergman: $107,347 (2024Q2–Q3–2026Q2–Q3) — rare spending category dominates; unusually high transaction volume; pre-election communications surge
+    [HIGH] D. Rare category dominance — 2024Q3
+      FRANKED MAIL is 46.0% of non-personnel QTD spend [ELECTION YEAR — franked mail prohibited near election day]
+    [MEDIUM] K. Transaction velocity outlier — 2025Q3
+      370 AP transactions in 2025Q3 (z=3.6, peer median 159)
+    [HIGH] N. Pre-election communications surge — 2026Q2–Q3
+      Election-year mail/printing spend $107,347 in 2026 Q2–Q3, 4.8× own off-year Q2+Q3 mean of $22,244
+    [MEDIUM] N. Pre-election communications surge — 2024Q2–Q3
+      Election-year mail/printing spend $60,394 in 2024 Q2–Q3, 2.7× own off-year Q2+Q3 mean of $22,244
+
+#25 [score 14.6] Mark DeSaulnier: $55,381 to VICKI IRVING (2024Q3–2026Q3) — vendor used by almost no other offices; cluster of round-dollar payments; payee appears to be an individual, not a firm
+    [HIGH] E. Rare vendor
+      Paid VICKI IRVING $55,381 — vendor used by only 1 office(s) total
+    [MEDIUM] I. Round number clustering
+      6 round-dollar payments to VICKI IRVING, total $33,000
+    [HIGH] M. Person-shaped payee
+      Paid $55,183 to VICKI IRVING (EQUIPMENT, OTHER SERVICES) — payee appears to be an individual, not a firm
+
+#26 [score 14.4] Jennifer L. McClellan: $55,227 (2024Q2–Q3–2026Q2–Q3) — unusually high refund/reversal rate; rare spending category dominates; pre-election communications surge
+    [MEDIUM] A. Office negative AP rate — 2025Q1
+      Negative AP rate 6.1% (z=3.8, peer median 0.9%)
+    [HIGH] D. Rare category dominance — 2024Q3
+      FRANKED MAIL is 32.6% of non-personnel QTD spend [ELECTION YEAR — franked mail prohibited near election day]
+    [HIGH] N. Pre-election communications surge — 2026Q2–Q3
+      Election-year mail/printing spend $55,227 in 2026 Q2–Q3, 11.4× own off-year Q2+Q3 mean of $4,846
+    [HIGH] N. Pre-election communications surge — 2024Q2–Q3
+      Election-year mail/printing spend $28,058 in 2024 Q2–Q3, 5.8× own off-year Q2+Q3 mean of $4,846
+
+#27 [score 14.3] Mark DeSaulnier: $40,151 (2024Q2–Q3–2026Q2–Q3) — unusually high refund/reversal rate; rare spending category dominates; pre-election communications surge
+    [MEDIUM] A. Office negative AP rate — 2024Q4
+      Negative AP rate 7.8% (z=4.8, peer median 1.6%)
+    [MEDIUM] A. Office negative AP rate — 2025Q1
+      Negative AP rate 6.7% (z=4.3, peer median 0.9%)
+    [HIGH] D. Rare category dominance — 2024Q4
+      FRANKED MAIL is 43.0% of non-personnel QTD spend [ELECTION YEAR — franked mail prohibited near election day]
+    [HIGH] N. Pre-election communications surge — 2026Q2–Q3
+      Election-year mail/printing spend $25,531 in 2026 Q2–Q3, 4.4× own off-year Q2+Q3 mean of $5,793
+    [MEDIUM] N. Pre-election communications surge — 2024Q2–Q3
+      Election-year mail/printing spend $18,285 in 2024 Q2–Q3, 3.2× own off-year Q2+Q3 mean of $5,793
+
+#28 [score 14.2] Sharice Davids: $40,227 (2024Q2–Q3–2026Q2–Q3) — unusually high refund/reversal rate; rare spending category dominates; pre-election communications surge
+    [HIGH] A. Office negative AP rate — 2026Q2
+      Negative AP rate 9.2% (z=5.4, peer median 1.2%)
+    [MEDIUM] D. Rare category dominance — 2025Q4
+      FRANKED MAIL is 30.6% of non-personnel QTD spend
+    [HIGH] N. Pre-election communications surge — 2024Q2–Q3
+      Election-year mail/printing spend $40,227 in 2024 Q2–Q3, 6.4× own off-year Q2+Q3 mean of $6,243
+    [HIGH] N. Pre-election communications surge — 2026Q2–Q3
+      Election-year mail/printing spend $31,813 in 2026 Q2–Q3, 5.1× own off-year Q2+Q3 mean of $6,243
+
+#29 [score 14.0] James C. Moylan: $36,000 to JOHN G MAFNAS (2025Q4–2026Q3) — vendor used by almost no other offices; cluster of round-dollar payments; payee appears to be an individual, not a firm
+    [HIGH] E. Rare vendor
+      Paid JOHN G MAFNAS $36,000 — vendor used by only 1 office(s) total
+    [MEDIUM] I. Round number clustering
+      11 round-dollar payments to JOHN G MAFNAS, total $36,000
+    [HIGH] M. Person-shaped payee
+      Paid $36,000 to JOHN G MAFNAS (OTHER SERVICES) — payee appears to be an individual, not a firm
+
+#30 [score 13.8] Brad Sherman: $181,799 to SHERMAN OAKS PROFESSIONAL (2024Q3–2026Q3) — vendor used by almost no other offices; vendor name matches the member's surname
+    [HIGH] E. Rare vendor
+      Paid SHERMAN OAKS PROFESSIONAL $181,799 — vendor used by only 1 office(s) total
+    [HIGH] L. Member-name vendor match
+      Paid $181,799 to SHERMAN OAKS PROFESSIONAL — vendor name contains member surname 'SHERMAN'
+
+#31 [score 13.7] Young Kim: $456,833 (2024Q2–Q3–2026Q3) — rare spending category dominates; pre-election communications surge
+    [HIGH] D. Rare category dominance — 2024Q4
+      FRANKED MAIL is 49.8% of non-personnel QTD spend [ELECTION YEAR — franked mail prohibited near election day]
+    [MEDIUM] D. Rare category dominance — 2026Q2
+      FRANKED MAIL is 41.5% of non-personnel QTD spend
+    [HIGH] D. Rare category dominance — 2026Q3
+      FRANKED MAIL is 32.8% of non-personnel QTD spend [ELECTION YEAR — franked mail prohibited near election day]
+    [HIGH] N. Pre-election communications surge — 2026Q2–Q3
+      Election-year mail/printing spend $456,833 in 2026 Q2–Q3, 55.4× own off-year Q2+Q3 mean of $8,245
+    [HIGH] N. Pre-election communications surge — 2024Q2–Q3
+      Election-year mail/printing spend $254,693 in 2024 Q2–Q3, 30.9× own off-year Q2+Q3 mean of $8,245
+
+#32 [score 13.5] Thomas H. Kean, Jr.: $355,518 (2024Q2–Q3–2026Q3) — rare spending category dominates; pre-election communications surge
+    [HIGH] D. Rare category dominance — 2024Q3
+      FRANKED MAIL is 46.1% of non-personnel QTD spend [ELECTION YEAR — franked mail prohibited near election day]
+    [HIGH] D. Rare category dominance — 2024Q4
+      FRANKED MAIL is 43.6% of non-personnel QTD spend [ELECTION YEAR — franked mail prohibited near election day]
+    [MEDIUM] D. Rare category dominance — 2025Q4
+      FRANKED MAIL is 54.9% of non-personnel QTD spend
+    [HIGH] D. Rare category dominance — 2026Q3
+      FRANKED MAIL is 31.8% of non-personnel QTD spend [ELECTION YEAR — franked mail prohibited near election day]
+    [HIGH] N. Pre-election communications surge — 2026Q2–Q3
+      Election-year mail/printing spend $355,518 in 2026 Q2–Q3, 62.4× own off-year Q2+Q3 mean of $5,700
+    [HIGH] N. Pre-election communications surge — 2024Q2–Q3
+      Election-year mail/printing spend $353,763 in 2024 Q2–Q3, 62.1× own off-year Q2+Q3 mean of $5,700
+
+#33 [score 13.3] Craig A. Goldman: $290,095 (2025Q3–2026Q2–Q3) — rare spending category dominates; pre-election communications surge
+    [MEDIUM] D. Rare category dominance — 2025Q3
+      FRANKED MAIL is 32.6% of non-personnel QTD spend
+    [MEDIUM] D. Rare category dominance — 2025Q4
+      FRANKED MAIL is 38.8% of non-personnel QTD spend
+    [MEDIUM] D. Rare category dominance — 2026Q1
+      EQUIPMENT is 30.4% of non-personnel QTD spend
+    [MEDIUM] D. Rare category dominance — 2026Q2
+      FRANKED MAIL is 43.9% of non-personnel QTD spend
+    [MEDIUM] N. Pre-election communications surge — 2026Q2–Q3
+      Election-year mail/printing spend $290,095 in 2026 Q2–Q3, 2.2× own off-year Q2+Q3 mean of $129,093
+
+#34 [score 13.2] Christopher H. Smith: $167,390 (2024Q3–2026Q3) — rare spending category dominates; pre-election communications surge
+    [HIGH] D. Rare category dominance — 2024Q3
+      FRANKED MAIL is 43.8% of non-personnel QTD spend [ELECTION YEAR — franked mail prohibited near election day]
+    [HIGH] D. Rare category dominance — 2024Q4
+      FRANKED MAIL is 54.1% of non-personnel QTD spend [ELECTION YEAR — franked mail prohibited near election day]
+    [MEDIUM] D. Rare category dominance — 2025Q2
+      FRANKED MAIL is 50.8% of non-personnel QTD spend
+    [MEDIUM] D. Rare category dominance — 2026Q2
+      FRANKED MAIL is 65.8% of non-personnel QTD spend
+    [HIGH] D. Rare category dominance — 2026Q3
+      FRANKED MAIL is 50.4% of non-personnel QTD spend [ELECTION YEAR — franked mail prohibited near election day]
+    [MEDIUM] N. Pre-election communications surge — 2026Q2–Q3
+      Election-year mail/printing spend $167,390 in 2026 Q2–Q3, 2.3× own off-year Q2+Q3 mean of $72,267
+
+#35 [score 13.1] Darin LaHood: $9,868 (2024Q2–Q3–2026Q2–Q3) — unusually high refund/reversal rate; rare spending category dominates; pre-election communications surge
+    [MEDIUM] A. Office negative AP rate — 2024Q3
+      Negative AP rate 8.5% (z=5.0, peer median 1.0%)
+    [HIGH] D. Rare category dominance — 2024Q3
+      FRANKED MAIL is 33.6% of non-personnel QTD spend [ELECTION YEAR — franked mail prohibited near election day]
+    [MEDIUM] N. Pre-election communications surge — 2024Q2–Q3
+      Election-year mail/printing spend $9,868 in 2024 Q2–Q3, 3.3× own off-year Q2+Q3 mean of $2,991
+    [MEDIUM] N. Pre-election communications surge — 2026Q2–Q3
+      Election-year mail/printing spend $8,701 in 2026 Q2–Q3, 2.9× own off-year Q2+Q3 mean of $2,991
+
+#36 [score 13.1] Bryan Steil: $160,873 (2024Q2–Q3–2026Q3) — rare spending category dominates; pre-election communications surge
+    [HIGH] D. Rare category dominance — 2024Q3
+      FRANKED MAIL is 40.3% of non-personnel QTD spend [ELECTION YEAR — franked mail prohibited near election day]
+    [MEDIUM] D. Rare category dominance — 2025Q4
+      FRANKED MAIL is 35.4% of non-personnel QTD spend
+    [MEDIUM] D. Rare category dominance — 2026Q2
+      FRANKED MAIL is 37.7% of non-personnel QTD spend
+    [HIGH] D. Rare category dominance — 2026Q3
+      FRANKED MAIL is 37.7% of non-personnel QTD spend [ELECTION YEAR — franked mail prohibited near election day]
+    [HIGH] N. Pre-election communications surge — 2026Q2–Q3
+      Election-year mail/printing spend $160,873 in 2026 Q2–Q3, 5.1× own off-year Q2+Q3 mean of $31,397
+    [HIGH] N. Pre-election communications surge — 2024Q2–Q3
+      Election-year mail/printing spend $157,487 in 2024 Q2–Q3, 5.0× own off-year Q2+Q3 mean of $31,397
+
+#37 [score 12.9] Ed Case: $310,204 (2024Q4–2026Q2–Q3) — rare spending category dominates; pre-election communications surge
+    [HIGH] D. Rare category dominance — 2024Q4
+      FRANKED MAIL is 42.0% of non-personnel QTD spend [ELECTION YEAR — franked mail prohibited near election day]
+    [MEDIUM] D. Rare category dominance — 2025Q3
+      FRANKED MAIL is 36.2% of non-personnel QTD spend
+    [MEDIUM] D. Rare category dominance — 2026Q2
+      FRANKED MAIL is 34.0% of non-personnel QTD spend
+    [MEDIUM] N. Pre-election communications surge — 2026Q2–Q3
+      Election-year mail/printing spend $310,204 in 2026 Q2–Q3, 2.3× own off-year Q2+Q3 mean of $133,946
+
+#38 [score 12.9] Shri Thanedar: $1,012,554 (2025Q2–2026Q2–Q3) — rare spending category dominates; pre-election communications surge
+    [MEDIUM] D. Rare category dominance — 2025Q2
+      FRANKED MAIL is 38.8% of non-personnel QTD spend
+    [MEDIUM] D. Rare category dominance — 2026Q1
+      FRANKED MAIL is 35.3% of non-personnel QTD spend
+    [HIGH] N. Pre-election communications surge — 2026Q2–Q3
+      Election-year mail/printing spend $1,012,554 in 2026 Q2–Q3, 4.3× own off-year Q2+Q3 mean of $234,231
+
+#39 [score 12.7] Kweisi Mfume: $205,259 to 901 (2024Q3–2026Q3) — vendor used by almost no other offices; vendor dominates the office's spending
+    [HIGH] E. Rare vendor
+      Paid 901 $205,259 — vendor used by only 1 office(s) total
+    [LOW] F. Vendor concentration — 2024Q4
+      901 received 72.9% of non-personnel spend ($25,952 of $35,622)
+
+#40 [score 12.7] Ken Calvert: $209,765 (2024Q2–Q3–2026Q2–Q3) — rare spending category dominates; pre-election communications surge
+    [HIGH] D. Rare category dominance — 2024Q4
+      FRANKED MAIL is 38.5% of non-personnel QTD spend [ELECTION YEAR — franked mail prohibited near election day]
+    [MEDIUM] D. Rare category dominance — 2026Q2
+      FRANKED MAIL is 31.9% of non-personnel QTD spend
+    [HIGH] N. Pre-election communications surge — 2026Q2–Q3
+      Election-year mail/printing spend $209,765 in 2026 Q2–Q3, 4.3× own off-year Q2+Q3 mean of $49,218
+    [HIGH] N. Pre-election communications surge — 2024Q2–Q3
+      Election-year mail/printing spend $205,237 in 2024 Q2–Q3, 4.2× own off-year Q2+Q3 mean of $49,218
+
+#41 [score 12.7] Richard Hudson: $140,902 (2024Q2–Q3–2026Q3) — rare spending category dominates; pre-election communications surge
+    [HIGH] D. Rare category dominance — 2024Q3
+      FRANKED MAIL is 49.7% of non-personnel QTD spend [ELECTION YEAR — franked mail prohibited near election day]
+    [HIGH] D. Rare category dominance — 2026Q3
+      FRANKED MAIL is 38.1% of non-personnel QTD spend [ELECTION YEAR — franked mail prohibited near election day]
+    [HIGH] N. Pre-election communications surge — 2024Q2–Q3
+      Election-year mail/printing spend $140,902 in 2024 Q2–Q3, 18.5× own off-year Q2+Q3 mean of $7,598
+    [HIGH] N. Pre-election communications surge — 2026Q2–Q3
+      Election-year mail/printing spend $39,229 in 2026 Q2–Q3, 5.2× own off-year Q2+Q3 mean of $7,598
+
+#42 [score 12.7] Jamie Raskin: $171,172 to BSREP II OFFICE HOLDINGS (2024Q3–2026Q3) — vendor used by almost no other offices; vendor dominates the office's spending
+    [HIGH] E. Rare vendor
+      Paid BSREP II OFFICE HOLDINGS $171,172 — vendor used by only 1 office(s) total
+    [LOW] F. Vendor concentration — 2024Q3
+      BSREP II OFFICE HOLDINGS received 71.6% of non-personnel spend ($20,334 of $28,382)
+    [LOW] F. Vendor concentration — 2025Q3
+      BSREP II OFFICE HOLDINGS received 70.1% of non-personnel spend ($55,069 of $78,518)
+
+#43 [score 12.6] Rosa L. DeLauro: $146,700 to 59 ELM STREET PARTNERS (2024Q3–2026Q3) — vendor used by almost no other offices; vendor dominates the office's spending
+    [HIGH] E. Rare vendor
+      Paid 59 ELM STREET PARTNERS $146,700 — vendor used by only 1 office(s) total
+    [LOW] F. Vendor concentration — 2025Q4
+      59 ELM STREET PARTNERS received 71.3% of non-personnel spend ($16,500 of $23,152)
+
+#44 [score 12.6] Shri Thanedar: $140,420 to 400 MONROE LIMITED PARTNERSHIP (2024Q3–2026Q3) — vendor used by almost no other offices; vendor dominates the office's spending
+    [HIGH] E. Rare vendor
+      Paid 400 MONROE LIMITED PARTNERSHIP $140,420 — vendor used by only 1 office(s) total
+    [LOW] F. Vendor concentration — 2024Q4
+      400 MONROE LIMITED PARTNERSHIP received 73.3% of non-personnel spend ($20,240 of $27,620)
+
+#45 [score 12.5] Kevin Kiley: $385,104 (2024Q2–Q3–2026Q2–Q3) — rare spending category dominates; pre-election communications surge
+    [HIGH] D. Rare category dominance — 2024Q3
+      FRANKED MAIL is 43.6% of non-personnel QTD spend [ELECTION YEAR — franked mail prohibited near election day]
+    [HIGH] N. Pre-election communications surge — 2024Q2–Q3
+      Election-year mail/printing spend $385,104 in 2024 Q2–Q3, 4.9× own off-year Q2+Q3 mean of $78,970
+    [MEDIUM] N. Pre-election communications surge — 2026Q2–Q3
+      Election-year mail/printing spend $297,598 in 2026 Q2–Q3, 3.8× own off-year Q2+Q3 mean of $78,970
+
+#46 [score 12.5] Dina Titus: $434,914 (2024Q2–Q3–2026Q2–Q3) — rare spending category dominates; pre-election communications surge
+    [HIGH] D. Rare category dominance — 2024Q4
+      FRANKED MAIL is 32.8% of non-personnel QTD spend [ELECTION YEAR — franked mail prohibited near election day]
+    [HIGH] N. Pre-election communications surge — 2026Q2–Q3
+      Election-year mail/printing spend $434,914 in 2026 Q2–Q3, 256.9× own off-year Q2+Q3 mean of $1,693
+    [HIGH] N. Pre-election communications surge — 2024Q2–Q3
+      Election-year mail/printing spend $280,631 in 2024 Q2–Q3, 165.8× own off-year Q2+Q3 mean of $1,693
+
+#47 [score 12.4] David G. Valadao: $377,308 (2024Q2–Q3–2026Q2–Q3) — rare spending category dominates; pre-election communications surge
+    [HIGH] D. Rare category dominance — 2024Q3
+      FRANKED MAIL is 33.5% of non-personnel QTD spend [ELECTION YEAR — franked mail prohibited near election day]
+    [HIGH] N. Pre-election communications surge — 2026Q2–Q3
+      Election-year mail/printing spend $377,308 in 2026 Q2–Q3, 137.5× own off-year Q2+Q3 mean of $2,744
+    [HIGH] N. Pre-election communications surge — 2024Q2–Q3
+      Election-year mail/printing spend $93,473 in 2024 Q2–Q3, 34.1× own off-year Q2+Q3 mean of $2,744
+
+#48 [score 12.4] Jonathan L. Jackson: $78,272 to CHAPRONET TELECOM CIRCLE (2025Q1–2026Q3) — vendor used by almost no other offices; payee appears to be an individual, not a firm
+    [HIGH] E. Rare vendor
+      Paid CHAPRONET TELECOM CIRCLE $78,272 — vendor used by only 1 office(s) total
+    [HIGH] M. Person-shaped payee
+      Paid $70,925 to CHAPRONET TELECOM CIRCLE (OTHER SERVICES) — payee appears to be an individual, not a firm
+
+#49 [score 12.4] Sam Graves: $23,583 to SAMUEL GRAVES DC REIMB (2025Q4–2026Q3) — vendor used by almost no other offices; vendor name matches the member's surname
+    [MEDIUM] E. Rare vendor
+      Paid SAMUEL GRAVES DC REIMB $23,583 — vendor used by only 1 office(s) total
+    [HIGH] L. Member-name vendor match
+      Paid $23,583 to SAMUEL GRAVES DC REIMB — vendor name contains member surname 'GRAVES'
+
+#50 [score 12.3] Gabe Vasquez: $200,260 (2024Q2–Q3–2026Q2–Q3) — pre-election communications surge; year-end budget-exhaustion spree
+    [HIGH] N. Pre-election communications surge — 2026Q2–Q3
+      Election-year mail/printing spend $200,260 in 2026 Q2–Q3, 19.2× own off-year Q2+Q3 mean of $10,424
+    [HIGH] N. Pre-election communications surge — 2024Q2–Q3
+      Election-year mail/printing spend $140,583 in 2024 Q2–Q3, 13.5× own off-year Q2+Q3 mean of $10,424
+    [HIGH] P. Year-end budget exhaustion — 2025Q4
+      Q4 equipment/supplies spend $25,997 is 8.5× own Q1–Q3 average $3,052
+
+
+========================================================================
+HIGH FINDINGS (875, first 200 shown — full list in CSV)
+========================================================================
+
+[HIGH] A. Office negative AP rate — 2026Q3
+  Aumua Amata Coleman Radewagen (R-AS), bioguide: R000600
+  Negative AP rate 14.4% (z=8.4, peer median 1.1%)
+  Amount: $-20,985.84
+  neg_count: 18
+  total_ap_count: 125
+  peer_median_neg_rate: 1.075%
+
+[HIGH] A. Office negative AP rate — 2026Q3
+  Anna Paulina Luna (R-FL), bioguide: L000596
+  Negative AP rate 15.6% (z=9.1, peer median 1.1%)
+  Amount: $-2,039.20
+  neg_count: 22
+  total_ap_count: 141
+  peer_median_neg_rate: 1.075%
+
+[HIGH] A. Office negative AP rate — 2026Q3
+  Bill Pascrell, Jr. (D-NJ), bioguide: P000096
+  Negative AP rate 100.0% (z=62.1, peer median 1.1%)
+  Amount: $-491.54
+  neg_count: 1
+  total_ap_count: 1
+  peer_median_neg_rate: 1.075%
+
+[HIGH] A. Office negative AP rate — 2026Q3
+  Richard E. Neal (D-MA), bioguide: N000015
+  Negative AP rate 9.2% (z=5.1, peer median 1.1%)
+  Amount: $-179.85
+  neg_count: 12
+  total_ap_count: 130
+  peer_median_neg_rate: 1.075%
+
+[HIGH] B. Cross-quarter negative vendor pattern
+  Mario Diaz-Balart (R-FL), bioguide: D000600
+  Negative transactions to AMAZON COM in 7 separate quarters
+  Amount: $-1,736.68
+  Vendor: AMAZON COM
+  quarters_with_negatives: 7
+  transaction_count: 9
+  quarters: 2024Q3, 2024Q4, 2025Q1, 2025Q2, 2025Q3, 2026Q1, 2026Q3
+
+[HIGH] B. Cross-quarter negative vendor pattern
+  Russ Fulcher (R-ID), bioguide: F000469
+  Negative transactions to AMAZON MKTPLACE PMTS in 6 separate quarters
+  Amount: $-639.09
+  Vendor: AMAZON MKTPLACE PMTS
+  quarters_with_negatives: 6
+  transaction_count: 12
+  quarters: 2024Q4, 2025Q1, 2025Q2, 2025Q3, 2026Q2, 2026Q3
+
+[HIGH] D. Rare category dominance — 2026Q3
+  Jake Auchincloss (D-MA), bioguide: A000148
+  FRANKED MAIL is 34.9% of non-personnel QTD spend [ELECTION YEAR — franked mail prohibited near election day]
+  Amount: $72,908.87
+  category: FRANKED MAIL
+  category_share: 34.95%
+  office_non_personnel_total: 208619.46
+
+[HIGH] D. Rare category dominance — 2026Q3
+  Mike Bost (R-IL), bioguide: B001295
+  FRANKED MAIL is 33.9% of non-personnel QTD spend [ELECTION YEAR — franked mail prohibited near election day]
+  Amount: $32,596.93
+  category: FRANKED MAIL
+  category_share: 33.88%
+  office_non_personnel_total: 96199.61
+
+[HIGH] D. Rare category dominance — 2026Q3
+  Katherine M. Clark (D-MA), bioguide: C001101
+  FRANKED MAIL is 40.0% of non-personnel QTD spend [ELECTION YEAR — franked mail prohibited near election day]
+  Amount: $92,030.89
+  category: FRANKED MAIL
+  category_share: 39.95%
+  office_non_personnel_total: 230348.91
+
+[HIGH] D. Rare category dominance — 2026Q3
+  Randy Fine (R-FL), bioguide: F000484
+  FRANKED MAIL is 34.4% of non-personnel QTD spend [ELECTION YEAR — franked mail prohibited near election day]
+  Amount: $122,425.81
+  category: FRANKED MAIL
+  category_share: 34.40%
+  office_non_personnel_total: 355837.35
+
+[HIGH] D. Rare category dominance — 2026Q3
+  Brian K. Fitzpatrick (R-PA), bioguide: F000466
+  FRANKED MAIL is 47.7% of non-personnel QTD spend [ELECTION YEAR — franked mail prohibited near election day]
+  Amount: $67,858.68
+  category: FRANKED MAIL
+  category_share: 47.68%
+  office_non_personnel_total: 142306.4
+
+[HIGH] D. Rare category dominance — 2026Q3
+  Lois Frankel (D-FL), bioguide: F000462
+  FRANKED MAIL is 51.9% of non-personnel QTD spend [ELECTION YEAR — franked mail prohibited near election day]
+  Amount: $44,849.21
+  category: FRANKED MAIL
+  category_share: 51.93%
+  office_non_personnel_total: 86361.54
+
+[HIGH] D. Rare category dominance — 2026Q3
+  Andrew R. Garbarino (R-NY), bioguide: G000597
+  FRANKED MAIL is 39.0% of non-personnel QTD spend [ELECTION YEAR — franked mail prohibited near election day]
+  Amount: $73,473.58
+  category: FRANKED MAIL
+  category_share: 39.01%
+  office_non_personnel_total: 188337.38
+
+[HIGH] D. Rare category dominance — 2026Q3
+  Adam Gray (D-CA), bioguide: G000605
+  FRANKED MAIL is 37.3% of non-personnel QTD spend [ELECTION YEAR — franked mail prohibited near election day]
+  Amount: $35,642.07
+  category: FRANKED MAIL
+  category_share: 37.31%
+  office_non_personnel_total: 95517.34
+
+[HIGH] D. Rare category dominance — 2026Q3
+  Pat Harrigan (R-NC), bioguide: H001101
+  FRANKED MAIL is 32.3% of non-personnel QTD spend [ELECTION YEAR — franked mail prohibited near election day]
+  Amount: $45,771.09
+  category: FRANKED MAIL
+  category_share: 32.31%
+  office_non_personnel_total: 141679.56
+
+[HIGH] D. Rare category dominance — 2026Q3
+  Andy Harris (R-MD), bioguide: H001052
+  FRANKED MAIL is 39.0% of non-personnel QTD spend [ELECTION YEAR — franked mail prohibited near election day]
+  Amount: $48,549.56
+  category: FRANKED MAIL
+  category_share: 39.04%
+  office_non_personnel_total: 124362.11
+
+[HIGH] D. Rare category dominance — 2026Q3
+  Richard Hudson (R-NC), bioguide: H001067
+  FRANKED MAIL is 38.1% of non-personnel QTD spend [ELECTION YEAR — franked mail prohibited near election day]
+  Amount: $37,280.79
+  category: FRANKED MAIL
+  category_share: 38.11%
+  office_non_personnel_total: 97832.74
+
+[HIGH] D. Rare category dominance — 2026Q3
+  Thomas H. Kean, Jr. (R-NJ), bioguide: K000398
+  FRANKED MAIL is 31.8% of non-personnel QTD spend [ELECTION YEAR — franked mail prohibited near election day]
+  Amount: $134,778.43
+  category: FRANKED MAIL
+  category_share: 31.84%
+  office_non_personnel_total: 423284.33
+
+[HIGH] D. Rare category dominance — 2026Q3
+  Young Kim (R-CA), bioguide: K000397
+  FRANKED MAIL is 32.8% of non-personnel QTD spend [ELECTION YEAR — franked mail prohibited near election day]
+  Amount: $47,779.57
+  category: FRANKED MAIL
+  category_share: 32.81%
+  office_non_personnel_total: 145607.51
+
+[HIGH] D. Rare category dominance — 2026Q3
+  Michael Lawler (R-NY), bioguide: L000599
+  FRANKED MAIL is 51.0% of non-personnel QTD spend [ELECTION YEAR — franked mail prohibited near election day]
+  Amount: $148,538.42
+  category: FRANKED MAIL
+  category_share: 50.97%
+  office_non_personnel_total: 291440.57
+
+[HIGH] D. Rare category dominance — 2026Q3
+  Laurel M. Lee (R-FL), bioguide: L000597
+  FRANKED MAIL is 32.1% of non-personnel QTD spend [ELECTION YEAR — franked mail prohibited near election day]
+  Amount: $34,055.50
+  category: FRANKED MAIL
+  category_share: 32.09%
+  office_non_personnel_total: 106137.63
+
+[HIGH] D. Rare category dominance — 2026Q3
+  Nicole Malliotakis (R-NY), bioguide: M000317
+  FRANKED MAIL is 38.1% of non-personnel QTD spend [ELECTION YEAR — franked mail prohibited near election day]
+  Amount: $91,379.18
+  category: FRANKED MAIL
+  category_share: 38.09%
+  office_non_personnel_total: 239896.07
+
+[HIGH] D. Rare category dominance — 2026Q3
+  Tracey Mann (R-KS), bioguide: M000871
+  FRANKED MAIL is 34.1% of non-personnel QTD spend [ELECTION YEAR — franked mail prohibited near election day]
+  Amount: $56,507.11
+  category: FRANKED MAIL
+  category_share: 34.15%
+  office_non_personnel_total: 165483.42
+
+[HIGH] D. Rare category dominance — 2026Q3
+  Riley M. Moore (R-WV), bioguide: M001235
+  FRANKED MAIL is 41.0% of non-personnel QTD spend [ELECTION YEAR — franked mail prohibited near election day]
+  Amount: $72,394.96
+  category: FRANKED MAIL
+  category_share: 40.96%
+  office_non_personnel_total: 176744.85
+
+[HIGH] D. Rare category dominance — 2026Q3
+  Tim Moore (R-NC), bioguide: M001236
+  FRANKED MAIL is 32.7% of non-personnel QTD spend [ELECTION YEAR — franked mail prohibited near election day]
+  Amount: $126,330.91
+  category: FRANKED MAIL
+  category_share: 32.68%
+  office_non_personnel_total: 386626.99
+
+[HIGH] D. Rare category dominance — 2026Q3
+  Jared Moskowitz (D-FL), bioguide: M001217
+  FRANKED MAIL is 40.5% of non-personnel QTD spend [ELECTION YEAR — franked mail prohibited near election day]
+  Amount: $32,679.26
+  category: FRANKED MAIL
+  category_share: 40.48%
+  office_non_personnel_total: 80726.12
+
+[HIGH] D. Rare category dominance — 2026Q3
+  Jay Obernolte (R-CA), bioguide: O000019
+  FRANKED MAIL is 34.9% of non-personnel QTD spend [ELECTION YEAR — franked mail prohibited near election day]
+  Amount: $15,181.95
+  category: FRANKED MAIL
+  category_share: 34.95%
+  office_non_personnel_total: 43439.62
+
+[HIGH] D. Rare category dominance — 2026Q3
+  Jimmy Patronis (R-FL), bioguide: P000622
+  FRANKED MAIL is 30.9% of non-personnel QTD spend [ELECTION YEAR — franked mail prohibited near election day]
+  Amount: $116,702.53
+  category: FRANKED MAIL
+  category_share: 30.92%
+  office_non_personnel_total: 377430.08
+
+[HIGH] D. Rare category dominance — 2026Q3
+  Mike Quigley (D-IL), bioguide: Q000023
+  FRANKED MAIL is 41.9% of non-personnel QTD spend [ELECTION YEAR — franked mail prohibited near election day]
+  Amount: $42,383.69
+  category: FRANKED MAIL
+  category_share: 41.89%
+  office_non_personnel_total: 101174.91
+
+[HIGH] D. Rare category dominance — 2026Q3
+  Guy Reschenthaler (R-PA), bioguide: R000610
+  FRANKED MAIL is 53.5% of non-personnel QTD spend [ELECTION YEAR — franked mail prohibited near election day]
+  Amount: $101,849.13
+  category: FRANKED MAIL
+  category_share: 53.50%
+  office_non_personnel_total: 190378.85
+
+[HIGH] D. Rare category dominance — 2026Q3
+  Josh Riley (D-NY), bioguide: R000622
+  FRANKED MAIL is 32.6% of non-personnel QTD spend [ELECTION YEAR — franked mail prohibited near election day]
+  Amount: $72,910.71
+  category: FRANKED MAIL
+  category_share: 32.63%
+  office_non_personnel_total: 223477.62
+
+[HIGH] D. Rare category dominance — 2026Q3
+  John W. Rose (R-TN), bioguide: R000612
+  FRANKED MAIL is 37.7% of non-personnel QTD spend [ELECTION YEAR — franked mail prohibited near election day]
+  Amount: $53,367.92
+  category: FRANKED MAIL
+  category_share: 37.67%
+  office_non_personnel_total: 141678.69
+
+[HIGH] D. Rare category dominance — 2026Q3
+  Christopher H. Smith (R-NJ), bioguide: S000522
+  FRANKED MAIL is 50.4% of non-personnel QTD spend [ELECTION YEAR — franked mail prohibited near election day]
+  Amount: $63,429.58
+  category: FRANKED MAIL
+  category_share: 50.37%
+  office_non_personnel_total: 125920.55
+
+[HIGH] D. Rare category dominance — 2026Q3
+  Bryan Steil (R-WI), bioguide: S001213
+  FRANKED MAIL is 37.7% of non-personnel QTD spend [ELECTION YEAR — franked mail prohibited near election day]
+  Amount: $47,603.21
+  category: FRANKED MAIL
+  category_share: 37.66%
+  office_non_personnel_total: 126399.58
+
+[HIGH] D. Rare category dominance — 2026Q3
+  Dale W. Strong (R-AL), bioguide: S001220
+  FRANKED MAIL is 37.1% of non-personnel QTD spend [ELECTION YEAR — franked mail prohibited near election day]
+  Amount: $44,785.75
+  category: FRANKED MAIL
+  category_share: 37.08%
+  office_non_personnel_total: 120789.35
+
+[HIGH] D. Rare category dominance — 2026Q3
+  Suhas Subramanyam (D-VA), bioguide: S001230
+  FRANKED MAIL is 39.8% of non-personnel QTD spend [ELECTION YEAR — franked mail prohibited near election day]
+  Amount: $31,631.01
+  category: FRANKED MAIL
+  category_share: 39.80%
+  office_non_personnel_total: 79467.35
+
+[HIGH] D. Rare category dominance — 2026Q3
+  Rashida Tlaib (D-MI), bioguide: T000481
+  FRANKED MAIL is 35.0% of non-personnel QTD spend [ELECTION YEAR — franked mail prohibited near election day]
+  Amount: $38,127.73
+  category: FRANKED MAIL
+  category_share: 35.04%
+  office_non_personnel_total: 108811.81
+
+[HIGH] D. Rare category dominance — 2026Q3
+  Derrick Van Orden (R-WI), bioguide: V000135
+  FRANKED MAIL is 82.5% of non-personnel QTD spend [ELECTION YEAR — franked mail prohibited near election day]
+  Amount: $166,902.53
+  category: FRANKED MAIL
+  category_share: 82.46%
+  office_non_personnel_total: 202412.04
+
+[HIGH] D. Rare category dominance — 2026Q3
+  Randy K. Weber, Sr. (R-TX), bioguide: W000814
+  FRANKED MAIL is 47.3% of non-personnel QTD spend [ELECTION YEAR — franked mail prohibited near election day]
+  Amount: $71,603.16
+  category: FRANKED MAIL
+  category_share: 47.29%
+  office_non_personnel_total: 151399.76
+
+[HIGH] D. Rare category dominance — 2026Q3
+  Rudy Yakym III (R-IN), bioguide: Y000067
+  FRANKED MAIL is 67.2% of non-personnel QTD spend [ELECTION YEAR — franked mail prohibited near election day]
+  Amount: $83,744.53
+  category: FRANKED MAIL
+  category_share: 67.20%
+  office_non_personnel_total: 124620.32
+
+[HIGH] E. Rare vendor
+  Dina Titus (D-NV), bioguide: T000468
+  Paid THE STRATEGY DIVISION $744,907 — vendor used by only 1 office(s) total
+  Amount: $744,907.47
+  Vendor: THE STRATEGY DIVISION
+  vendor_total_across_all_offices: 744907.47
+  vendor_distinct_offices: 1
+  vendor_transaction_count: 7
+  quarters: 2024Q3, 2025Q4, 2026Q1, 2026Q3
+
+[HIGH] E. Rare vendor
+  Michael Baumgartner (R-WA), bioguide: B001322
+  Paid DATAGRAPHICS $453,979 — vendor used by only 1 office(s) total
+  Amount: $453,978.83
+  Vendor: DATAGRAPHICS
+  vendor_total_across_all_offices: 453978.83
+  vendor_distinct_offices: 1
+  vendor_transaction_count: 37
+  quarters: 2025Q3, 2025Q4, 2026Q1, 2026Q2, 2026Q3
+
+[HIGH] E. Rare vendor
+  Kevin Mullin (D-CA), bioguide: M001225
+  Paid DE RITZ $425,991 — vendor used by only 1 office(s) total
+  Amount: $425,991.09
+  Vendor: DE RITZ
+  vendor_total_across_all_offices: 425991.09
+  vendor_distinct_offices: 1
+  vendor_transaction_count: 28
+  quarters: 2024Q3, 2024Q4, 2025Q1, 2025Q2, 2025Q3, 2025Q4, 2026Q1, 2026Q2, 2026Q3
+
+[HIGH] E. Rare vendor
+  Lance Gooden (R-TX), bioguide: G000589
+  Paid VISIBLE DIALOGUE $387,148 — vendor used by only 1 office(s) total
+  Amount: $387,148.17
+  Vendor: VISIBLE DIALOGUE
+  vendor_total_across_all_offices: 387148.17
+  vendor_distinct_offices: 1
+  vendor_transaction_count: 7
+  quarters: 2024Q3, 2025Q1, 2025Q2, 2025Q3, 2026Q1, 2026Q3
+
+[HIGH] E. Rare vendor
+  Maxine Waters (D-CA), bioguide: W000187
+  Paid MARINA GRAPHIC CENTER $384,952 — vendor used by only 1 office(s) total
+  Amount: $384,952.00
+  Vendor: MARINA GRAPHIC CENTER
+  vendor_total_across_all_offices: 384952.0
+  vendor_distinct_offices: 1
+  vendor_transaction_count: 5
+  quarters: 2024Q3, 2025Q2, 2026Q1, 2026Q3
+
+[HIGH] E. Rare vendor
+  Ritchie Torres (D-NY), bioguide: T000486
+  Paid AUTOMOTIVE REALTY GROUP $378,273 — vendor used by only 1 office(s) total
+  Amount: $378,273.39
+  Vendor: AUTOMOTIVE REALTY GROUP
+  vendor_total_across_all_offices: 378273.39
+  vendor_distinct_offices: 1
+  vendor_transaction_count: 44
+  quarters: 2024Q3, 2024Q4, 2025Q1, 2025Q2, 2025Q3, 2025Q4, 2026Q1, 2026Q2, 2026Q3
+
+[HIGH] E. Rare vendor
+  Gabe Evans (R-CO), bioguide: E000300
+  Paid BREAKPOINT MEDIA $372,475 — vendor used by only 1 office(s) total
+  Amount: $372,475.00
+  Vendor: BREAKPOINT MEDIA
+  vendor_total_across_all_offices: 372475.0
+  vendor_distinct_offices: 1
+  vendor_transaction_count: 32
+  quarters: 2025Q2, 2025Q3, 2025Q4, 2026Q1, 2026Q2, 2026Q3
+
+[HIGH] E. Rare vendor
+  Gregory W. Meeks (D-NY), bioguide: M001137
+  Paid BLDG MANAGEMENT $371,393 — vendor used by only 1 office(s) total
+  Amount: $371,393.16
+  Vendor: BLDG MANAGEMENT
+  vendor_total_across_all_offices: 371393.16
+  vendor_distinct_offices: 1
+  vendor_transaction_count: 27
+  quarters: 2024Q3, 2024Q4, 2025Q1, 2025Q2, 2025Q3, 2025Q4, 2026Q1, 2026Q2, 2026Q3
+
+[HIGH] E. Rare vendor
+  Nydia M. Velázquez (D-NY), bioguide: V000081
+  Paid HAVE REALTY $348,939 — vendor used by only 1 office(s) total
+  Amount: $348,938.70
+  Vendor: HAVE REALTY
+  vendor_total_across_all_offices: 348938.7
+  vendor_distinct_offices: 1
+  vendor_transaction_count: 27
+  quarters: 2024Q3, 2024Q4, 2025Q1, 2025Q2, 2025Q3, 2025Q4, 2026Q1, 2026Q2, 2026Q3
+
+[HIGH] E. Rare vendor
+  Grace Meng (D-NY), bioguide: M001188
+  Paid MEHRAN PROPERTIES $305,294 — vendor used by only 1 office(s) total
+  Amount: $305,294.24
+  Vendor: MEHRAN PROPERTIES
+  vendor_total_across_all_offices: 305294.24
+  vendor_distinct_offices: 1
+  vendor_transaction_count: 79
+  quarters: 2024Q3, 2024Q4, 2025Q1, 2025Q2, 2025Q3, 2025Q4, 2026Q1, 2026Q2, 2026Q3
+
+[HIGH] E. Rare vendor
+  Maxine Waters (D-CA), bioguide: W000187
+  Paid YASAM $294,660 — vendor used by only 1 office(s) total
+  Amount: $294,660.00
+  Vendor: YASAM
+  vendor_total_across_all_offices: 294660.0
+  vendor_distinct_offices: 1
+  vendor_transaction_count: 27
+  quarters: 2024Q3, 2024Q4, 2025Q1, 2025Q2, 2025Q3, 2025Q4, 2026Q1, 2026Q2, 2026Q3
+
+[HIGH] E. Rare vendor
+  Judy Chu (D-CA), bioguide: C001080
+  Paid CALIFORNIA CREDIT UNION $289,947 — vendor used by only 1 office(s) total
+  Amount: $289,947.39
+  Vendor: CALIFORNIA CREDIT UNION
+  vendor_total_across_all_offices: 289947.39
+  vendor_distinct_offices: 1
+  vendor_transaction_count: 27
+  quarters: 2024Q3, 2024Q4, 2025Q1, 2025Q2, 2025Q3, 2025Q4, 2026Q1, 2026Q2, 2026Q3
+
+[HIGH] E. Rare vendor
+  Mario Diaz-Balart (R-FL), bioguide: D000600
+  Paid AMERICAN WELDING SOCIETY $284,510 — vendor used by only 1 office(s) total
+  Amount: $284,510.22
+  Vendor: AMERICAN WELDING SOCIETY
+  vendor_total_across_all_offices: 284510.22
+  vendor_distinct_offices: 1
+  vendor_transaction_count: 81
+  quarters: 2024Q3, 2024Q4, 2025Q1, 2025Q2, 2025Q3, 2025Q4, 2026Q1, 2026Q2, 2026Q3
+
+[HIGH] E. Rare vendor
+  Thomas H. Kean, Jr. (R-NJ), bioguide: K000398
+  Paid RIVERSIDE COMMUNICATIONS $280,456 — vendor used by only 1 office(s) total
+  Amount: $280,455.52
+  Vendor: RIVERSIDE COMMUNICATIONS
+  vendor_total_across_all_offices: 280455.52
+  vendor_distinct_offices: 1
+  vendor_transaction_count: 28
+  quarters: 2024Q3, 2024Q4, 2025Q1, 2025Q4, 2026Q1, 2026Q3
+
+[HIGH] E. Rare vendor
+  James E. Clyburn (D-SC), bioguide: C000537
+  Paid FIRST CITZENS BANK & TRUST COMP $277,421 — vendor used by only 1 office(s) total
+  Amount: $277,421.37
+  Vendor: FIRST CITZENS BANK & TRUST COMP
+  vendor_total_across_all_offices: 277421.37
+  vendor_distinct_offices: 1
+  vendor_transaction_count: 27
+  quarters: 2024Q3, 2024Q4, 2025Q1, 2025Q2, 2025Q3, 2025Q4, 2026Q1, 2026Q2, 2026Q3
+
+[HIGH] E. Rare vendor
+  James C. Moylan (R-GU), bioguide: M001219
+  Paid R & D INVESTMENTS $275,296 — vendor used by only 1 office(s) total
+  Amount: $275,296.00
+  Vendor: R & D INVESTMENTS
+  vendor_total_across_all_offices: 275296.0
+  vendor_distinct_offices: 1
+  vendor_transaction_count: 28
+  quarters: 2024Q3, 2024Q4, 2025Q2, 2025Q3, 2025Q4, 2026Q1, 2026Q2, 2026Q3
+
+[HIGH] E. Rare vendor
+  Lateefah Simon (D-CA), bioguide: S001231
+  Paid PETRA BUILDING $273,000 — vendor used by only 1 office(s) total
+  Amount: $273,000.00
+  Vendor: PETRA BUILDING
+  vendor_total_across_all_offices: 273000.0
+  vendor_distinct_offices: 1
+  vendor_transaction_count: 28
+  quarters: 2025Q1, 2025Q2, 2025Q3, 2025Q4, 2026Q1, 2026Q2, 2026Q3
+
+[HIGH] E. Rare vendor
+  Christopher H. Smith (R-NJ), bioguide: S000522
+  Paid PRINTERS PLUS $270,140 — vendor used by only 1 office(s) total
+  Amount: $270,139.77
+  Vendor: PRINTERS PLUS
+  vendor_total_across_all_offices: 270139.77
+  vendor_distinct_offices: 1
+  vendor_transaction_count: 15
+  quarters: 2024Q3, 2025Q1, 2025Q2, 2026Q1, 2026Q3
+
+[HIGH] E. Rare vendor
+  Michael Lawler (R-NY), bioguide: L000599
+  Paid G PLEX $269,446 — vendor used by only 1 office(s) total
+  Amount: $269,445.78
+  Vendor: G PLEX
+  vendor_total_across_all_offices: 269445.78
+  vendor_distinct_offices: 1
+  vendor_transaction_count: 26
+  quarters: 2024Q3, 2025Q1, 2025Q2, 2025Q3, 2025Q4, 2026Q1, 2026Q2, 2026Q3
+
+[HIGH] E. Rare vendor
+  André Carson (D-IN), bioguide: C001072
+  Paid RADI MEDIUM BUYING $260,262 — vendor used by only 1 office(s) total
+  Amount: $260,262.50
+  Vendor: RADI MEDIUM BUYING
+  vendor_total_across_all_offices: 260262.5
+  vendor_distinct_offices: 1
+  vendor_transaction_count: 9
+  quarters: 2024Q3, 2024Q4, 2025Q1, 2025Q3, 2025Q4, 2026Q1, 2026Q3
+
+[HIGH] E. Rare vendor
+  Lizzie Fletcher (D-TX), bioguide: F000468
+  Paid MOODY NATIONAL BUFFALO SPEEDWAY MT $258,895 — vendor used by only 1 office(s) total
+  Amount: $258,895.26
+  Vendor: MOODY NATIONAL BUFFALO SPEEDWAY MT
+  vendor_total_across_all_offices: 258895.26
+  vendor_distinct_offices: 1
+  vendor_transaction_count: 27
+  quarters: 2024Q3, 2024Q4, 2025Q1, 2025Q2, 2025Q3, 2025Q4, 2026Q1, 2026Q2, 2026Q3
+
+[HIGH] E. Rare vendor
+  Sydney Kamlager-Dove (D-CA), bioguide: K000400
+  Paid 4929 WILSHIRE $257,998 — vendor used by only 1 office(s) total
+  Amount: $257,998.35
+  Vendor: 4929 WILSHIRE
+  vendor_total_across_all_offices: 257998.35
+  vendor_distinct_offices: 1
+  vendor_transaction_count: 29
+  quarters: 2024Q3, 2024Q4, 2025Q1, 2025Q2, 2025Q3, 2025Q4, 2026Q1, 2026Q2, 2026Q3
+
+[HIGH] E. Rare vendor
+  Vince Fong (R-CA), bioguide: F000480
+  Paid CHRYSTAL INVESTMENTS $242,699 — vendor used by only 1 office(s) total
+  Amount: $242,699.22
+  Vendor: CHRYSTAL INVESTMENTS
+  vendor_total_across_all_offices: 242699.22
+  vendor_distinct_offices: 1
+  vendor_transaction_count: 27
+  quarters: 2024Q3, 2024Q4, 2025Q1, 2025Q2, 2025Q3, 2025Q4, 2026Q1, 2026Q2, 2026Q3
+
+[HIGH] E. Rare vendor
+  Nikema Williams (D-GA), bioguide: W000788
+  Paid 100 PEACHTREE ASSOCIATES $241,602 — vendor used by only 1 office(s) total
+  Amount: $241,601.93
+  Vendor: 100 PEACHTREE ASSOCIATES
+  vendor_total_across_all_offices: 241601.93
+  vendor_distinct_offices: 1
+  vendor_transaction_count: 31
+  quarters: 2024Q3, 2024Q4, 2025Q1, 2025Q2, 2025Q3, 2025Q4, 2026Q1, 2026Q2, 2026Q3
+
+[HIGH] E. Rare vendor
+  Norma J. Torres (D-CA), bioguide: T000474
+  Paid JAFAM $237,146 — vendor used by only 1 office(s) total
+  Amount: $237,146.27
+  Vendor: JAFAM
+  vendor_total_across_all_offices: 237146.27
+  vendor_distinct_offices: 1
+  vendor_transaction_count: 28
+  quarters: 2024Q3, 2024Q4, 2025Q1, 2025Q2, 2025Q3, 2025Q4, 2026Q1, 2026Q2, 2026Q3
+
+[HIGH] E. Rare vendor
+  Frank D. Lucas (R-OK), bioguide: L000491
+  Paid MGI ENTERPRISES $235,200 — vendor used by only 1 office(s) total
+  Amount: $235,200.00
+  Vendor: MGI ENTERPRISES
+  vendor_total_across_all_offices: 235200.0
+  vendor_distinct_offices: 1
+  vendor_transaction_count: 27
+  quarters: 2024Q3, 2024Q4, 2025Q1, 2025Q2, 2025Q3, 2025Q4, 2026Q1, 2026Q2, 2026Q3
+
+[HIGH] E. Rare vendor
+  Timothy M. Kennedy (D-NY), bioguide: K000402
+  Paid LCO BUILDING $233,036 — vendor used by only 1 office(s) total
+  Amount: $233,035.81
+  Vendor: LCO BUILDING
+  vendor_total_across_all_offices: 233035.81
+  vendor_distinct_offices: 1
+  vendor_transaction_count: 34
+  quarters: 2024Q3, 2024Q4, 2025Q1, 2025Q2, 2025Q3, 2025Q4, 2026Q1, 2026Q2, 2026Q3
+
+[HIGH] E. Rare vendor
+  Mark E. Amodei (R-NV), bioguide: A000369
+  Paid NEVDEX OFFICE PARK $230,648 — vendor used by only 1 office(s) total
+  Amount: $230,647.90
+  Vendor: NEVDEX OFFICE PARK
+  vendor_total_across_all_offices: 230647.9
+  vendor_distinct_offices: 1
+  vendor_transaction_count: 28
+  quarters: 2024Q3, 2024Q4, 2025Q1, 2025Q2, 2025Q3, 2025Q4, 2026Q1, 2026Q2, 2026Q3
+
+[HIGH] E. Rare vendor
+  Jim Costa (D-CA), bioguide: C001059
+  Paid TUTELIAN HOLDINGS I $229,139 — vendor used by only 1 office(s) total
+  Amount: $229,139.23
+  Vendor: TUTELIAN HOLDINGS I
+  vendor_total_across_all_offices: 229139.23
+  vendor_distinct_offices: 1
+  vendor_transaction_count: 30
+  quarters: 2024Q3, 2024Q4, 2025Q1, 2025Q2, 2025Q3, 2025Q4, 2026Q1, 2026Q2, 2026Q3
+
+[HIGH] E. Rare vendor
+  Maria Elvira Salazar (R-FL), bioguide: S000168
+  Paid OTTO STRADA $228,384 — vendor used by only 1 office(s) total
+  Amount: $228,384.10
+  Vendor: OTTO STRADA
+  vendor_total_across_all_offices: 228384.1
+  vendor_distinct_offices: 1
+  vendor_transaction_count: 29
+  quarters: 2024Q3, 2024Q4, 2025Q1, 2025Q2, 2025Q3, 2025Q4, 2026Q1, 2026Q2, 2026Q3
+
+[HIGH] E. Rare vendor
+  Joseph D. Morelle (D-NY), bioguide: M001206
+  Paid THE CABOT GROUP $224,664 — vendor used by only 1 office(s) total
+  Amount: $224,664.50
+  Vendor: THE CABOT GROUP
+  vendor_total_across_all_offices: 224664.5
+  vendor_distinct_offices: 1
+  vendor_transaction_count: 25
+  quarters: 2024Q3, 2024Q4, 2025Q1, 2025Q2, 2025Q3, 2025Q4, 2026Q1, 2026Q2, 2026Q3
+
+[HIGH] E. Rare vendor
+  Pablo José Hernández (D-PR), bioguide: H001103
+  Paid ROSADO TOLEDO & $212,949 — vendor used by only 1 office(s) total
+  Amount: $212,949.39
+  Vendor: ROSADO TOLEDO &
+  vendor_total_across_all_offices: 212949.39
+  vendor_distinct_offices: 1
+  vendor_transaction_count: 14
+  quarters: 2025Q2, 2026Q1, 2026Q3
+
+[HIGH] E. Rare vendor
+  Al Green (D-TX), bioguide: G000553
+  Paid BUFFALO SPEEDWAY $212,167 — vendor used by only 1 office(s) total
+  Amount: $212,167.29
+  Vendor: BUFFALO SPEEDWAY
+  vendor_total_across_all_offices: 212167.29
+  vendor_distinct_offices: 1
+  vendor_transaction_count: 32
+  quarters: 2024Q3, 2024Q4, 2025Q1, 2025Q2, 2025Q3, 2025Q4, 2026Q1, 2026Q2, 2026Q3
+
+[HIGH] E. Rare vendor
+  Jared Huffman (D-CA), bioguide: H001068
+  Paid RAFAEL TOWN CENTER $212,100 — vendor used by only 1 office(s) total
+  Amount: $212,100.00
+  Vendor: RAFAEL TOWN CENTER
+  vendor_total_across_all_offices: 212100.0
+  vendor_distinct_offices: 1
+  vendor_transaction_count: 28
+  quarters: 2024Q3, 2024Q4, 2025Q1, 2025Q2, 2025Q3, 2025Q4, 2026Q1, 2026Q2, 2026Q3
+
+[HIGH] E. Rare vendor
+  Ken Calvert (R-CA), bioguide: C000059
+  Paid JBIEBER DIRECT $211,473 — vendor used by only 1 office(s) total
+  Amount: $211,473.45
+  Vendor: JBIEBER DIRECT
+  vendor_total_across_all_offices: 211473.45
+  vendor_distinct_offices: 1
+  vendor_transaction_count: 15
+  quarters: 2024Q3, 2024Q4, 2025Q3, 2026Q1, 2026Q2, 2026Q3
+
+[HIGH] E. Rare vendor
+  Seth Magaziner (D-RI), bioguide: M001223
+  Paid 935 JEFFERSON $210,000 — vendor used by only 1 office(s) total
+  Amount: $210,000.00
+  Vendor: 935 JEFFERSON
+  vendor_total_across_all_offices: 210000.0
+  vendor_distinct_offices: 1
+  vendor_transaction_count: 28
+  quarters: 2024Q3, 2024Q4, 2025Q1, 2025Q2, 2025Q3, 2025Q4, 2026Q1, 2026Q2, 2026Q3
+
+[HIGH] E. Rare vendor
+  Beth Van Duyne (R-TX), bioguide: V000134
+  Paid PHOENICIA REAL ESTATE HOLDIGS VIII $206,149 — vendor used by only 1 office(s) total
+  Amount: $206,148.66
+  Vendor: PHOENICIA REAL ESTATE HOLDIGS VIII
+  vendor_total_across_all_offices: 206148.66
+  vendor_distinct_offices: 1
+  vendor_transaction_count: 28
+  quarters: 2024Q3, 2024Q4, 2025Q1, 2025Q2, 2025Q3, 2025Q4, 2026Q1, 2026Q2, 2026Q3
+
+[HIGH] E. Rare vendor
+  Donald G. Davis (D-NC), bioguide: D000230
+  Paid ROCKY MOUNT MILL $205,685 — vendor used by only 1 office(s) total
+  Amount: $205,685.00
+  Vendor: ROCKY MOUNT MILL
+  vendor_total_across_all_offices: 205685.0
+  vendor_distinct_offices: 1
+  vendor_transaction_count: 21
+  quarters: 2025Q1, 2025Q2, 2025Q3, 2025Q4, 2026Q1, 2026Q2, 2026Q3
+
+[HIGH] E. Rare vendor
+  David Schweikert (R-AZ), bioguide: S001183
+  Paid BH 14500 N NORTHSIGHT $205,436 — vendor used by only 1 office(s) total
+  Amount: $205,435.59
+  Vendor: BH 14500 N NORTHSIGHT
+  vendor_total_across_all_offices: 205435.59
+  vendor_distinct_offices: 1
+  vendor_transaction_count: 27
+  quarters: 2024Q3, 2024Q4, 2025Q1, 2025Q2, 2025Q3, 2025Q4, 2026Q1, 2026Q2, 2026Q3
+
+[HIGH] E. Rare vendor
+  Kweisi Mfume (D-MD), bioguide: M000687
+  Paid 901 $205,259 — vendor used by only 1 office(s) total
+  Amount: $205,259.12
+  Vendor: 901
+  vendor_total_across_all_offices: 205259.12
+  vendor_distinct_offices: 1
+  vendor_transaction_count: 30
+  quarters: 2024Q3, 2024Q4, 2025Q1, 2025Q2, 2025Q3, 2025Q4, 2026Q1, 2026Q2, 2026Q3
+
+[HIGH] E. Rare vendor
+  Jasmine Crockett (D-TX), bioguide: C001130
+  Paid 1825 MARKET CENTER $201,177 — vendor used by only 1 office(s) total
+  Amount: $201,177.00
+  Vendor: 1825 MARKET CENTER
+  vendor_total_across_all_offices: 201177.0
+  vendor_distinct_offices: 1
+  vendor_transaction_count: 30
+  quarters: 2024Q3, 2024Q4, 2025Q1, 2025Q2, 2025Q3, 2025Q4, 2026Q1, 2026Q2, 2026Q3
+
+[HIGH] E. Rare vendor
+  Bonnie Watson Coleman (D-NJ), bioguide: W000822
+  Paid MOUNTAIN VIEW OFFICE PARK $201,155 — vendor used by only 1 office(s) total
+  Amount: $201,155.34
+  Vendor: MOUNTAIN VIEW OFFICE PARK
+  vendor_total_across_all_offices: 201155.34
+  vendor_distinct_offices: 1
+  vendor_transaction_count: 27
+  quarters: 2024Q3, 2024Q4, 2025Q1, 2025Q2, 2025Q3, 2025Q4, 2026Q1, 2026Q2, 2026Q3
+
+[HIGH] E. Rare vendor
+  Vicente Gonzalez (D-TX), bioguide: G000581
+  Paid VOTESHIFT STRATEGIES $200,000 — vendor used by only 1 office(s) total
+  Amount: $200,000.00
+  Vendor: VOTESHIFT STRATEGIES
+  vendor_total_across_all_offices: 200000.0
+  vendor_distinct_offices: 1
+  vendor_transaction_count: 4
+  quarters: 2026Q2, 2026Q3
+
+[HIGH] E. Rare vendor
+  Jefferson Van Drew (R-NJ), bioguide: V000133
+  Paid NETWORK 1001 $197,435 — vendor used by only 1 office(s) total
+  Amount: $197,434.86
+  Vendor: NETWORK 1001
+  vendor_total_across_all_offices: 197434.86
+  vendor_distinct_offices: 1
+  vendor_transaction_count: 27
+  quarters: 2024Q3, 2024Q4, 2025Q1, 2025Q2, 2025Q3, 2025Q4, 2026Q1, 2026Q2, 2026Q3
+
+[HIGH] E. Rare vendor
+  Diana DeGette (D-CO), bioguide: D000197
+  Paid COLORADO STATE BOARD OF LAND COMISSIONER $197,318 — vendor used by only 1 office(s) total
+  Amount: $197,318.17
+  Vendor: COLORADO STATE BOARD OF LAND COMISSIONER
+  vendor_total_across_all_offices: 197318.17
+  vendor_distinct_offices: 1
+  vendor_transaction_count: 28
+  quarters: 2024Q3, 2024Q4, 2025Q1, 2025Q2, 2025Q3, 2025Q4, 2026Q1, 2026Q2, 2026Q3
+
+[HIGH] E. Rare vendor
+  Tom McClintock (R-CA), bioguide: M001177
+  Paid EDH WATERFRONT $197,118 — vendor used by only 1 office(s) total
+  Amount: $197,117.69
+  Vendor: EDH WATERFRONT
+  vendor_total_across_all_offices: 197117.69
+  vendor_distinct_offices: 1
+  vendor_transaction_count: 28
+  quarters: 2024Q3, 2024Q4, 2025Q1, 2025Q2, 2025Q3, 2025Q4, 2026Q1, 2026Q2, 2026Q3
+
+[HIGH] E. Rare vendor
+  Gwen Moore (D-WI), bioguide: M001160
+  Paid FULCRUM 250 EAST $196,464 — vendor used by only 1 office(s) total
+  Amount: $196,463.90
+  Vendor: FULCRUM 250 EAST
+  vendor_total_across_all_offices: 196463.9
+  vendor_distinct_offices: 1
+  vendor_transaction_count: 39
+  quarters: 2024Q3, 2024Q4, 2025Q1, 2025Q2, 2025Q3, 2025Q4, 2026Q1, 2026Q2, 2026Q3
+
+[HIGH] E. Rare vendor
+  Chellie Pingree (D-ME), bioguide: P000597
+  Paid MARINE TRADE CENTER $195,196 — vendor used by only 1 office(s) total
+  Amount: $195,196.23
+  Vendor: MARINE TRADE CENTER
+  vendor_total_across_all_offices: 195196.23
+  vendor_distinct_offices: 1
+  vendor_transaction_count: 27
+  quarters: 2024Q3, 2024Q4, 2025Q1, 2025Q2, 2025Q3, 2025Q4, 2026Q1, 2026Q2, 2026Q3
+
+[HIGH] E. Rare vendor
+  Vicente Gonzalez (D-TX), bioguide: G000581
+  Paid JOSEPH RAMIREZ CONSULTING $194,595 — vendor used by only 1 office(s) total
+  Amount: $194,595.00
+  Vendor: JOSEPH RAMIREZ CONSULTING
+  vendor_total_across_all_offices: 194595.0
+  vendor_distinct_offices: 1
+  vendor_transaction_count: 7
+  quarters: 2025Q4, 2026Q1, 2026Q3
+
+[HIGH] E. Rare vendor
+  Greg Stanton (D-AZ), bioguide: S001211
+  Paid RISING TIDE INTERACTIVE $193,886 — vendor used by only 1 office(s) total
+  Amount: $193,885.91
+  Vendor: RISING TIDE INTERACTIVE
+  vendor_total_across_all_offices: 193885.91
+  vendor_distinct_offices: 1
+  vendor_transaction_count: 9
+  quarters: 2026Q1, 2026Q2, 2026Q3
+
+[HIGH] E. Rare vendor
+  Pete Aguilar (D-CA), bioguide: A000371
+  Paid CARNEGIE SAN BERNARDINO $192,914 — vendor used by only 1 office(s) total
+  Amount: $192,913.97
+  Vendor: CARNEGIE SAN BERNARDINO
+  vendor_total_across_all_offices: 192913.97
+  vendor_distinct_offices: 1
+  vendor_transaction_count: 28
+  quarters: 2024Q3, 2024Q4, 2025Q1, 2025Q2, 2025Q3, 2025Q4, 2026Q1, 2026Q2, 2026Q3
+
+[HIGH] E. Rare vendor
+  Frederica S. Wilson (D-FL), bioguide: W000808
+  Paid WIP LINCOLN BORROWER $191,608 — vendor used by only 1 office(s) total
+  Amount: $191,608.44
+  Vendor: WIP LINCOLN BORROWER
+  vendor_total_across_all_offices: 191608.44
+  vendor_distinct_offices: 1
+  vendor_transaction_count: 27
+  quarters: 2024Q3, 2024Q4, 2025Q2, 2025Q3, 2025Q4, 2026Q1, 2026Q2, 2026Q3
+
+[HIGH] E. Rare vendor
+  Mary Gay Scanlon (D-PA), bioguide: S001205
+  Paid RIVERTOWN DEVELOPERS L P $190,553 — vendor used by only 1 office(s) total
+  Amount: $190,552.60
+  Vendor: RIVERTOWN DEVELOPERS L P
+  vendor_total_across_all_offices: 190552.6
+  vendor_distinct_offices: 1
+  vendor_transaction_count: 28
+  quarters: 2024Q3, 2024Q4, 2025Q1, 2025Q2, 2025Q3, 2025Q4, 2026Q1, 2026Q2, 2026Q3
+
+[HIGH] E. Rare vendor
+  Scott H. Peters (D-CA), bioguide: P000608
+  Paid UTC PROPERTIES $188,974 — vendor used by only 1 office(s) total
+  Amount: $188,973.87
+  Vendor: UTC PROPERTIES
+  vendor_total_across_all_offices: 188973.87
+  vendor_distinct_offices: 1
+  vendor_transaction_count: 52
+  quarters: 2024Q3, 2024Q4, 2025Q1, 2025Q2, 2025Q3, 2025Q4, 2026Q1, 2026Q2, 2026Q3
+
+[HIGH] E. Rare vendor
+  Betty McCollum (D-MN), bioguide: M001143
+  Paid MCCANN DEVELOPMENTS $188,650 — vendor used by only 1 office(s) total
+  Amount: $188,650.00
+  Vendor: MCCANN DEVELOPMENTS
+  vendor_total_across_all_offices: 188650.0
+  vendor_distinct_offices: 1
+  vendor_transaction_count: 28
+  quarters: 2024Q3, 2024Q4, 2025Q1, 2025Q2, 2025Q3, 2025Q4, 2026Q1, 2026Q2, 2026Q3
+
+[HIGH] E. Rare vendor
+  Bill Huizenga (R-MI), bioguide: H001058
+  Paid 170 COLLEGE AVE $187,788 — vendor used by only 1 office(s) total
+  Amount: $187,788.42
+  Vendor: 170 COLLEGE AVE
+  vendor_total_across_all_offices: 187788.42
+  vendor_distinct_offices: 1
+  vendor_transaction_count: 53
+  quarters: 2024Q3, 2024Q4, 2025Q1, 2025Q2, 2025Q3, 2025Q4, 2026Q1, 2026Q2, 2026Q3
+
+[HIGH] E. Rare vendor
+  Nick LaLota (R-NY), bioguide: L000598
+  Paid 515 WHEELER ROAD $185,889 — vendor used by only 1 office(s) total
+  Amount: $185,888.73
+  Vendor: 515 WHEELER ROAD
+  vendor_total_across_all_offices: 185888.73
+  vendor_distinct_offices: 1
+  vendor_transaction_count: 27
+  quarters: 2024Q3, 2024Q4, 2025Q1, 2025Q2, 2025Q3, 2025Q4, 2026Q1, 2026Q2, 2026Q3
+
+[HIGH] E. Rare vendor
+  Beth Van Duyne (R-TX), bioguide: V000134
+  Paid RANGERS BASEBALL EXPRESS $184,238 — vendor used by only 1 office(s) total
+  Amount: $184,237.64
+  Vendor: RANGERS BASEBALL EXPRESS
+  vendor_total_across_all_offices: 184237.64
+  vendor_distinct_offices: 1
+  vendor_transaction_count: 3
+  quarters: 2025Q3, 2026Q3
+
+[HIGH] E. Rare vendor
+  Summer L. Lee (D-PA), bioguide: L000602
+  Paid ARNOLD BABAR $183,176 — vendor used by only 1 office(s) total
+  Amount: $183,176.00
+  Vendor: ARNOLD BABAR
+  vendor_total_across_all_offices: 183176.0
+  vendor_distinct_offices: 1
+  vendor_transaction_count: 28
+  quarters: 2024Q3, 2024Q4, 2025Q1, 2025Q2, 2025Q3, 2025Q4, 2026Q1, 2026Q2, 2026Q3
+
+[HIGH] E. Rare vendor
+  Brad Sherman (D-CA), bioguide: S000344
+  Paid SHERMAN OAKS PROFESSIONAL $181,799 — vendor used by only 1 office(s) total
+  Amount: $181,799.00
+  Vendor: SHERMAN OAKS PROFESSIONAL
+  vendor_total_across_all_offices: 181799.0
+  vendor_distinct_offices: 1
+  vendor_transaction_count: 55
+  quarters: 2024Q3, 2024Q4, 2025Q1, 2025Q2, 2025Q3, 2025Q4, 2026Q1, 2026Q2, 2026Q3
+
+[HIGH] E. Rare vendor
+  Troy E. Nehls (R-TX), bioguide: N000026
+  Paid C O TARANTINO PROPERTIES $178,500 — vendor used by only 1 office(s) total
+  Amount: $178,500.00
+  Vendor: C O TARANTINO PROPERTIES
+  vendor_total_across_all_offices: 178500.0
+  vendor_distinct_offices: 1
+  vendor_transaction_count: 21
+  quarters: 2025Q1, 2025Q2, 2025Q3, 2025Q4, 2026Q1, 2026Q2, 2026Q3
+
+[HIGH] E. Rare vendor
+  Valerie P. Foushee (D-NC), bioguide: F000477
+  Paid BRI 1875 MERIDIAN $178,028 — vendor used by only 1 office(s) total
+  Amount: $178,027.56
+  Vendor: BRI 1875 MERIDIAN
+  vendor_total_across_all_offices: 178027.56
+  vendor_distinct_offices: 1
+  vendor_transaction_count: 29
+  quarters: 2024Q3, 2024Q4, 2025Q1, 2025Q2, 2025Q3, 2025Q4, 2026Q1, 2026Q2, 2026Q3
+
+[HIGH] E. Rare vendor
+  Dina Titus (D-NV), bioguide: T000468
+  Paid CITY OF LAS VEGAS $177,094 — vendor used by only 1 office(s) total
+  Amount: $177,094.28
+  Vendor: CITY OF LAS VEGAS
+  vendor_total_across_all_offices: 177094.28
+  vendor_distinct_offices: 1
+  vendor_transaction_count: 31
+  quarters: 2024Q3, 2024Q4, 2025Q1, 2025Q2, 2025Q3, 2025Q4, 2026Q1, 2026Q2, 2026Q3
+
+[HIGH] E. Rare vendor
+  Jennifer A. Kiggans (R-VA), bioguide: K000399
+  Paid COLUMBUS TOWER $176,830 — vendor used by only 1 office(s) total
+  Amount: $176,829.66
+  Vendor: COLUMBUS TOWER
+  vendor_total_across_all_offices: 176829.66
+  vendor_distinct_offices: 1
+  vendor_transaction_count: 28
+  quarters: 2024Q3, 2024Q4, 2025Q1, 2025Q2, 2025Q3, 2025Q4, 2026Q1, 2026Q2, 2026Q3
+
+[HIGH] E. Rare vendor
+  Joyce Beatty (D-OH), bioguide: B001281
+  Paid ENCOVA INSURANCE $176,698 — vendor used by only 1 office(s) total
+  Amount: $176,697.50
+  Vendor: ENCOVA INSURANCE
+  vendor_total_across_all_offices: 176697.5
+  vendor_distinct_offices: 1
+  vendor_transaction_count: 28
+  quarters: 2024Q3, 2024Q4, 2025Q1, 2025Q2, 2025Q3, 2025Q4, 2026Q1, 2026Q2, 2026Q3
+
+[HIGH] E. Rare vendor
+  Jimmy Gomez (D-CA), bioguide: G000585
+  Paid JOHN HANCOCK LIFE INSURANCE CO USA $176,681 — vendor used by only 1 office(s) total
+  Amount: $176,680.53
+  Vendor: JOHN HANCOCK LIFE INSURANCE CO USA
+  vendor_total_across_all_offices: 176680.53
+  vendor_distinct_offices: 1
+  vendor_transaction_count: 20
+  quarters: 2025Q1, 2025Q2, 2025Q3, 2025Q4, 2026Q1, 2026Q2, 2026Q3
+
+[HIGH] E. Rare vendor
+  Josh Harder (D-CA), bioguide: H001090
+  Paid 4GV PROPERTIES $175,336 — vendor used by only 1 office(s) total
+  Amount: $175,335.84
+  Vendor: 4GV PROPERTIES
+  vendor_total_across_all_offices: 175335.84
+  vendor_distinct_offices: 1
+  vendor_transaction_count: 29
+  quarters: 2024Q3, 2024Q4, 2025Q2, 2025Q3, 2025Q4, 2026Q1, 2026Q2, 2026Q3
+
+[HIGH] E. Rare vendor
+  Suzanne Bonamici (D-OR), bioguide: B001278
+  Paid CITY OF BEAVERTON OREGON $175,005 — vendor used by only 1 office(s) total
+  Amount: $175,005.00
+  Vendor: CITY OF BEAVERTON OREGON
+  vendor_total_across_all_offices: 175005.0
+  vendor_distinct_offices: 1
+  vendor_transaction_count: 27
+  quarters: 2024Q3, 2024Q4, 2025Q1, 2025Q2, 2025Q3, 2025Q4, 2026Q1, 2026Q2, 2026Q3
+
+[HIGH] E. Rare vendor
+  Troy Balderson (R-OH), bioguide: B001306
+  Paid FAIRFIELD COUNTY $175,000 — vendor used by only 1 office(s) total
+  Amount: $175,000.00
+  Vendor: FAIRFIELD COUNTY
+  vendor_total_across_all_offices: 175000.0
+  vendor_distinct_offices: 1
+  vendor_transaction_count: 28
+  quarters: 2024Q3, 2024Q4, 2025Q1, 2025Q2, 2025Q3, 2025Q4, 2026Q3
+
+[HIGH] E. Rare vendor
+  Nellie Pou (D-NJ), bioguide: P000621
+  Paid 100 HAMILTON $175,000 — vendor used by only 1 office(s) total
+  Amount: $174,999.93
+  Vendor: 100 HAMILTON
+  vendor_total_across_all_offices: 174999.93
+  vendor_distinct_offices: 1
+  vendor_transaction_count: 21
+  quarters: 2025Q1, 2025Q2, 2025Q3, 2025Q4, 2026Q1, 2026Q2, 2026Q3
+
+[HIGH] E. Rare vendor
+  Scott DesJarlais (R-TN), bioguide: D000616
+  Paid VIEW AT FOUNTAINS $174,643 — vendor used by only 1 office(s) total
+  Amount: $174,643.00
+  Vendor: VIEW AT FOUNTAINS
+  vendor_total_across_all_offices: 174643.0
+  vendor_distinct_offices: 1
+  vendor_transaction_count: 28
+  quarters: 2024Q3, 2024Q4, 2025Q1, 2025Q2, 2025Q3, 2025Q4, 2026Q1, 2026Q2, 2026Q3
+
+[HIGH] E. Rare vendor
+  Juan Vargas (D-CA), bioguide: V000130
+  Paid ONONCHI ORIMONOSHO $174,270 — vendor used by only 1 office(s) total
+  Amount: $174,270.00
+  Vendor: ONONCHI ORIMONOSHO
+  vendor_total_across_all_offices: 174270.0
+  vendor_distinct_offices: 1
+  vendor_transaction_count: 33
+  quarters: 2024Q3, 2024Q4, 2025Q1, 2025Q2, 2025Q3, 2025Q4, 2026Q1, 2026Q2, 2026Q3
+
+[HIGH] E. Rare vendor
+  Carlos A. Gimenez (R-FL), bioguide: G000593
+  Paid LUCKY START ENTERPRISES $174,195 — vendor used by only 1 office(s) total
+  Amount: $174,195.00
+  Vendor: LUCKY START ENTERPRISES
+  vendor_total_across_all_offices: 174195.0
+  vendor_distinct_offices: 1
+  vendor_transaction_count: 28
+  quarters: 2024Q3, 2024Q4, 2025Q1, 2025Q2, 2025Q3, 2025Q4, 2026Q1, 2026Q2, 2026Q3
+
+[HIGH] E. Rare vendor
+  Mike Carey (R-OH), bioguide: C001126
+  Paid COLUMBUS EAST TOWN OP & F $174,042 — vendor used by only 1 office(s) total
+  Amount: $174,041.96
+  Vendor: COLUMBUS EAST TOWN OP & F
+  vendor_total_across_all_offices: 174041.96
+  vendor_distinct_offices: 1
+  vendor_transaction_count: 46
+  quarters: 2024Q3, 2024Q4, 2025Q1, 2025Q2, 2025Q3, 2025Q4, 2026Q1, 2026Q2, 2026Q3
+
+[HIGH] E. Rare vendor
+  Nydia M. Velázquez (D-NY), bioguide: V000081
+  Paid JIM ADAMS $173,633 — vendor used by only 1 office(s) total
+  Amount: $173,633.14
+  Vendor: JIM ADAMS
+  vendor_total_across_all_offices: 173633.14
+  vendor_distinct_offices: 1
+  vendor_transaction_count: 51
+  quarters: 2024Q3, 2024Q4, 2025Q1, 2025Q2, 2025Q3, 2025Q4, 2026Q1, 2026Q2, 2026Q3
+
+[HIGH] E. Rare vendor
+  Sam T. Liccardo (D-CA), bioguide: L000607
+  Paid WINCHESTER PLAZA $172,752 — vendor used by only 1 office(s) total
+  Amount: $172,752.00
+  Vendor: WINCHESTER PLAZA
+  vendor_total_across_all_offices: 172752.0
+  vendor_distinct_offices: 1
+  vendor_transaction_count: 20
+  quarters: 2025Q1, 2025Q2, 2025Q3, 2025Q4, 2026Q1, 2026Q2, 2026Q3
+
+[HIGH] E. Rare vendor
+  Mark Pocan (D-WI), bioguide: P000607
+  Paid URBAN LAND INTEREST $172,724 — vendor used by only 1 office(s) total
+  Amount: $172,724.16
+  Vendor: URBAN LAND INTEREST
+  vendor_total_across_all_offices: 172724.16
+  vendor_distinct_offices: 1
+  vendor_transaction_count: 55
+  quarters: 2024Q3, 2024Q4, 2025Q1, 2025Q2, 2025Q3, 2025Q4, 2026Q1, 2026Q2, 2026Q3
+
+[HIGH] E. Rare vendor
+  Pramila Jayapal (D-WA), bioguide: J000298
+  Paid CLISE INC & HAMMER $171,826 — vendor used by only 1 office(s) total
+  Amount: $171,825.68
+  Vendor: CLISE INC & HAMMER
+  vendor_total_across_all_offices: 171825.68
+  vendor_distinct_offices: 1
+  vendor_transaction_count: 28
+  quarters: 2024Q3, 2024Q4, 2025Q1, 2025Q2, 2025Q3, 2025Q4, 2026Q1, 2026Q2, 2026Q3
+
+[HIGH] E. Rare vendor
+  Jamie Raskin (D-MD), bioguide: R000606
+  Paid BSREP II OFFICE HOLDINGS $171,172 — vendor used by only 1 office(s) total
+  Amount: $171,171.89
+  Vendor: BSREP II OFFICE HOLDINGS
+  vendor_total_across_all_offices: 171171.89
+  vendor_distinct_offices: 1
+  vendor_transaction_count: 27
+  quarters: 2024Q3, 2024Q4, 2025Q3, 2025Q4, 2026Q1, 2026Q2, 2026Q3
+
+[HIGH] E. Rare vendor
+  Mark Takano (D-CA), bioguide: T000472
+  Paid COUNTY OF RIVERSIDE $171,122 — vendor used by only 1 office(s) total
+  Amount: $171,122.25
+  Vendor: COUNTY OF RIVERSIDE
+  vendor_total_across_all_offices: 171122.25
+  vendor_distinct_offices: 1
+  vendor_transaction_count: 27
+  quarters: 2024Q3, 2024Q4, 2025Q2, 2025Q3, 2025Q4, 2026Q1, 2026Q2, 2026Q3
+
+[HIGH] E. Rare vendor
+  Daniel S. Goldman (D-NY), bioguide: G000599
+  Paid 1 10 BUSH TERMINAL OWNER $170,616 — vendor used by only 1 office(s) total
+  Amount: $170,616.18
+  Vendor: 1 10 BUSH TERMINAL OWNER
+  vendor_total_across_all_offices: 170616.18
+  vendor_distinct_offices: 1
+  vendor_transaction_count: 21
+  quarters: 2025Q1, 2025Q2, 2025Q3, 2025Q4, 2026Q1, 2026Q2, 2026Q3
+
+[HIGH] E. Rare vendor
+  Veronica Escobar (D-TX), bioguide: E000299
+  Paid MILLS PLAZA PROPERTIES VII $170,352 — vendor used by only 1 office(s) total
+  Amount: $170,352.22
+  Vendor: MILLS PLAZA PROPERTIES VII
+  vendor_total_across_all_offices: 170352.22
+  vendor_distinct_offices: 1
+  vendor_transaction_count: 30
+  quarters: 2024Q3, 2024Q4, 2025Q1, 2025Q2, 2025Q3, 2025Q4, 2026Q1, 2026Q2, 2026Q3
+
+[HIGH] E. Rare vendor
+  Alma S. Adams (D-NC), bioguide: A000370
+  Paid CRS OFFICE CENTER IV $169,467 — vendor used by only 1 office(s) total
+  Amount: $169,467.08
+  Vendor: CRS OFFICE CENTER IV
+  vendor_total_across_all_offices: 169467.08
+  vendor_distinct_offices: 1
+  vendor_transaction_count: 21
+  quarters: 2025Q1, 2025Q2, 2025Q3, 2025Q4, 2026Q1, 2026Q2, 2026Q3
+
+[HIGH] E. Rare vendor
+  Vern Buchanan (R-FL), bioguide: B001260
+  Paid BPE HOLDINGS LWR $167,231 — vendor used by only 1 office(s) total
+  Amount: $167,231.21
+  Vendor: BPE HOLDINGS LWR
+  vendor_total_across_all_offices: 167231.21
+  vendor_distinct_offices: 1
+  vendor_transaction_count: 28
+  quarters: 2024Q3, 2024Q4, 2025Q1, 2025Q2, 2025Q3, 2025Q4, 2026Q1, 2026Q2, 2026Q3
+
+[HIGH] E. Rare vendor
+  Stephen F. Lynch (D-MA), bioguide: L000562
+  Paid VERTEX PHARMACEUTICALS $167,153 — vendor used by only 1 office(s) total
+  Amount: $167,153.00
+  Vendor: VERTEX PHARMACEUTICALS
+  vendor_total_across_all_offices: 167153.0
+  vendor_distinct_offices: 1
+  vendor_transaction_count: 28
+  quarters: 2024Q3, 2024Q4, 2025Q1, 2025Q2, 2025Q3, 2025Q4, 2026Q1, 2026Q2, 2026Q3
+
+[HIGH] E. Rare vendor
+  Andrew R. Garbarino (R-NY), bioguide: G000597
+  Paid TEC HOLDINGS $166,250 — vendor used by only 1 office(s) total
+  Amount: $166,250.00
+  Vendor: TEC HOLDINGS
+  vendor_total_across_all_offices: 166250.0
+  vendor_distinct_offices: 1
+  vendor_transaction_count: 28
+  quarters: 2024Q3, 2024Q4, 2025Q1, 2025Q2, 2025Q3, 2025Q4, 2026Q1, 2026Q2, 2026Q3
+
+[HIGH] E. Rare vendor
+  Emilia Strong Sykes (D-OH), bioguide: S001223
+  Paid AKRON MAIN PLACE DEVELOPMENT $166,147 — vendor used by only 1 office(s) total
+  Amount: $166,147.01
+  Vendor: AKRON MAIN PLACE DEVELOPMENT
+  vendor_total_across_all_offices: 166147.01
+  vendor_distinct_offices: 1
+  vendor_transaction_count: 90
+  quarters: 2024Q3, 2024Q4, 2025Q1, 2025Q2, 2025Q3, 2025Q4, 2026Q1, 2026Q2, 2026Q3
+
+[HIGH] E. Rare vendor
+  Steve Scalise (R-LA), bioguide: S001176
+  Paid STEWART DEVELOPMENT $166,130 — vendor used by only 1 office(s) total
+  Amount: $166,129.74
+  Vendor: STEWART DEVELOPMENT
+  vendor_total_across_all_offices: 166129.74
+  vendor_distinct_offices: 1
+  vendor_transaction_count: 28
+  quarters: 2024Q3, 2024Q4, 2025Q1, 2025Q2, 2025Q3, 2025Q4, 2026Q1, 2026Q2, 2026Q3
+
+[HIGH] E. Rare vendor
+  Linda T. Sánchez (D-CA), bioguide: S001156
+  Paid WHITTIER MEDICAL $164,213 — vendor used by only 1 office(s) total
+  Amount: $164,213.00
+  Vendor: WHITTIER MEDICAL
+  vendor_total_across_all_offices: 164213.0
+  vendor_distinct_offices: 1
+  vendor_transaction_count: 29
+  quarters: 2024Q3, 2024Q4, 2025Q1, 2025Q2, 2025Q3, 2025Q4, 2026Q1, 2026Q2, 2026Q3
+
+[HIGH] E. Rare vendor
+  Jason Crow (D-CO), bioguide: C001121
+  Paid DALLAS HARTFORD $164,184 — vendor used by only 1 office(s) total
+  Amount: $164,183.74
+  Vendor: DALLAS HARTFORD
+  vendor_total_across_all_offices: 164183.74
+  vendor_distinct_offices: 1
+  vendor_transaction_count: 28
+  quarters: 2024Q3, 2024Q4, 2025Q1, 2025Q2, 2025Q3, 2025Q4, 2026Q1, 2026Q2, 2026Q3
+
+[HIGH] E. Rare vendor
+  Stacey E. Plaskett (D-VI), bioguide: P000610
+  Paid PORT OF SALE $162,955 — vendor used by only 1 office(s) total
+  Amount: $162,955.14
+  Vendor: PORT OF SALE
+  vendor_total_across_all_offices: 162955.14
+  vendor_distinct_offices: 1
+  vendor_transaction_count: 27
+  quarters: 2024Q3, 2024Q4, 2025Q1, 2025Q2, 2025Q3, 2025Q4, 2026Q1, 2026Q2, 2026Q3
+
+[HIGH] E. Rare vendor
+  Darren Soto (D-FL), bioguide: S001200
+  Paid CITY OF KISSIMMEE $160,968 — vendor used by only 1 office(s) total
+  Amount: $160,967.52
+  Vendor: CITY OF KISSIMMEE
+  vendor_total_across_all_offices: 160967.52
+  vendor_distinct_offices: 1
+  vendor_transaction_count: 27
+  quarters: 2024Q3, 2024Q4, 2025Q1, 2025Q2, 2025Q3, 2025Q4, 2026Q1, 2026Q2, 2026Q3
+
+[HIGH] E. Rare vendor
+  Zoe Lofgren (D-CA), bioguide: L000397
+  Paid DAVID L NEVIS AND CHERYL A NEVIS $160,083 — vendor used by only 1 office(s) total
+  Amount: $160,083.00
+  Vendor: DAVID L NEVIS AND CHERYL A NEVIS
+  vendor_total_across_all_offices: 160083.0
+  vendor_distinct_offices: 1
+  vendor_transaction_count: 27
+  quarters: 2024Q3, 2024Q4, 2025Q1, 2025Q2, 2025Q3, 2025Q4, 2026Q1, 2026Q2, 2026Q3
+
+[HIGH] E. Rare vendor
+  Maxwell Frost (D-FL), bioguide: F000476
+  Paid NCR BUILDING ORLANDO $159,885 — vendor used by only 1 office(s) total
+  Amount: $159,885.00
+  Vendor: NCR BUILDING ORLANDO
+  vendor_total_across_all_offices: 159885.0
+  vendor_distinct_offices: 1
+  vendor_transaction_count: 28
+  quarters: 2024Q3, 2024Q4, 2025Q1, 2025Q2, 2025Q3, 2025Q4, 2026Q1, 2026Q2, 2026Q3
+
+[HIGH] E. Rare vendor
+  Bradley Scott Schneider (D-IL), bioguide: S001190
+  Paid LAMASH 111 INVESTORS $159,777 — vendor used by only 1 office(s) total
+  Amount: $159,777.34
+  Vendor: LAMASH 111 INVESTORS
+  vendor_total_across_all_offices: 159777.34
+  vendor_distinct_offices: 1
+  vendor_transaction_count: 28
+  quarters: 2024Q3, 2024Q4, 2025Q1, 2025Q2, 2025Q3, 2025Q4, 2026Q1, 2026Q2, 2026Q3
+
+[HIGH] E. Rare vendor
+  Wesley Hunt (R-TX), bioguide: H001095
+  Paid 5599 SAN FELIPE $158,263 — vendor used by only 1 office(s) total
+  Amount: $158,262.91
+  Vendor: 5599 SAN FELIPE
+  vendor_total_across_all_offices: 158262.91
+  vendor_distinct_offices: 1
+  vendor_transaction_count: 29
+  quarters: 2024Q3, 2024Q4, 2025Q1, 2025Q2, 2025Q3, 2025Q4, 2026Q1, 2026Q2, 2026Q3
+
+[HIGH] E. Rare vendor
+  Nancy Mace (R-SC), bioguide: M000194
+  Paid 900 IPD INVESTORS $157,935 — vendor used by only 1 office(s) total
+  Amount: $157,934.58
+  Vendor: 900 IPD INVESTORS
+  vendor_total_across_all_offices: 157934.58
+  vendor_distinct_offices: 1
+  vendor_transaction_count: 21
+  quarters: 2025Q1, 2025Q2, 2025Q3, 2025Q4, 2026Q1, 2026Q2, 2026Q3
+
+[HIGH] E. Rare vendor
+  J. Luis Correa (D-CA), bioguide: C001110
+  Paid RANCHO SANTIAGO COMMUNITY COLLEGE DIST $157,569 — vendor used by only 1 office(s) total
+  Amount: $157,569.18
+  Vendor: RANCHO SANTIAGO COMMUNITY COLLEGE DIST
+  vendor_total_across_all_offices: 157569.18
+  vendor_distinct_offices: 1
+  vendor_transaction_count: 28
+  quarters: 2024Q3, 2024Q4, 2025Q2, 2025Q3, 2025Q4, 2026Q1, 2026Q2, 2026Q3
+
+[HIGH] E. Rare vendor
+  Shontel M. Brown (D-OH), bioguide: B001313
+  Paid WATER TOWER PLAZA $156,796 — vendor used by only 1 office(s) total
+  Amount: $156,796.02
+  Vendor: WATER TOWER PLAZA
+  vendor_total_across_all_offices: 156796.02
+  vendor_distinct_offices: 1
+  vendor_transaction_count: 27
+  quarters: 2024Q3, 2024Q4, 2025Q1, 2025Q2, 2025Q3, 2025Q4, 2026Q1, 2026Q2, 2026Q3
+
+[HIGH] E. Rare vendor
+  André Carson (D-IN), bioguide: C001072
+  Paid CENTER TOWNSHIP TRUSTEE S OFFICE $156,000 — vendor used by only 1 office(s) total
+  Amount: $156,000.00
+  Vendor: CENTER TOWNSHIP TRUSTEE S OFFICE
+  vendor_total_across_all_offices: 156000.0
+  vendor_distinct_offices: 1
+  vendor_transaction_count: 27
+  quarters: 2024Q3, 2024Q4, 2025Q1, 2025Q2, 2025Q3, 2025Q4, 2026Q1, 2026Q2, 2026Q3
+
+[HIGH] E. Rare vendor
+  Debbie Dingell (D-MI), bioguide: D000624
+  Paid HBOC $155,961 — vendor used by only 1 office(s) total
+  Amount: $155,960.69
+  Vendor: HBOC
+  vendor_total_across_all_offices: 155960.69
+  vendor_distinct_offices: 1
+  vendor_transaction_count: 29
+  quarters: 2024Q3, 2024Q4, 2025Q1, 2025Q2, 2025Q3, 2025Q4, 2026Q1, 2026Q2, 2026Q3
+
+[HIGH] E. Rare vendor
+  Young Kim (R-CA), bioguide: K000397
+  Paid KRAEMER II $155,001 — vendor used by only 1 office(s) total
+  Amount: $155,001.00
+  Vendor: KRAEMER II
+  vendor_total_across_all_offices: 155001.0
+  vendor_distinct_offices: 1
+  vendor_transaction_count: 27
+  quarters: 2024Q3, 2024Q4, 2025Q1, 2025Q2, 2025Q3, 2025Q4, 2026Q1, 2026Q2, 2026Q3
+
+[HIGH] E. Rare vendor
+  Alexandria Ocasio-Cortez (D-NY), bioguide: O000172
+  Paid LAFAYETTE AVENUE $154,098 — vendor used by only 1 office(s) total
+  Amount: $154,098.49
+  Vendor: LAFAYETTE AVENUE
+  vendor_total_across_all_offices: 154098.49
+  vendor_distinct_offices: 1
+  vendor_transaction_count: 28
+  quarters: 2024Q3, 2024Q4, 2025Q1, 2025Q2, 2025Q3, 2025Q4, 2026Q1, 2026Q2, 2026Q3
+
+[HIGH] E. Rare vendor
+  Stephanie I. Bice (R-OK), bioguide: B000740
+  Paid CORPORATE TOWER $152,567 — vendor used by only 1 office(s) total
+  Amount: $152,566.87
+  Vendor: CORPORATE TOWER
+  vendor_total_across_all_offices: 152566.87
+  vendor_distinct_offices: 1
+  vendor_transaction_count: 32
+  quarters: 2025Q1, 2025Q2, 2025Q3, 2025Q4, 2026Q1, 2026Q2, 2026Q3
+
+[HIGH] E. Rare vendor
+  Greg Stanton (D-AZ), bioguide: S001211
+  Paid 1220 SOUTH ALMA SCHOOL $150,985 — vendor used by only 1 office(s) total
+  Amount: $150,984.72
+  Vendor: 1220 SOUTH ALMA SCHOOL
+  vendor_total_across_all_offices: 150984.72
+  vendor_distinct_offices: 1
+  vendor_transaction_count: 55
+  quarters: 2024Q3, 2024Q4, 2025Q1, 2025Q2, 2025Q3, 2025Q4, 2026Q1, 2026Q2, 2026Q3
+
+[HIGH] E. Rare vendor
+  Nellie Pou (D-NJ), bioguide: P000621
+  Paid MVAR MEDIA $150,727 — vendor used by only 1 office(s) total
+  Amount: $150,726.57
+  Vendor: MVAR MEDIA
+  vendor_total_across_all_offices: 150726.57
+  vendor_distinct_offices: 1
+  vendor_transaction_count: 7
+  quarters: 2026Q3
+
+[HIGH] E. Rare vendor
+  Tom Cole (R-OK), bioguide: C001053
+  Paid LEGACY BUSINESS PARK $150,442 — vendor used by only 1 office(s) total
+  Amount: $150,441.86
+  Vendor: LEGACY BUSINESS PARK
+  vendor_total_across_all_offices: 150441.86
+  vendor_distinct_offices: 1
+  vendor_transaction_count: 25
+  quarters: 2024Q4, 2025Q1, 2025Q2, 2025Q3, 2025Q4, 2026Q1, 2026Q2, 2026Q3
+
+[HIGH] E. Rare vendor
+  Becca Balint (D-VT), bioguide: B001318
+  Paid HOWARD OPERA HOUSE ASSOCIATES $149,620 — vendor used by only 1 office(s) total
+  Amount: $149,620.19
+  Vendor: HOWARD OPERA HOUSE ASSOCIATES
+  vendor_total_across_all_offices: 149620.19
+  vendor_distinct_offices: 1
+  vendor_transaction_count: 32
+  quarters: 2024Q3, 2024Q4, 2025Q1, 2025Q2, 2025Q3, 2025Q4, 2026Q1, 2026Q2, 2026Q3
+
+[HIGH] E. Rare vendor
+  Dale W. Strong (R-AL), bioguide: S001220
+  Paid 2101 CLINTON $149,588 — vendor used by only 1 office(s) total
+  Amount: $149,588.50
+  Vendor: 2101 CLINTON
+  vendor_total_across_all_offices: 149588.5
+  vendor_distinct_offices: 1
+  vendor_transaction_count: 28
+  quarters: 2024Q3, 2024Q4, 2025Q1, 2025Q2, 2025Q3, 2025Q4, 2026Q1, 2026Q2, 2026Q3
+
+[HIGH] E. Rare vendor
+  Ami Bera (D-CA), bioguide: B001287
+  Paid CAL CENTER INVESTORS $149,220 — vendor used by only 1 office(s) total
+  Amount: $149,220.35
+  Vendor: CAL CENTER INVESTORS
+  vendor_total_across_all_offices: 149220.35
+  vendor_distinct_offices: 1
+  vendor_transaction_count: 28
+  quarters: 2024Q3, 2024Q4, 2025Q1, 2025Q2, 2025Q3, 2025Q4, 2026Q1, 2026Q2, 2026Q3
+
+[HIGH] E. Rare vendor
+  Brittany Pettersen (D-CO), bioguide: P000620
+  Paid FIRSTBANK $148,553 — vendor used by only 1 office(s) total
+  Amount: $148,552.95
+  Vendor: FIRSTBANK
+  vendor_total_across_all_offices: 148552.95
+  vendor_distinct_offices: 1
+  vendor_transaction_count: 29
+  quarters: 2024Q3, 2024Q4, 2025Q1, 2025Q2, 2025Q3, 2025Q4, 2026Q1, 2026Q2, 2026Q3
+
+[HIGH] E. Rare vendor
+  Clay Higgins (R-LA), bioguide: H001077
+  Paid CHASE TOWER $148,432 — vendor used by only 1 office(s) total
+  Amount: $148,432.44
+  Vendor: CHASE TOWER
+  vendor_total_across_all_offices: 148432.44
+  vendor_distinct_offices: 1
+  vendor_transaction_count: 62
+  quarters: 2024Q3, 2024Q4, 2025Q1, 2025Q2, 2025Q3, 2025Q4, 2026Q1, 2026Q2, 2026Q3
+
+[HIGH] E. Rare vendor
+  Rosa L. DeLauro (D-CT), bioguide: D000216
+  Paid 59 ELM STREET PARTNERS $146,700 — vendor used by only 1 office(s) total
+  Amount: $146,700.00
+  Vendor: 59 ELM STREET PARTNERS
+  vendor_total_across_all_offices: 146700.0
+  vendor_distinct_offices: 1
+  vendor_transaction_count: 27
+  quarters: 2024Q3, 2024Q4, 2025Q1, 2025Q2, 2025Q3, 2025Q4, 2026Q1, 2026Q2, 2026Q3
+
+[HIGH] E. Rare vendor
+  Dave Min (D-CA), bioguide: M001241
+  Paid COAST COMMUNITY COLLEGE DISTRICT $146,046 — vendor used by only 1 office(s) total
+  Amount: $146,046.10
+  Vendor: COAST COMMUNITY COLLEGE DISTRICT
+  vendor_total_across_all_offices: 146046.1
+  vendor_distinct_offices: 1
+  vendor_transaction_count: 20
+  quarters: 2025Q1, 2025Q2, 2025Q3, 2025Q4, 2026Q1, 2026Q2, 2026Q3
+
+[HIGH] E. Rare vendor
+  Tom Emmer (R-MN), bioguide: E000294
+  Paid ROCHESTER STREET COMMERCIAL $145,890 — vendor used by only 1 office(s) total
+  Amount: $145,889.62
+  Vendor: ROCHESTER STREET COMMERCIAL
+  vendor_total_across_all_offices: 145889.62
+  vendor_distinct_offices: 1
+  vendor_transaction_count: 28
+  quarters: 2024Q3, 2024Q4, 2025Q1, 2025Q2, 2025Q3, 2025Q4, 2026Q1, 2026Q2, 2026Q3
+
+[HIGH] E. Rare vendor
+  Hakeem S. Jeffries (D-NY), bioguide: J000294
+  Paid TRIO PRODUCTIONS $145,475 — vendor used by only 1 office(s) total
+  Amount: $145,475.00
+  Vendor: TRIO PRODUCTIONS
+  vendor_total_across_all_offices: 145475.0
+  vendor_distinct_offices: 1
+  vendor_transaction_count: 5
+  quarters: 2024Q3, 2025Q3, 2026Q2, 2026Q3
+
+[HIGH] E. Rare vendor
+  James C. Moylan (R-GU), bioguide: M001219
+  Paid LANDSCAPE MANAGEMENT SYSTEMS $145,200 — vendor used by only 1 office(s) total
+  Amount: $145,200.00
+  Vendor: LANDSCAPE MANAGEMENT SYSTEMS
+  vendor_total_across_all_offices: 145200.0
+  vendor_distinct_offices: 1
+  vendor_transaction_count: 8
+  quarters: 2026Q1, 2026Q2, 2026Q3
+
+[HIGH] E. Rare vendor
+  Donald Norcross (D-NJ), bioguide: N000188
+  Paid 3510 WOODCREST $145,064 — vendor used by only 1 office(s) total
+  Amount: $145,063.87
+  Vendor: 3510 WOODCREST
+  vendor_total_across_all_offices: 145063.87
+  vendor_distinct_offices: 1
+  vendor_transaction_count: 44
+  quarters: 2024Q3, 2024Q4, 2025Q1, 2025Q2, 2025Q3, 2025Q4, 2026Q1, 2026Q2, 2026Q3
+
+[HIGH] E. Rare vendor
+  Brian K. Fitzpatrick (R-PA), bioguide: F000466
+  Paid 1717 OSS RE $144,532 — vendor used by only 1 office(s) total
+  Amount: $144,531.54
+  Vendor: 1717 OSS RE
+  vendor_total_across_all_offices: 144531.54
+  vendor_distinct_offices: 1
+  vendor_transaction_count: 27
+  quarters: 2024Q3, 2024Q4, 2025Q1, 2025Q2, 2025Q3, 2025Q4, 2026Q1, 2026Q2, 2026Q3
+
+[HIGH] E. Rare vendor
+  Joe Neguse (D-CO), bioguide: N000191
+  Paid WALNUT OFFICES $144,069 — vendor used by only 1 office(s) total
+  Amount: $144,069.21
+  Vendor: WALNUT OFFICES
+  vendor_total_across_all_offices: 144069.21
+  vendor_distinct_offices: 1
+  vendor_transaction_count: 54
+  quarters: 2024Q3, 2024Q4, 2025Q1, 2025Q2, 2025Q3, 2025Q4, 2026Q1, 2026Q2, 2026Q3
+
+[HIGH] E. Rare vendor
+  Robin L. Kelly (D-IL), bioguide: K000385
+  Paid IMPERIAL REALTY $143,834 — vendor used by only 1 office(s) total
+  Amount: $143,834.00
+  Vendor: IMPERIAL REALTY
+  vendor_total_across_all_offices: 143834.0
+  vendor_distinct_offices: 1
+  vendor_transaction_count: 29
+  quarters: 2024Q3, 2024Q4, 2025Q1, 2025Q2, 2025Q3, 2025Q4, 2026Q1, 2026Q2, 2026Q3
+
+[HIGH] E. Rare vendor
+  Morgan Luttrell (R-TX), bioguide: L000603
+  Paid HIGH STAR $143,605 — vendor used by only 1 office(s) total
+  Amount: $143,605.44
+  Vendor: HIGH STAR
+  vendor_total_across_all_offices: 143605.44
+  vendor_distinct_offices: 1
+  vendor_transaction_count: 28
+  quarters: 2024Q3, 2024Q4, 2025Q1, 2025Q2, 2025Q3, 2025Q4, 2026Q1, 2026Q2, 2026Q3
+
+[HIGH] E. Rare vendor
+  Ashley Hinson (R-IA), bioguide: H001091
+  Paid PXI $143,584 — vendor used by only 1 office(s) total
+  Amount: $143,584.00
+  Vendor: PXI
+  vendor_total_across_all_offices: 143584.0
+  vendor_distinct_offices: 1
+  vendor_transaction_count: 18
+  quarters: 2024Q4, 2025Q2, 2025Q3, 2025Q4, 2026Q1, 2026Q3
+
+[HIGH] E. Rare vendor
+  Robert Garcia (D-CA), bioguide: G000598
+  Paid HARBOR DEPT OF THE CITY OF LONG BEACH $143,570 — vendor used by only 1 office(s) total
+  Amount: $143,570.00
+  Vendor: HARBOR DEPT OF THE CITY OF LONG BEACH
+  vendor_total_across_all_offices: 143570.0
+  vendor_distinct_offices: 1
+  vendor_transaction_count: 28
+  quarters: 2024Q3, 2024Q4, 2025Q2, 2025Q3, 2025Q4, 2026Q1, 2026Q2, 2026Q3
+
+[HIGH] E. Rare vendor
+  Robert C. "Bobby" Scott (D-VA), bioguide: S000185
+  Paid TSO NEWPORT MARITIME $143,425 — vendor used by only 1 office(s) total
+  Amount: $143,424.63
+  Vendor: TSO NEWPORT MARITIME
+  vendor_total_across_all_offices: 143424.63
+  vendor_distinct_offices: 1
+  vendor_transaction_count: 27
+  quarters: 2024Q3, 2024Q4, 2025Q1, 2025Q2, 2025Q3, 2025Q4, 2026Q1, 2026Q2, 2026Q3
+
+[HIGH] E. Rare vendor
+  John B. Larson (D-CT), bioguide: L000557
+  Paid GOODWIN UNIVERSITY $143,248 — vendor used by only 1 office(s) total
+  Amount: $143,248.00
+  Vendor: GOODWIN UNIVERSITY
+  vendor_total_across_all_offices: 143248.0
+  vendor_distinct_offices: 1
+  vendor_transaction_count: 29
+  quarters: 2024Q3, 2024Q4, 2025Q2, 2025Q3, 2025Q4, 2026Q1, 2026Q2, 2026Q3
+
+[HIGH] E. Rare vendor
+  Salud O. Carbajal (D-CA), bioguide: C001112
+  Paid PRESIDIO PROPERTIES OF SANTA BARBARA $142,872 — vendor used by only 1 office(s) total
+  Amount: $142,872.00
+  Vendor: PRESIDIO PROPERTIES OF SANTA BARBARA
+  vendor_total_across_all_offices: 142872.0
+  vendor_distinct_offices: 1
+  vendor_transaction_count: 27
+  quarters: 2024Q3, 2024Q4, 2025Q1, 2025Q2, 2025Q3, 2025Q4, 2026Q1, 2026Q2, 2026Q3
+
+[HIGH] E. Rare vendor
+  Haley M. Stevens (D-MI), bioguide: S001215
+  Paid COLLEGE PARK OFFICE CENTER $142,756 — vendor used by only 1 office(s) total
+  Amount: $142,755.92
+  Vendor: COLLEGE PARK OFFICE CENTER
+  vendor_total_across_all_offices: 142755.92
+  vendor_distinct_offices: 1
+  vendor_transaction_count: 54
+  quarters: 2024Q3, 2024Q4, 2025Q1, 2025Q2, 2025Q3, 2025Q4, 2026Q1, 2026Q2, 2026Q3
+
+[HIGH] E. Rare vendor
+  Rick Larsen (D-WA), bioguide: L000560
+  Paid CITY OF EVERETT TREASURER $142,207 — vendor used by only 1 office(s) total
+  Amount: $142,207.45
+  Vendor: CITY OF EVERETT TREASURER
+  vendor_total_across_all_offices: 142207.45
+  vendor_distinct_offices: 1
+  vendor_transaction_count: 30
+  quarters: 2024Q3, 2024Q4, 2025Q1, 2025Q3, 2025Q4, 2026Q1, 2026Q2, 2026Q3
+
+[HIGH] E. Rare vendor
+  Seth Moulton (D-MA), bioguide: M001196
+  Paid GOLDBERG BROTHERS REAL ESTATE $142,104 — vendor used by only 1 office(s) total
+  Amount: $142,103.91
+  Vendor: GOLDBERG BROTHERS REAL ESTATE
+  vendor_total_across_all_offices: 142103.91
+  vendor_distinct_offices: 1
+  vendor_transaction_count: 32
+  quarters: 2024Q3, 2024Q4, 2025Q1, 2025Q2, 2025Q3, 2025Q4, 2026Q1, 2026Q2, 2026Q3
+
+[HIGH] E. Rare vendor
+  Thomas R. Suozzi (D-NY), bioguide: S001201
+  Paid 51 GLEN $141,308 — vendor used by only 1 office(s) total
+  Amount: $141,307.50
+  Vendor: 51 GLEN
+  vendor_total_across_all_offices: 141307.5
+  vendor_distinct_offices: 1
+  vendor_transaction_count: 54
+  quarters: 2024Q3, 2024Q4, 2025Q1, 2025Q2, 2025Q3, 2025Q4, 2026Q1, 2026Q2, 2026Q3
+
+[HIGH] E. Rare vendor
+  Monica De La Cruz (R-TX), bioguide: D000594
+  Paid COMMERCE CENTER WEST $140,935 — vendor used by only 1 office(s) total
+  Amount: $140,935.34
+  Vendor: COMMERCE CENTER WEST
+  vendor_total_across_all_offices: 140935.34
+  vendor_distinct_offices: 1
+  vendor_transaction_count: 50
+  quarters: 2024Q3, 2024Q4, 2025Q1, 2025Q2, 2025Q3, 2025Q4, 2026Q1, 2026Q2, 2026Q3
+
+[HIGH] E. Rare vendor
+  W. Gregory Steube (R-FL), bioguide: S001214
+  Paid LEE WETHERINGTON HOMES $140,577 — vendor used by only 1 office(s) total
+  Amount: $140,576.76
+  Vendor: LEE WETHERINGTON HOMES
+  vendor_total_across_all_offices: 140576.76
+  vendor_distinct_offices: 1
+  vendor_transaction_count: 27
+  quarters: 2024Q3, 2024Q4, 2025Q1, 2025Q2, 2025Q3, 2025Q4, 2026Q1, 2026Q2, 2026Q3
+
+[HIGH] E. Rare vendor
+  Shri Thanedar (D-MI), bioguide: T000488
+  Paid 400 MONROE LIMITED PARTNERSHIP $140,420 — vendor used by only 1 office(s) total
+  Amount: $140,420.00
+  Vendor: 400 MONROE LIMITED PARTNERSHIP
+  vendor_total_across_all_offices: 140420.0
+  vendor_distinct_offices: 1
+  vendor_transaction_count: 28
+  quarters: 2024Q3, 2024Q4, 2025Q1, 2025Q2, 2025Q3, 2025Q4, 2026Q1, 2026Q2, 2026Q3
+
+[HIGH] E. Rare vendor
+  Troy A. Carter (D-LA), bioguide: C001125
+  Paid POYDRAS CENTER $139,875 — vendor used by only 1 office(s) total
+  Amount: $139,874.91
+  Vendor: POYDRAS CENTER
+  vendor_total_across_all_offices: 139874.91
+  vendor_distinct_offices: 1
+  vendor_transaction_count: 32
+  quarters: 2024Q3, 2024Q4, 2025Q1, 2025Q2, 2025Q3, 2025Q4, 2026Q1, 2026Q2, 2026Q3
+
+[HIGH] E. Rare vendor
+  Glenn Ivey (D-MD), bioguide: I000058
+  Paid 4301 GARDEN CITY DRIVE $138,978 — vendor used by only 1 office(s) total
+  Amount: $138,978.18
+  Vendor: 4301 GARDEN CITY DRIVE
+  vendor_total_across_all_offices: 138978.18
+  vendor_distinct_offices: 1
+  vendor_transaction_count: 21
+  quarters: 2025Q1, 2025Q2, 2025Q3, 2025Q4, 2026Q1, 2026Q2, 2026Q3
+
+[HIGH] E. Rare vendor
+  Marcy Kaptur (D-OH), bioguide: K000009
+  Paid COLOR BARS $138,797 — vendor used by only 1 office(s) total
+  Amount: $138,797.00
+  Vendor: COLOR BARS
+  vendor_total_across_all_offices: 138797.0
+  vendor_distinct_offices: 1
+  vendor_transaction_count: 2
+  quarters: 2026Q3
+
+[HIGH] E. Rare vendor
+  Darrell Issa (R-CA), bioguide: I000056
+  Paid COVEY COMMERCIAL $137,636 — vendor used by only 1 office(s) total
+  Amount: $137,635.93
+  Vendor: COVEY COMMERCIAL
+  vendor_total_across_all_offices: 137635.93
+  vendor_distinct_offices: 1
+  vendor_transaction_count: 39
+  quarters: 2025Q1, 2025Q2, 2025Q3, 2025Q4, 2026Q1, 2026Q2, 2026Q3
+
+[HIGH] E. Rare vendor
+  Ilhan Omar (D-MN), bioguide: O000173
+  Paid SABATHANI COMMUNITY CENTER $137,433 — vendor used by only 1 office(s) total
+  Amount: $137,432.70
+  Vendor: SABATHANI COMMUNITY CENTER
+  vendor_total_across_all_offices: 137432.7
+  vendor_distinct_offices: 1
+  vendor_transaction_count: 27
+  quarters: 2024Q3, 2024Q4, 2025Q1, 2025Q2, 2025Q3, 2025Q4, 2026Q1, 2026Q2, 2026Q3
+
+[HIGH] E. Rare vendor
+  Gabe Amo (D-RI), bioguide: A000380
+  Paid ALTUS REALTY $137,040 — vendor used by only 1 office(s) total
+  Amount: $137,040.49
+  Vendor: ALTUS REALTY
+  vendor_total_across_all_offices: 137040.49
+  vendor_distinct_offices: 1
+  vendor_transaction_count: 27
+  quarters: 2025Q2, 2025Q3, 2025Q4, 2026Q1, 2026Q2, 2026Q3
+
+[HIGH] E. Rare vendor
+  Al Green (D-TX), bioguide: G000553
+  Paid WYNDHAM HOUSTON NRG MEDI $136,842 — vendor used by only 1 office(s) total
+  Amount: $136,841.59
+  Vendor: WYNDHAM HOUSTON NRG MEDI
+  vendor_total_across_all_offices: 136841.59
+  vendor_distinct_offices: 1
+  vendor_transaction_count: 12
+  quarters: 2024Q3, 2024Q4, 2025Q2, 2025Q4, 2026Q1, 2026Q3
+
+[HIGH] E. Rare vendor
+  Joe Courtney (D-CT), bioguide: C001069
+  Paid MASHANTUCKET PEQUOT TRIBE $136,605 — vendor used by only 1 office(s) total
+  Amount: $136,605.00
+  Vendor: MASHANTUCKET PEQUOT TRIBE
+  vendor_total_across_all_offices: 136605.0
+  vendor_distinct_offices: 1
+  vendor_transaction_count: 21
+  quarters: 2025Q1, 2025Q2, 2025Q3, 2025Q4, 2026Q1, 2026Q2, 2026Q3
+
+[HIGH] E. Rare vendor
+  Suzan K. DelBene (D-WA), bioguide: D000617
+  Paid JG 520 BUILDING $135,327 — vendor used by only 1 office(s) total
+  Amount: $135,327.00
+  Vendor: JG 520 BUILDING
+  vendor_total_across_all_offices: 135327.0
+  vendor_distinct_offices: 1
+  vendor_transaction_count: 23
+  quarters: 2025Q1, 2025Q2, 2025Q3, 2025Q4, 2026Q1, 2026Q2, 2026Q3
+
+[HIGH] E. Rare vendor
+  Michael Lawler (R-NY), bioguide: L000599
+  Paid GLORIOUS SUN BLUE HILL PLAZA $135,076 — vendor used by only 1 office(s) total
+  Amount: $135,075.68
+  Vendor: GLORIOUS SUN BLUE HILL PLAZA
+  vendor_total_across_all_offices: 135075.68
+  vendor_distinct_offices: 1
+  vendor_transaction_count: 30
+  quarters: 2024Q3, 2024Q4, 2025Q1, 2025Q2, 2025Q3, 2025Q4, 2026Q1, 2026Q2, 2026Q3
+
+[HIGH] E. Rare vendor
+  Andy Barr (R-KY), bioguide: B001282
+  Paid OLD ROSEBUD $134,750 — vendor used by only 1 office(s) total
+  Amount: $134,750.00
+  Vendor: OLD ROSEBUD
+  vendor_total_across_all_offices: 134750.0
+  vendor_distinct_offices: 1
+  vendor_transaction_count: 28
+  quarters: 2024Q3, 2024Q4, 2025Q1, 2025Q2, 2025Q3, 2025Q4, 2026Q1, 2026Q2, 2026Q3
+
+[HIGH] E. Rare vendor
+  Mike Johnson (R-LA), bioguide: J000299
+  Paid BEENE OFFICE PARK $134,495 — vendor used by only 1 office(s) total
+  Amount: $134,494.92
+  Vendor: BEENE OFFICE PARK
+  vendor_total_across_all_offices: 134494.92
+  vendor_distinct_offices: 1
+  vendor_transaction_count: 28
+  quarters: 2024Q3, 2024Q4, 2025Q1, 2025Q2, 2025Q3, 2025Q4, 2026Q1, 2026Q2, 2026Q3
+
+[HIGH] E. Rare vendor
+  Harold Rogers (R-KY), bioguide: R000395
+  Paid LIFELINE REALTY $134,316 — vendor used by only 1 office(s) total
+  Amount: $134,315.56
+  Vendor: LIFELINE REALTY
+  vendor_total_across_all_offices: 134315.56
+  vendor_distinct_offices: 1
+  vendor_transaction_count: 31
+  quarters: 2024Q3, 2024Q4, 2025Q1, 2025Q2, 2025Q3, 2025Q4, 2026Q1, 2026Q2, 2026Q3
+
+[HIGH] E. Rare vendor
+  David Scott (D-GA), bioguide: S001157
+  Paid 5 GRESHAM LANDING STOCKBRIDGE $134,019 — vendor used by only 1 office(s) total
+  Amount: $134,018.91
+  Vendor: 5 GRESHAM LANDING STOCKBRIDGE
+  vendor_total_across_all_offices: 134018.91
+  vendor_distinct_offices: 1
+  vendor_transaction_count: 41
+  quarters: 2024Q4, 2025Q1, 2025Q2, 2025Q3, 2025Q4, 2026Q1, 2026Q2, 2026Q3
+
+[HIGH] E. Rare vendor
+  Michael T. McCaul (R-TX), bioguide: M001157
+  Paid BRIAN ALLEN BAILEY $133,875 — vendor used by only 1 office(s) total
+  Amount: $133,875.00
+  Vendor: BRIAN ALLEN BAILEY
+  vendor_total_across_all_offices: 133875.0
+  vendor_distinct_offices: 1
+  vendor_transaction_count: 28
+  quarters: 2024Q3, 2024Q4, 2025Q1, 2025Q2, 2025Q3, 2025Q4, 2026Q1, 2026Q2, 2026Q3
+
+[HIGH] E. Rare vendor
+  Danny K. Davis (D-IL), bioguide: D000096
+  Paid MARIOS BUTCHER SHOP & FOOD CENTER $133,200 — vendor used by only 1 office(s) total
+  Amount: $133,200.00
+  Vendor: MARIOS BUTCHER SHOP & FOOD CENTER
+  vendor_total_across_all_offices: 133200.0
+  vendor_distinct_offices: 1
+  vendor_transaction_count: 27
+  quarters: 2024Q3, 2024Q4, 2025Q1, 2025Q2, 2025Q3, 2025Q4, 2026Q1, 2026Q2, 2026Q3
+
+[HIGH] E. Rare vendor
+  Michael R. Turner (R-OH), bioguide: T000463
+  Paid LWMV LIMITED PARTNERSHIP $132,682 — vendor used by only 1 office(s) total
+  Amount: $132,682.48
+  Vendor: LWMV LIMITED PARTNERSHIP
+  vendor_total_across_all_offices: 132682.48
+  vendor_distinct_offices: 1
+  vendor_transaction_count: 28
+  quarters: 2024Q3, 2024Q4, 2025Q3, 2025Q4, 2026Q1, 2026Q2, 2026Q3
+
+[HIGH] E. Rare vendor
+  Rashida Tlaib (D-MI), bioguide: T000481
+  Paid COLLEGE PARK DETROIT OWNER $132,643 — vendor used by only 1 office(s) total
+  Amount: $132,643.00
+  Vendor: COLLEGE PARK DETROIT OWNER
+  vendor_total_across_all_offices: 132643.0
+  vendor_distinct_offices: 1
+  vendor_transaction_count: 54
+  quarters: 2024Q3, 2024Q4, 2025Q1, 2025Q2, 2025Q3, 2025Q4, 2026Q1, 2026Q2, 2026Q3
+
+[HIGH] E. Rare vendor
+  Ro Khanna (D-CA), bioguide: K000389
+  Paid OXFORD PARK ASSOCIATES $132,356 — vendor used by only 1 office(s) total
+  Amount: $132,356.00
+  Vendor: OXFORD PARK ASSOCIATES
+  vendor_total_across_all_offices: 132356.0
+  vendor_distinct_offices: 1
+  vendor_transaction_count: 28
+  quarters: 2024Q3, 2024Q4, 2025Q1, 2025Q2, 2025Q3, 2025Q4, 2026Q1, 2026Q2, 2026Q3
+
+[HIGH] E. Rare vendor
+  Earl L. "Buddy" Carter (R-GA), bioguide: C001103
+  Paid 6602 ABERCORN $132,001 — vendor used by only 1 office(s) total
+  Amount: $132,001.20
+  Vendor: 6602 ABERCORN
+  vendor_total_across_all_offices: 132001.2
+  vendor_distinct_offices: 1
+  vendor_transaction_count: 27
+  quarters: 2024Q3, 2024Q4, 2025Q1, 2025Q2, 2025Q3, 2025Q4, 2026Q1, 2026Q2, 2026Q3
+
+[HIGH] E. Rare vendor
+  Cory Mills (R-FL), bioguide: M001216
+  Paid PARK PLACE CONDOS II $131,813 — vendor used by only 1 office(s) total
+  Amount: $131,812.52
+  Vendor: PARK PLACE CONDOS II
+  vendor_total_across_all_offices: 131812.52
+  vendor_distinct_offices: 1
+  vendor_transaction_count: 28
+  quarters: 2024Q3, 2024Q4, 2025Q1, 2025Q2, 2025Q3, 2025Q4, 2026Q1, 2026Q2, 2026Q3
+
+[HIGH] E. Rare vendor
+  Kim Schrier (D-WA), bioguide: S001216
+  Paid RH MEADOW CREEK ASSOCIATES $130,718 — vendor used by only 1 office(s) total
+  Amount: $130,718.27
+  Vendor: RH MEADOW CREEK ASSOCIATES
+  vendor_total_across_all_offices: 130718.27
+  vendor_distinct_offices: 1
+  vendor_transaction_count: 23
+  quarters: 2025Q1, 2025Q2, 2025Q3, 2025Q4, 2026Q1, 2026Q2, 2026Q3
+
+[HIGH] E. Rare vendor
+  Melanie A. Stansbury (D-NM), bioguide: S001218
+  Paid WATCHLIST VADER $130,698 — vendor used by only 1 office(s) total
+  Amount: $130,697.58
+  Vendor: WATCHLIST VADER
+  vendor_total_across_all_offices: 130697.58
+  vendor_distinct_offices: 1
+  vendor_transaction_count: 27
+  quarters: 2024Q3, 2024Q4, 2025Q1, 2025Q2, 2025Q3, 2025Q4, 2026Q1, 2026Q2, 2026Q3
+
+[HIGH] E. Rare vendor
+  Andy Biggs (R-AZ), bioguide: B001302
+  Paid SUPERSTITION POINT $130,671 — vendor used by only 1 office(s) total
+  Amount: $130,671.12
+  Vendor: SUPERSTITION POINT
+  vendor_total_across_all_offices: 130671.12
+  vendor_distinct_offices: 1
+  vendor_transaction_count: 22
+  quarters: 2025Q1, 2025Q2, 2025Q3, 2025Q4, 2026Q1, 2026Q2, 2026Q3
+
+[HIGH] E. Rare vendor
+  Kelly Morrison (D-MN), bioguide: M001234
+  Paid PEMBROKE TCM ATRIA $130,433 — vendor used by only 1 office(s) total
+  Amount: $130,433.33
+  Vendor: PEMBROKE TCM ATRIA
+  vendor_total_across_all_offices: 130433.33
+  vendor_distinct_offices: 1
+  vendor_transaction_count: 20
+  quarters: 2025Q1, 2025Q2, 2025Q3, 2025Q4, 2026Q1, 2026Q2, 2026Q3
+
+[HIGH] E. Rare vendor
+  Mike Quigley (D-IL), bioguide: Q000023
+  Paid 1901 CLYBOURN $129,061 — vendor used by only 1 office(s) total
+  Amount: $129,061.15
+  Vendor: 1901 CLYBOURN
+  vendor_total_across_all_offices: 129061.15
+  vendor_distinct_offices: 1
+  vendor_transaction_count: 36
+  quarters: 2024Q3, 2024Q4, 2025Q1, 2025Q2, 2025Q3, 2025Q4, 2026Q1, 2026Q2, 2026Q3
+
+========================================================================
+MEDIUM FINDINGS (949, first 200 shown — full list in CSV)
+========================================================================
+
+[MEDIUM] A. Office negative AP rate — 2026Q3
+  Vicente Gonzalez (D-TX), bioguide: G000581
+  Negative AP rate 5.9% (z=3.0, peer median 1.1%)
+  Amount: $-52,468.48
+  neg_count: 10
+  total_ap_count: 170
+  peer_median_neg_rate: 1.075%
+
+[MEDIUM] A. Office negative AP rate — 2026Q3
+  David P. Joyce (R-OH), bioguide: J000295
+  Negative AP rate 6.7% (z=3.5, peer median 1.1%)
+  Amount: $-12,594.39
+  neg_count: 7
+  total_ap_count: 104
+  peer_median_neg_rate: 1.075%
+
+[MEDIUM] A. Office negative AP rate — 2026Q3
+  Jasmine Crockett (D-TX), bioguide: C001130
+  Negative AP rate 7.8% (z=4.2, peer median 1.1%)
+  Amount: $-12,068.67
+  neg_count: 24
+  total_ap_count: 307
+  peer_median_neg_rate: 1.075%
+
+[MEDIUM] A. Office negative AP rate — 2026Q3
+  Harold Rogers (R-KY), bioguide: R000395
+  Negative AP rate 6.4% (z=3.3, peer median 1.1%)
+  Amount: $-9,899.33
+  neg_count: 13
+  total_ap_count: 204
+  peer_median_neg_rate: 1.075%
+
+[MEDIUM] A. Office negative AP rate — 2026Q3
+  Al Green (D-TX), bioguide: G000553
+  Negative AP rate 6.2% (z=3.2, peer median 1.1%)
+  Amount: $-8,602.66
+  neg_count: 17
+  total_ap_count: 274
+  peer_median_neg_rate: 1.075%
+
+[MEDIUM] A. Office negative AP rate — 2026Q3
+  Robert Garcia (D-CA), bioguide: G000598
+  Negative AP rate 6.0% (z=3.1, peer median 1.1%)
+  Amount: $-8,190.95
+  neg_count: 11
+  total_ap_count: 184
+  peer_median_neg_rate: 1.075%
+
+[MEDIUM] A. Office negative AP rate — 2026Q3
+  Hillary J. Scholten (D-MI), bioguide: S001221
+  Negative AP rate 6.9% (z=3.7, peer median 1.1%)
+  Amount: $-7,382.83
+  neg_count: 6
+  total_ap_count: 87
+  peer_median_neg_rate: 1.075%
+
+[MEDIUM] A. Office negative AP rate — 2026Q3
+  Joyce Beatty (D-OH), bioguide: B001281
+  Negative AP rate 8.1% (z=4.4, peer median 1.1%)
+  Amount: $-6,545.67
+  neg_count: 18
+  total_ap_count: 223
+  peer_median_neg_rate: 1.075%
+
+[MEDIUM] A. Office negative AP rate — 2026Q3
+  John B. Larson (D-CT), bioguide: L000557
+  Negative AP rate 7.1% (z=3.8, peer median 1.1%)
+  Amount: $-4,903.12
+  neg_count: 7
+  total_ap_count: 98
+  peer_median_neg_rate: 1.075%
+
+[MEDIUM] A. Office negative AP rate — 2026Q3
+  Jerrold Nadler (D-NY), bioguide: N000002
+  Negative AP rate 8.8% (z=4.8, peer median 1.1%)
+  Amount: $-4,006.80
+  neg_count: 8
+  total_ap_count: 91
+  peer_median_neg_rate: 1.075%
+
+[MEDIUM] A. Office negative AP rate — 2026Q3
+  Michael R. Turner (R-OH), bioguide: T000463
+  Negative AP rate 8.7% (z=4.8, peer median 1.1%)
+  Amount: $-3,930.52
+  neg_count: 11
+  total_ap_count: 127
+  peer_median_neg_rate: 1.075%
+
+[MEDIUM] A. Office negative AP rate — 2026Q3
+  Gary J. Palmer (R-AL), bioguide: P000609
+  Negative AP rate 6.2% (z=3.2, peer median 1.1%)
+  Amount: $-2,901.99
+  neg_count: 7
+  total_ap_count: 112
+  peer_median_neg_rate: 1.075%
+
+[MEDIUM] A. Office negative AP rate — 2026Q3
+  Analilia Mejia (D-NJ), bioguide: M001246
+  Negative AP rate 6.6% (z=3.4, peer median 1.1%)
+  Amount: $-2,855.44
+  neg_count: 14
+  total_ap_count: 213
+  peer_median_neg_rate: 1.075%
+
+[MEDIUM] A. Office negative AP rate — 2026Q3
+  Thomas P. Tiffany (R-WI), bioguide: T000165
+  Negative AP rate 7.6% (z=4.1, peer median 1.1%)
+  Amount: $-2,811.42
+  neg_count: 9
+  total_ap_count: 119
+  peer_median_neg_rate: 1.075%
+
+[MEDIUM] A. Office negative AP rate — 2026Q3
+  Shomari Figures (D-AL), bioguide: F000481
+  Negative AP rate 8.6% (z=4.7, peer median 1.1%)
+  Amount: $-2,711.90
+  neg_count: 8
+  total_ap_count: 93
+  peer_median_neg_rate: 1.075%
+
+[MEDIUM] A. Office negative AP rate — 2026Q3
+  Lois Frankel (D-FL), bioguide: F000462
+  Negative AP rate 6.5% (z=3.4, peer median 1.1%)
+  Amount: $-2,649.80
+  neg_count: 10
+  total_ap_count: 154
+  peer_median_neg_rate: 1.075%
+
+[MEDIUM] A. Office negative AP rate — 2026Q3
+  Tom Barrett (R-MI), bioguide: B001321
+  Negative AP rate 8.5% (z=4.7, peer median 1.1%)
+  Amount: $-397.50
+  neg_count: 22
+  total_ap_count: 258
+  peer_median_neg_rate: 1.075%
+
+[MEDIUM] A. Office negative AP rate — 2026Q3
+  Randy Feenstra (R-IA), bioguide: F000446
+  Negative AP rate 6.2% (z=3.2, peer median 1.1%)
+  Amount: $-329.56
+  neg_count: 10
+  total_ap_count: 160
+  peer_median_neg_rate: 1.075%
+
+[MEDIUM] B. Cross-quarter negative vendor pattern
+  Tony Wied (R-WI), bioguide: W000829
+  Negative transactions to AMAZON MKTPLACE PMTS in 5 separate quarters
+  Amount: $-148.50
+  Vendor: AMAZON MKTPLACE PMTS
+  quarters_with_negatives: 5
+  transaction_count: 5
+  quarters: 2025Q1, 2025Q2, 2025Q3, 2026Q1, 2026Q3
+
+[MEDIUM] B. Cross-quarter negative vendor pattern
+  Kweisi Mfume (D-MD), bioguide: M000687
+  Negative transactions to AMAZON MKTPLACE PMTS in 5 separate quarters
+  Amount: $-450.52
+  Vendor: AMAZON MKTPLACE PMTS
+  quarters_with_negatives: 5
+  transaction_count: 6
+  quarters: 2025Q1, 2025Q2, 2026Q1, 2026Q2, 2026Q3
+
+[MEDIUM] B. Cross-quarter negative vendor pattern
+  Maxwell Frost (D-FL), bioguide: F000476
+  Negative transactions to AMAZON MKTPLACE PMTS in 5 separate quarters
+  Amount: $-602.39
+  Vendor: AMAZON MKTPLACE PMTS
+  quarters_with_negatives: 5
+  transaction_count: 7
+  quarters: 2024Q4, 2025Q3, 2025Q4, 2026Q1, 2026Q3
+
+[MEDIUM] B. Cross-quarter negative vendor pattern
+  Diana Harshbarger (R-TN), bioguide: H001086
+  Negative transactions to AMAZON MKTPLACE PMTS in 4 separate quarters
+  Amount: $-72.19
+  Vendor: AMAZON MKTPLACE PMTS
+  quarters_with_negatives: 4
+  transaction_count: 4
+  quarters: 2025Q3, 2026Q1, 2026Q2, 2026Q3
+
+[MEDIUM] B. Cross-quarter negative vendor pattern
+  Mike Johnson (R-LA), bioguide: J000299
+  Negative transactions to AMAZON MKTPLACE PMTS in 4 separate quarters
+  Amount: $-535.82
+  Vendor: AMAZON MKTPLACE PMTS
+  quarters_with_negatives: 4
+  transaction_count: 6
+  quarters: 2025Q2, 2026Q1, 2026Q2, 2026Q3
+
+[MEDIUM] B. Cross-quarter negative vendor pattern
+  Kevin Kiley (R-CA), bioguide: K000401
+  Negative transactions to AMAZON MKTPLACE PMTS in 4 separate quarters
+  Amount: $-389.33
+  Vendor: AMAZON MKTPLACE PMTS
+  quarters_with_negatives: 4
+  transaction_count: 6
+  quarters: 2025Q2, 2025Q3, 2026Q1, 2026Q3
+
+[MEDIUM] B. Cross-quarter negative vendor pattern
+  Brian Babin (R-TX), bioguide: B001291
+  Negative transactions to AMAZON MKTPLACE PMTS in 4 separate quarters
+  Amount: $-480.27
+  Vendor: AMAZON MKTPLACE PMTS
+  quarters_with_negatives: 4
+  transaction_count: 6
+  quarters: 2024Q4, 2025Q2, 2026Q1, 2026Q3
+
+[MEDIUM] B. Cross-quarter negative vendor pattern
+  Raul Ruiz (D-CA), bioguide: R000599
+  Negative transactions to AMAZON MKTPLACE PMTS in 4 separate quarters
+  Amount: $-346.97
+  Vendor: AMAZON MKTPLACE PMTS
+  quarters_with_negatives: 4
+  transaction_count: 7
+  quarters: 2024Q3, 2025Q2, 2026Q2, 2026Q3
+
+[MEDIUM] B. Cross-quarter negative vendor pattern
+  Richard E. Neal (D-MA), bioguide: N000015
+  Negative transactions to DEPT OF HOMELAND SECURITY in 3 separate quarters
+  Amount: $-1,462.39
+  Vendor: DEPT OF HOMELAND SECURITY
+  quarters_with_negatives: 3
+  transaction_count: 37
+  quarters: 2024Q3, 2025Q3, 2026Q3
+
+[MEDIUM] B. Cross-quarter negative vendor pattern
+  Emily Randall (D-WA), bioguide: R000621
+  Negative transactions to AMAZON MKTPLACE PMTS in 3 separate quarters
+  Amount: $-481.72
+  Vendor: AMAZON MKTPLACE PMTS
+  quarters_with_negatives: 3
+  transaction_count: 6
+  quarters: 2025Q2, 2026Q1, 2026Q3
+
+[MEDIUM] B. Cross-quarter negative vendor pattern
+  Jefferson Van Drew (R-NJ), bioguide: V000133
+  Negative transactions to AMAZON MKTPLACE PMTS in 3 separate quarters
+  Amount: $-237.71
+  Vendor: AMAZON MKTPLACE PMTS
+  quarters_with_negatives: 3
+  transaction_count: 4
+  quarters: 2026Q1, 2026Q2, 2026Q3
+
+[MEDIUM] B. Cross-quarter negative vendor pattern
+  Hillary J. Scholten (D-MI), bioguide: S001221
+  Negative transactions to AMAZON MKTPLACE PMTS in 3 separate quarters
+  Amount: $-29.23
+  Vendor: AMAZON MKTPLACE PMTS
+  quarters_with_negatives: 3
+  transaction_count: 3
+  quarters: 2025Q3, 2026Q1, 2026Q3
+
+[MEDIUM] B. Cross-quarter negative vendor pattern
+  Doris O. Matsui (D-CA), bioguide: M001163
+  Negative transactions to DEPT OF HOMELAND SECURITY in 3 separate quarters
+  Amount: $-1,150.47
+  Vendor: DEPT OF HOMELAND SECURITY
+  quarters_with_negatives: 3
+  transaction_count: 3
+  quarters: 2025Q1, 2025Q3, 2026Q3
+
+[MEDIUM] B. Cross-quarter negative vendor pattern
+  Mark DeSaulnier (D-CA), bioguide: D000623
+  Negative transactions to CITY OF ANTIOCH in 3 separate quarters
+  Amount: $-2,000.00
+  Vendor: CITY OF ANTIOCH
+  quarters_with_negatives: 3
+  transaction_count: 3
+  quarters: 2024Q4, 2025Q1, 2026Q3
+
+[MEDIUM] B. Cross-quarter negative vendor pattern
+  Randy Feenstra (R-IA), bioguide: F000446
+  Negative transactions to DEPT OF HOMELAND SECURITY in 3 separate quarters
+  Amount: $-236.54
+  Vendor: DEPT OF HOMELAND SECURITY
+  quarters_with_negatives: 3
+  transaction_count: 29
+  quarters: 2024Q3, 2025Q3, 2026Q3
+
+[MEDIUM] B. Cross-quarter negative vendor pattern
+  Vicente Gonzalez (D-TX), bioguide: G000581
+  Negative transactions to AMAZON MKTPLACE PMTS in 3 separate quarters
+  Amount: $-452.07
+  Vendor: AMAZON MKTPLACE PMTS
+  quarters_with_negatives: 3
+  transaction_count: 5
+  quarters: 2025Q3, 2026Q1, 2026Q3
+
+[MEDIUM] B. Cross-quarter negative vendor pattern
+  Joyce Beatty (D-OH), bioguide: B001281
+  Negative transactions to AMAZON MKTPLACE PMTS in 3 separate quarters
+  Amount: $-668.85
+  Vendor: AMAZON MKTPLACE PMTS
+  quarters_with_negatives: 3
+  transaction_count: 4
+  quarters: 2025Q3, 2026Q1, 2026Q3
+
+[MEDIUM] B. Cross-quarter negative vendor pattern
+  Thomas H. Kean, Jr. (R-NJ), bioguide: K000398
+  Negative transactions to AMAZON MKTPLACE PMTS in 3 separate quarters
+  Amount: $-247.58
+  Vendor: AMAZON MKTPLACE PMTS
+  quarters_with_negatives: 3
+  transaction_count: 5
+  quarters: 2025Q1, 2025Q3, 2026Q3
+
+[MEDIUM] D. Rare category dominance — 2026Q3
+  Julia Brownley (D-CA), bioguide: B001285
+  EQUIPMENT is 43.8% of non-personnel QTD spend
+  Amount: $31,220.57
+  category: EQUIPMENT
+  category_share: 43.77%
+  office_non_personnel_total: 71333.98
+
+[MEDIUM] D. Rare category dominance — 2026Q3
+  H. Morgan Griffith (R-VA), bioguide: G000568
+  EQUIPMENT is 41.9% of non-personnel QTD spend
+  Amount: $34,520.52
+  category: EQUIPMENT
+  category_share: 41.93%
+  office_non_personnel_total: 82332.9
+
+[MEDIUM] E. Rare vendor
+  Kevin Kiley (R-CA), bioguide: K000401
+  Paid POLLING AMERICA COMMUNICATIONS $879,798 — vendor used by only 2 office(s) total
+  Amount: $879,798.29
+  Vendor: POLLING AMERICA COMMUNICATIONS
+  vendor_total_across_all_offices: 950979.29
+  vendor_distinct_offices: 2
+  vendor_transaction_count: 74
+  quarters: 2024Q3, 2024Q4, 2025Q1, 2025Q2, 2025Q3, 2025Q4, 2026Q2, 2026Q3
+
+[MEDIUM] E. Rare vendor
+  Russell Fry (R-SC), bioguide: F000478
+  Paid ON THE MARK DIRECT $361,712 — vendor used by only 2 office(s) total
+  Amount: $361,711.69
+  Vendor: ON THE MARK DIRECT
+  vendor_total_across_all_offices: 669513.01
+  vendor_distinct_offices: 2
+  vendor_transaction_count: 60
+  quarters: 2024Q3, 2024Q4, 2025Q1, 2025Q2, 2025Q3, 2025Q4, 2026Q1, 2026Q2, 2026Q3
+
+[MEDIUM] E. Rare vendor
+  Mark Harris (R-NC), bioguide: H001102
+  Paid CARDINAL FRANKING SERVICES $336,170 — vendor used by only 2 office(s) total
+  Amount: $336,169.91
+  Vendor: CARDINAL FRANKING SERVICES
+  vendor_total_across_all_offices: 526036.67
+  vendor_distinct_offices: 2
+  vendor_transaction_count: 34
+  quarters: 2025Q3, 2025Q4, 2026Q1, 2026Q2, 2026Q3
+
+[MEDIUM] E. Rare vendor
+  Pat Harrigan (R-NC), bioguide: H001101
+  Paid CARDINAL FRANKING SERVICES $189,867 — vendor used by only 2 office(s) total
+  Amount: $189,866.76
+  Vendor: CARDINAL FRANKING SERVICES
+  vendor_total_across_all_offices: 526036.67
+  vendor_distinct_offices: 2
+  vendor_transaction_count: 34
+  quarters: 2025Q4, 2026Q1, 2026Q3
+
+[MEDIUM] E. Rare vendor
+  Ed Case (D-HI), bioguide: C001055
+  Paid DOUGLAS EMMETT PROPERTIES $244,561 — vendor used by only 2 office(s) total
+  Amount: $244,560.94
+  Vendor: DOUGLAS EMMETT PROPERTIES
+  vendor_total_across_all_offices: 372238.64
+  vendor_distinct_offices: 2
+  vendor_transaction_count: 59
+  quarters: 2024Q3, 2024Q4, 2025Q1, 2025Q2, 2025Q3, 2025Q4, 2026Q1, 2026Q2, 2026Q3
+
+[MEDIUM] E. Rare vendor
+  Jill N. Tokuda (D-HI), bioguide: T000487
+  Paid DOUGLAS EMMETT PROPERTIES $127,678 — vendor used by only 2 office(s) total
+  Amount: $127,677.70
+  Vendor: DOUGLAS EMMETT PROPERTIES
+  vendor_total_across_all_offices: 372238.64
+  vendor_distinct_offices: 2
+  vendor_transaction_count: 59
+  quarters: 2025Q1, 2025Q2, 2025Q3, 2025Q4, 2026Q1, 2026Q2, 2026Q3
+
+[MEDIUM] E. Rare vendor
+  John B. Larson (D-CT), bioguide: L000557
+  Paid CVC GROUP $279,147 — vendor used by only 2 office(s) total
+  Amount: $279,146.81
+  Vendor: CVC GROUP
+  vendor_total_across_all_offices: 368980.01
+  vendor_distinct_offices: 2
+  vendor_transaction_count: 29
+  quarters: 2025Q4, 2026Q1, 2026Q2, 2026Q3
+
+[MEDIUM] E. Rare vendor
+  Ed Case (D-HI), bioguide: C001055
+  Paid SERVICE PRINTERS HAWAII $294,989 — vendor used by only 2 office(s) total
+  Amount: $294,989.00
+  Vendor: SERVICE PRINTERS HAWAII
+  vendor_total_across_all_offices: 349846.0
+  vendor_distinct_offices: 2
+  vendor_transaction_count: 19
+  quarters: 2024Q3, 2024Q4, 2025Q1, 2025Q3, 2025Q4, 2026Q1, 2026Q2, 2026Q3
+
+[MEDIUM] E. Rare vendor
+  Lauren Boebert (R-CO), bioguide: B000825
+  Paid CAPITOL COMMUNICATIONS $264,500 — vendor used by only 2 office(s) total
+  Amount: $264,500.00
+  Vendor: CAPITOL COMMUNICATIONS
+  vendor_total_across_all_offices: 324500.0
+  vendor_distinct_offices: 2
+  vendor_transaction_count: 35
+  quarters: 2024Q3, 2024Q4, 2025Q1, 2026Q1, 2026Q2, 2026Q3
+
+[MEDIUM] E. Rare vendor
+  Tracey Mann (R-KS), bioguide: M000871
+  Paid FOR THE CAUSE $211,177 — vendor used by only 2 office(s) total
+  Amount: $211,177.27
+  Vendor: FOR THE CAUSE
+  vendor_total_across_all_offices: 302368.22
+  vendor_distinct_offices: 2
+  vendor_transaction_count: 32
+  quarters: 2025Q2, 2025Q3, 2025Q4, 2026Q1, 2026Q2, 2026Q3
+
+[MEDIUM] E. Rare vendor
+  Henry C. "Hank" Johnson, Jr. (D-GA), bioguide: J000288
+  Paid FIRST EDITION STRATEGIES $206,796 — vendor used by only 2 office(s) total
+  Amount: $206,796.20
+  Vendor: FIRST EDITION STRATEGIES
+  vendor_total_across_all_offices: 300694.05
+  vendor_distinct_offices: 2
+  vendor_transaction_count: 11
+  quarters: 2025Q4, 2026Q1, 2026Q3
+
+[MEDIUM] E. Rare vendor
+  Hillary J. Scholten (D-MI), bioguide: S001221
+  Paid FIRST EDITION STRATEGIES $93,898 — vendor used by only 2 office(s) total
+  Amount: $93,897.85
+  Vendor: FIRST EDITION STRATEGIES
+  vendor_total_across_all_offices: 300694.05
+  vendor_distinct_offices: 2
+  vendor_transaction_count: 11
+  quarters: 2025Q4, 2026Q2, 2026Q3
+
+[MEDIUM] E. Rare vendor
+  John Garamendi (D-CA), bioguide: G000559
+  Paid PLAVIDIAN $233,515 — vendor used by only 2 office(s) total
+  Amount: $233,515.48
+  Vendor: PLAVIDIAN
+  vendor_total_across_all_offices: 233791.48
+  vendor_distinct_offices: 2
+  vendor_transaction_count: 10
+  quarters: 2024Q3, 2024Q4, 2025Q1, 2025Q3, 2025Q4, 2026Q1, 2026Q3
+
+[MEDIUM] E. Rare vendor
+  Tim Moore (R-NC), bioguide: M001236
+  Paid STRATEGIC MEDIA DELIVERY $74,988 — vendor used by only 2 office(s) total
+  Amount: $74,988.00
+  Vendor: STRATEGIC MEDIA DELIVERY
+  vendor_total_across_all_offices: 227488.0
+  vendor_distinct_offices: 2
+  vendor_transaction_count: 2
+  quarters: 2026Q3
+
+[MEDIUM] E. Rare vendor
+  Laura Friedman (D-CA), bioguide: F000483
+  Paid 245 EAST OLIVE PARTNERS $163,900 — vendor used by only 2 office(s) total
+  Amount: $163,900.00
+  Vendor: 245 EAST OLIVE PARTNERS
+  vendor_total_across_all_offices: 223900.0
+  vendor_distinct_offices: 2
+  vendor_transaction_count: 26
+  quarters: 2025Q1, 2025Q2, 2025Q3, 2025Q4, 2026Q1, 2026Q2, 2026Q3
+
+[MEDIUM] E. Rare vendor
+  Carlos A. Gimenez (R-FL), bioguide: G000593
+  Paid AM STRATEGIES $203,764 — vendor used by only 2 office(s) total
+  Amount: $203,763.65
+  Vendor: AM STRATEGIES
+  vendor_total_across_all_offices: 208018.72
+  vendor_distinct_offices: 2
+  vendor_transaction_count: 14
+  quarters: 2024Q3, 2024Q4, 2025Q4, 2026Q2, 2026Q3
+
+[MEDIUM] E. Rare vendor
+  Troy Downing (R-MT), bioguide: D000634
+  Paid FP1 STRATEGIES $190,519 — vendor used by only 2 office(s) total
+  Amount: $190,519.00
+  Vendor: FP1 STRATEGIES
+  vendor_total_across_all_offices: 208008.0
+  vendor_distinct_offices: 2
+  vendor_transaction_count: 4
+  quarters: 2026Q3
+
+[MEDIUM] E. Rare vendor
+  Tim Walberg (R-MI), bioguide: W000798
+  Paid CAPITAL MAIL SERVICES $173,158 — vendor used by only 2 office(s) total
+  Amount: $173,157.67
+  Vendor: CAPITAL MAIL SERVICES
+  vendor_total_across_all_offices: 203613.09
+  vendor_distinct_offices: 2
+  vendor_transaction_count: 18
+  quarters: 2024Q4, 2025Q1, 2025Q3, 2025Q4, 2026Q1, 2026Q2, 2026Q3
+
+[MEDIUM] E. Rare vendor
+  Mark B. Messmer (R-IN), bioguide: M001233
+  Paid CAPITAL MAIL SERVICES $30,455 — vendor used by only 2 office(s) total
+  Amount: $30,455.42
+  Vendor: CAPITAL MAIL SERVICES
+  vendor_total_across_all_offices: 203613.09
+  vendor_distinct_offices: 2
+  vendor_transaction_count: 18
+  quarters: 2026Q3
+
+[MEDIUM] E. Rare vendor
+  Emanuel Cleaver (D-MO), bioguide: C001061
+  Paid COLLIERS INTERNATIONAL $144,742 — vendor used by only 2 office(s) total
+  Amount: $144,742.50
+  Vendor: COLLIERS INTERNATIONAL
+  vendor_total_across_all_offices: 193242.5
+  vendor_distinct_offices: 2
+  vendor_transaction_count: 34
+  quarters: 2025Q1, 2025Q2, 2025Q3, 2025Q4, 2026Q1, 2026Q2, 2026Q3
+
+[MEDIUM] E. Rare vendor
+  Shri Thanedar (D-MI), bioguide: T000488
+  Paid INLAND PRESS $165,510 — vendor used by only 2 office(s) total
+  Amount: $165,509.56
+  Vendor: INLAND PRESS
+  vendor_total_across_all_offices: 174864.06
+  vendor_distinct_offices: 2
+  vendor_transaction_count: 17
+  quarters: 2025Q2, 2025Q3, 2026Q1, 2026Q2, 2026Q3
+
+[MEDIUM] E. Rare vendor
+  Sarah McBride (D-DE), bioguide: M001238
+  Paid BPG OFFICE PARTNERS XI 1105 MARKET $134,400 — vendor used by only 2 office(s) total
+  Amount: $134,400.00
+  Vendor: BPG OFFICE PARTNERS XI 1105 MARKET
+  vendor_total_across_all_offices: 172500.0
+  vendor_distinct_offices: 2
+  vendor_transaction_count: 27
+  quarters: 2025Q1, 2025Q2, 2025Q3, 2025Q4, 2026Q1, 2026Q2, 2026Q3
+
+[MEDIUM] E. Rare vendor
+  Abraham J. Hamadeh (R-AZ), bioguide: H001098
+  Paid DANIEL STRINGER $133,791 — vendor used by only 2 office(s) total
+  Amount: $133,791.00
+  Vendor: DANIEL STRINGER
+  vendor_total_across_all_offices: 167799.0
+  vendor_distinct_offices: 2
+  vendor_transaction_count: 27
+  quarters: 2025Q1, 2025Q2, 2025Q3, 2025Q4, 2026Q1, 2026Q2, 2026Q3
+
+[MEDIUM] E. Rare vendor
+  Clay Higgins (R-LA), bioguide: H001077
+  Paid GILES & ASSOCIATES $165,095 — vendor used by only 2 office(s) total
+  Amount: $165,094.55
+  Vendor: GILES & ASSOCIATES
+  vendor_total_across_all_offices: 165505.71
+  vendor_distinct_offices: 2
+  vendor_transaction_count: 22
+  quarters: 2024Q3, 2024Q4, 2025Q1, 2025Q2, 2025Q4, 2026Q1, 2026Q3
+
+[MEDIUM] E. Rare vendor
+  Laura Gillen (D-NY), bioguide: G000602
+  Paid 7TH STREET OFFICE PLAZA $126,000 — vendor used by only 2 office(s) total
+  Amount: $126,000.00
+  Vendor: 7TH STREET OFFICE PLAZA
+  vendor_total_across_all_offices: 162000.0
+  vendor_distinct_offices: 2
+  vendor_transaction_count: 27
+  quarters: 2025Q1, 2025Q2, 2025Q3, 2025Q4, 2026Q1, 2026Q2, 2026Q3
+
+[MEDIUM] E. Rare vendor
+  Zoe Lofgren (D-CA), bioguide: L000397
+  Paid COUNTY OF MONTEREY $82,598 — vendor used by only 2 office(s) total
+  Amount: $82,598.40
+  Vendor: COUNTY OF MONTEREY
+  vendor_total_across_all_offices: 160358.4
+  vendor_distinct_offices: 2
+  vendor_transaction_count: 54
+  quarters: 2024Q3, 2024Q4, 2025Q1, 2025Q2, 2025Q3, 2025Q4, 2026Q1, 2026Q2, 2026Q3
+
+[MEDIUM] E. Rare vendor
+  Jimmy Panetta (D-CA), bioguide: P000613
+  Paid COUNTY OF MONTEREY $77,760 — vendor used by only 2 office(s) total
+  Amount: $77,760.00
+  Vendor: COUNTY OF MONTEREY
+  vendor_total_across_all_offices: 160358.4
+  vendor_distinct_offices: 2
+  vendor_transaction_count: 54
+  quarters: 2024Q3, 2024Q4, 2025Q1, 2025Q2, 2025Q3, 2025Q4, 2026Q1, 2026Q2, 2026Q3
+
+[MEDIUM] E. Rare vendor
+  Marlin A. Stutzman (R-IN), bioguide: S001188
+  Paid MIDWEST COMMUNICATIONS GROUP $76,281 — vendor used by only 2 office(s) total
+  Amount: $76,280.51
+  Vendor: MIDWEST COMMUNICATIONS GROUP
+  vendor_total_across_all_offices: 152596.76
+  vendor_distinct_offices: 2
+  vendor_transaction_count: 6
+  quarters: 2025Q3, 2026Q1, 2026Q3
+
+[MEDIUM] E. Rare vendor
+  Michael Lawler (R-NY), bioguide: L000599
+  Paid PMG STRATEGIES $86,223 — vendor used by only 2 office(s) total
+  Amount: $86,222.62
+  Vendor: PMG STRATEGIES
+  vendor_total_across_all_offices: 145448.07
+  vendor_distinct_offices: 2
+  vendor_transaction_count: 18
+  quarters: 2025Q2, 2025Q3, 2026Q2, 2026Q3
+
+[MEDIUM] E. Rare vendor
+  Robert P. Bresnahan, Jr. (R-PA), bioguide: B001327
+  Paid PMG STRATEGIES $59,225 — vendor used by only 2 office(s) total
+  Amount: $59,225.45
+  Vendor: PMG STRATEGIES
+  vendor_total_across_all_offices: 145448.07
+  vendor_distinct_offices: 2
+  vendor_transaction_count: 18
+  quarters: 2026Q3
+
+[MEDIUM] E. Rare vendor
+  George Whitesides (D-CA), bioguide: W000830
+  Paid 27200 TOURNEY IKG $112,665 — vendor used by only 2 office(s) total
+  Amount: $112,665.00
+  Vendor: 27200 TOURNEY IKG
+  vendor_total_across_all_offices: 144855.0
+  vendor_distinct_offices: 2
+  vendor_transaction_count: 27
+  quarters: 2025Q1, 2025Q2, 2025Q3, 2025Q4, 2026Q1, 2026Q2, 2026Q3
+
+[MEDIUM] E. Rare vendor
+  James R. Walkinshaw (D-VA), bioguide: W000831
+  Paid MAINLAND BUILDING $59,546 — vendor used by only 2 office(s) total
+  Amount: $59,546.28
+  Vendor: MAINLAND BUILDING
+  vendor_total_across_all_offices: 141011.54
+  vendor_distinct_offices: 2
+  vendor_transaction_count: 31
+  quarters: 2025Q4, 2026Q1, 2026Q2, 2026Q3
+
+[MEDIUM] E. Rare vendor
+  Mike Kennedy (R-UT), bioguide: K000403
+  Paid JAMESTOWN SQUARE ASSOCIATES $110,258 — vendor used by only 2 office(s) total
+  Amount: $110,257.71
+  Vendor: JAMESTOWN SQUARE ASSOCIATES
+  vendor_total_across_all_offices: 139958.51
+  vendor_distinct_offices: 2
+  vendor_transaction_count: 33
+  quarters: 2025Q1, 2025Q2, 2025Q3, 2025Q4, 2026Q1, 2026Q2, 2026Q3
+
+[MEDIUM] E. Rare vendor
+  George Latimer (D-NY), bioguide: L000606
+  Paid 222 MAMARONECK AVENUE $109,975 — vendor used by only 2 office(s) total
+  Amount: $109,975.30
+  Vendor: 222 MAMARONECK AVENUE
+  vendor_total_across_all_offices: 137575.3
+  vendor_distinct_offices: 2
+  vendor_transaction_count: 37
+  quarters: 2025Q1, 2025Q2, 2025Q3, 2025Q4, 2026Q1, 2026Q2, 2026Q3
+
+[MEDIUM] E. Rare vendor
+  April McClain Delaney (D-MD), bioguide: M001232
+  Paid LDG $104,114 — vendor used by only 2 office(s) total
+  Amount: $104,114.23
+  Vendor: LDG
+  vendor_total_across_all_offices: 133074.25
+  vendor_distinct_offices: 2
+  vendor_transaction_count: 29
+  quarters: 2025Q1, 2025Q2, 2025Q3, 2025Q4, 2026Q1, 2026Q2, 2026Q3
+
+[MEDIUM] E. Rare vendor
+  Maggie Goodlander (D-NH), bioguide: G000604
+  Paid CIBOROWSKI ASSOCIATES $98,700 — vendor used by only 2 office(s) total
+  Amount: $98,700.00
+  Vendor: CIBOROWSKI ASSOCIATES
+  vendor_total_across_all_offices: 131600.0
+  vendor_distinct_offices: 2
+  vendor_transaction_count: 28
+  quarters: 2025Q1, 2025Q2, 2025Q3, 2025Q4, 2026Q1, 2026Q2, 2026Q3
+
+[MEDIUM] E. Rare vendor
+  Brian Jack (R-GA), bioguide: J000311
+  Paid WHITE OAK HOLDINGS $98,746 — vendor used by only 2 office(s) total
+  Amount: $98,746.25
+  Vendor: WHITE OAK HOLDINGS
+  vendor_total_across_all_offices: 128706.25
+  vendor_distinct_offices: 2
+  vendor_transaction_count: 29
+  quarters: 2025Q1, 2025Q2, 2025Q3, 2025Q4, 2026Q1, 2026Q2, 2026Q3
+
+[MEDIUM] E. Rare vendor
+  Julie Johnson (D-TX), bioguide: J000310
+  Paid SAF 100 N CENTRAL $101,052 — vendor used by only 2 office(s) total
+  Amount: $101,052.00
+  Vendor: SAF 100 N CENTRAL
+  vendor_total_across_all_offices: 126637.56
+  vendor_distinct_offices: 2
+  vendor_transaction_count: 28
+  quarters: 2025Q1, 2025Q2, 2025Q3, 2025Q4, 2026Q1, 2026Q2, 2026Q3
+
+[MEDIUM] E. Rare vendor
+  Marie Gluesenkamp Perez (D-WA), bioguide: G000600
+  Paid REACT $123,985 — vendor used by only 2 office(s) total
+  Amount: $123,985.44
+  Vendor: REACT
+  vendor_total_across_all_offices: 126209.36
+  vendor_distinct_offices: 2
+  vendor_transaction_count: 11
+  quarters: 2024Q3, 2025Q1, 2025Q3, 2026Q1, 2026Q2, 2026Q3
+
+[MEDIUM] E. Rare vendor
+  Kristen McDonald Rivet (D-MI), bioguide: M001237
+  Paid DRYDEN BUILDING $84,739 — vendor used by only 2 office(s) total
+  Amount: $84,738.82
+  Vendor: DRYDEN BUILDING
+  vendor_total_across_all_offices: 114303.0
+  vendor_distinct_offices: 2
+  vendor_transaction_count: 36
+  quarters: 2025Q1, 2025Q2, 2025Q3, 2025Q4, 2026Q1, 2026Q2, 2026Q3
+
+[MEDIUM] E. Rare vendor
+  Richard McCormick (R-GA), bioguide: M001218
+  Paid LOOPME $81,631 — vendor used by only 2 office(s) total
+  Amount: $81,630.99
+  Vendor: LOOPME
+  vendor_total_across_all_offices: 104630.99
+  vendor_distinct_offices: 2
+  vendor_transaction_count: 12
+  quarters: 2024Q3, 2024Q4, 2025Q3, 2025Q4, 2026Q3
+
+[MEDIUM] E. Rare vendor
+  Teresa Leger Fernandez (D-NM), bioguide: L000273
+  Paid SENA KOZAR STRATEGIES $20,184 — vendor used by only 2 office(s) total
+  Amount: $20,184.38
+  Vendor: SENA KOZAR STRATEGIES
+  vendor_total_across_all_offices: 94019.82
+  vendor_distinct_offices: 2
+  vendor_transaction_count: 8
+  quarters: 2024Q3, 2026Q3
+
+[MEDIUM] E. Rare vendor
+  Andrea Salinas (D-OR), bioguide: S001226
+  Paid SENA KOZAR STRATEGIES $73,835 — vendor used by only 2 office(s) total
+  Amount: $73,835.44
+  Vendor: SENA KOZAR STRATEGIES
+  vendor_total_across_all_offices: 94019.82
+  vendor_distinct_offices: 2
+  vendor_transaction_count: 8
+  quarters: 2024Q3, 2025Q3, 2026Q1, 2026Q3
+
+[MEDIUM] E. Rare vendor
+  Kimberlyn King-Hinds (R-MP), bioguide: K000404
+  Paid JC TENORIO ENTERPRISES $72,592 — vendor used by only 2 office(s) total
+  Amount: $72,592.14
+  Vendor: JC TENORIO ENTERPRISES
+  vendor_total_across_all_offices: 93262.55
+  vendor_distinct_offices: 2
+  vendor_transaction_count: 66
+  quarters: 2025Q1, 2025Q2, 2025Q3, 2025Q4, 2026Q1, 2026Q2, 2026Q3
+
+[MEDIUM] E. Rare vendor
+  Gabe Evans (R-CO), bioguide: E000300
+  Paid CONCENTUS PARTNERS $69,720 — vendor used by only 2 office(s) total
+  Amount: $69,720.00
+  Vendor: CONCENTUS PARTNERS
+  vendor_total_across_all_offices: 92663.06
+  vendor_distinct_offices: 2
+  vendor_transaction_count: 28
+  quarters: 2025Q1, 2025Q2, 2025Q3, 2025Q4, 2026Q1, 2026Q2, 2026Q3
+
+[MEDIUM] E. Rare vendor
+  Mark B. Messmer (R-IN), bioguide: M001233
+  Paid RIVERVIEW INVESTMENTS $64,155 — vendor used by only 2 office(s) total
+  Amount: $64,155.00
+  Vendor: RIVERVIEW INVESTMENTS
+  vendor_total_across_all_offices: 90349.0
+  vendor_distinct_offices: 2
+  vendor_transaction_count: 28
+  quarters: 2025Q1, 2025Q2, 2025Q3, 2025Q4, 2026Q1, 2026Q2, 2026Q3
+
+[MEDIUM] E. Rare vendor
+  Erin Houchin (R-IN), bioguide: H001093
+  Paid BABBLE MEDIA $14,671 — vendor used by only 2 office(s) total
+  Amount: $14,670.66
+  Vendor: BABBLE MEDIA
+  vendor_total_across_all_offices: 90220.66
+  vendor_distinct_offices: 2
+  vendor_transaction_count: 8
+  quarters: 2025Q2, 2025Q3, 2026Q3
+
+[MEDIUM] E. Rare vendor
+  Jefferson Shreve (R-IN), bioguide: S001229
+  Paid BABBLE MEDIA $75,550 — vendor used by only 2 office(s) total
+  Amount: $75,550.00
+  Vendor: BABBLE MEDIA
+  vendor_total_across_all_offices: 90220.66
+  vendor_distinct_offices: 2
+  vendor_transaction_count: 8
+  quarters: 2026Q3
+
+[MEDIUM] E. Rare vendor
+  Clay Fuller (R-GA), bioguide: F000485
+  Paid BMT CIRCLE $16,500 — vendor used by only 2 office(s) total
+  Amount: $16,500.00
+  Vendor: BMT CIRCLE
+  vendor_total_across_all_offices: 89100.0
+  vendor_distinct_offices: 2
+  vendor_transaction_count: 27
+  quarters: 2026Q2, 2026Q3
+
+[MEDIUM] E. Rare vendor
+  Julie Fedorchak (R-ND), bioguide: F000482
+  Paid MCINNES PROPERTIES $62,580 — vendor used by only 2 office(s) total
+  Amount: $62,580.00
+  Vendor: MCINNES PROPERTIES
+  vendor_total_across_all_offices: 79596.0
+  vendor_distinct_offices: 2
+  vendor_transaction_count: 27
+  quarters: 2025Q1, 2025Q2, 2025Q3, 2025Q4, 2026Q1, 2026Q2, 2026Q3
+
+[MEDIUM] E. Rare vendor
+  John W. Mannion (D-NY), bioguide: M001231
+  Paid FLAUM MANAGEMENT $63,000 — vendor used by only 2 office(s) total
+  Amount: $63,000.00
+  Vendor: FLAUM MANAGEMENT
+  vendor_total_across_all_offices: 79500.0
+  vendor_distinct_offices: 2
+  vendor_transaction_count: 27
+  quarters: 2025Q1, 2025Q2, 2025Q3, 2025Q4, 2026Q1, 2026Q2, 2026Q3
+
+[MEDIUM] E. Rare vendor
+  Bruce Westerman (R-AR), bioguide: W000821
+  Paid NATIONAL PARK SERVICE $56,000 — vendor used by only 2 office(s) total
+  Amount: $56,000.00
+  Vendor: NATIONAL PARK SERVICE
+  vendor_total_across_all_offices: 77300.0
+  vendor_distinct_offices: 2
+  vendor_transaction_count: 56
+  quarters: 2024Q3, 2024Q4, 2025Q2, 2025Q3, 2025Q4, 2026Q1, 2026Q2, 2026Q3
+
+[MEDIUM] E. Rare vendor
+  Robert J. Wittman (R-VA), bioguide: W000804
+  Paid NATIONAL PARK SERVICE $21,300 — vendor used by only 2 office(s) total
+  Amount: $21,300.00
+  Vendor: NATIONAL PARK SERVICE
+  vendor_total_across_all_offices: 77300.0
+  vendor_distinct_offices: 2
+  vendor_transaction_count: 56
+  quarters: 2024Q3, 2024Q4, 2025Q1, 2025Q2, 2025Q3, 2025Q4, 2026Q1, 2026Q2, 2026Q3
+
+[MEDIUM] E. Rare vendor
+  Melanie A. Stansbury (D-NM), bioguide: S001218
+  Paid THE PERKEY GROUP $28,000 — vendor used by only 2 office(s) total
+  Amount: $28,000.00
+  Vendor: THE PERKEY GROUP
+  vendor_total_across_all_offices: 76000.0
+  vendor_distinct_offices: 2
+  vendor_transaction_count: 5
+  quarters: 2026Q3
+
+[MEDIUM] E. Rare vendor
+  Doug LaMalfa (R-CA), bioguide: L000578
+  Paid BRIAN HERNDON $67,647 — vendor used by only 2 office(s) total
+  Amount: $67,647.00
+  Vendor: BRIAN HERNDON
+  vendor_total_across_all_offices: 75466.04
+  vendor_distinct_offices: 2
+  vendor_transaction_count: 62
+  quarters: 2024Q3, 2024Q4, 2025Q1, 2025Q2, 2025Q3, 2025Q4, 2026Q1, 2026Q2, 2026Q3
+
+[MEDIUM] E. Rare vendor
+  James Gallagher (R-CA), bioguide: G000607
+  Paid BRIAN HERNDON $7,819 — vendor used by only 2 office(s) total
+  Amount: $7,819.04
+  Vendor: BRIAN HERNDON
+  vendor_total_across_all_offices: 75466.04
+  vendor_distinct_offices: 2
+  vendor_transaction_count: 62
+  quarters: 2026Q3
+
+[MEDIUM] E. Rare vendor
+  Suhas Subramanyam (D-VA), bioguide: S001230
+  Paid 210 WIRT STREET SW $56,700 — vendor used by only 2 office(s) total
+  Amount: $56,700.00
+  Vendor: 210 WIRT STREET SW
+  vendor_total_across_all_offices: 74900.0
+  vendor_distinct_offices: 2
+  vendor_transaction_count: 28
+  quarters: 2025Q1, 2025Q2, 2025Q3, 2025Q4, 2026Q1, 2026Q2, 2026Q3
+
+[MEDIUM] E. Rare vendor
+  Matt Van Epps (R-TN), bioguide: V000139
+  Paid WILLIAMSON COUNTY $21,683 — vendor used by only 2 office(s) total
+  Amount: $21,683.20
+  Vendor: WILLIAMSON COUNTY
+  vendor_total_across_all_offices: 71148.0
+  vendor_distinct_offices: 2
+  vendor_transaction_count: 29
+  quarters: 2026Q1, 2026Q2, 2026Q3
+
+[MEDIUM] E. Rare vendor
+  Tony Wied (R-WI), bioguide: W000829
+  Paid R LEWIS & R LEWIS $55,204 — vendor used by only 2 office(s) total
+  Amount: $55,204.41
+  Vendor: R LEWIS & R LEWIS
+  vendor_total_across_all_offices: 68795.16
+  vendor_distinct_offices: 2
+  vendor_transaction_count: 29
+  quarters: 2024Q4, 2025Q1, 2025Q2, 2025Q3, 2025Q4, 2026Q1, 2026Q2, 2026Q3
+
+[MEDIUM] E. Rare vendor
+  David G. Valadao (R-CA), bioguide: V000129
+  Paid JANET E SHARP TTE $67,623 — vendor used by only 2 office(s) total
+  Amount: $67,622.54
+  Vendor: JANET E SHARP TTE
+  vendor_total_across_all_offices: 67773.51
+  vendor_distinct_offices: 2
+  vendor_transaction_count: 55
+  quarters: 2024Q3, 2024Q4, 2025Q1, 2025Q2, 2025Q3, 2025Q4, 2026Q1, 2026Q2, 2026Q3
+
+[MEDIUM] E. Rare vendor
+  Matt Van Epps (R-TN), bioguide: V000139
+  Paid MILLAN ENTERPRISES $21,333 — vendor used by only 2 office(s) total
+  Amount: $21,333.33
+  Vendor: MILLAN ENTERPRISES
+  vendor_total_across_all_offices: 66500.0
+  vendor_distinct_offices: 2
+  vendor_transaction_count: 29
+  quarters: 2026Q1, 2026Q2, 2026Q3
+
+[MEDIUM] E. Rare vendor
+  Jefferson Shreve (R-IN), bioguide: S001229
+  Paid GREENWOOD COMMUNITY DEVELOPMENT $62,895 — vendor used by only 2 office(s) total
+  Amount: $62,895.00
+  Vendor: GREENWOOD COMMUNITY DEVELOPMENT
+  vendor_total_across_all_offices: 66349.02
+  vendor_distinct_offices: 2
+  vendor_transaction_count: 27
+  quarters: 2025Q1, 2025Q2, 2025Q3, 2025Q4, 2026Q1, 2026Q2, 2026Q3
+
+[MEDIUM] E. Rare vendor
+  Doug LaMalfa (R-CA), bioguide: L000578
+  Paid 1585 BUTTE HOUSE $56,380 — vendor used by only 2 office(s) total
+  Amount: $56,379.70
+  Vendor: 1585 BUTTE HOUSE
+  vendor_total_across_all_offices: 62280.97
+  vendor_distinct_offices: 2
+  vendor_transaction_count: 51
+  quarters: 2024Q3, 2024Q4, 2025Q1, 2025Q2, 2025Q3, 2025Q4, 2026Q1, 2026Q2, 2026Q3
+
+[MEDIUM] E. Rare vendor
+  James Gallagher (R-CA), bioguide: G000607
+  Paid 1585 BUTTE HOUSE $5,901 — vendor used by only 2 office(s) total
+  Amount: $5,901.27
+  Vendor: 1585 BUTTE HOUSE
+  vendor_total_across_all_offices: 62280.97
+  vendor_distinct_offices: 2
+  vendor_transaction_count: 51
+  quarters: 2026Q3
+
+[MEDIUM] E. Rare vendor
+  Gabe Evans (R-CO), bioguide: E000300
+  Paid ROCKPORT PROPERTIES $48,049 — vendor used by only 2 office(s) total
+  Amount: $48,049.33
+  Vendor: ROCKPORT PROPERTIES
+  vendor_total_across_all_offices: 62144.22
+  vendor_distinct_offices: 2
+  vendor_transaction_count: 65
+  quarters: 2025Q1, 2025Q2, 2025Q3, 2025Q4, 2026Q1, 2026Q2, 2026Q3
+
+[MEDIUM] E. Rare vendor
+  Derek Schmidt (R-KS), bioguide: S001228
+  Paid 7852866606 $46,856 — vendor used by only 2 office(s) total
+  Amount: $46,856.25
+  Vendor: 7852866606
+  vendor_total_across_all_offices: 60856.25
+  vendor_distinct_offices: 2
+  vendor_transaction_count: 28
+  quarters: 2025Q1, 2025Q2, 2025Q3, 2025Q4, 2026Q1, 2026Q2, 2026Q3
+
+[MEDIUM] E. Rare vendor
+  Sheri Biggs (R-SC), bioguide: B001325
+  Paid ELLIC SWARTZ TRUST $48,142 — vendor used by only 2 office(s) total
+  Amount: $48,142.50
+  Vendor: ELLIC SWARTZ TRUST
+  vendor_total_across_all_offices: 60217.5
+  vendor_distinct_offices: 2
+  vendor_transaction_count: 28
+  quarters: 2025Q1, 2025Q2, 2025Q3, 2025Q4, 2026Q1, 2026Q2, 2026Q3
+
+[MEDIUM] E. Rare vendor
+  Debbie Wasserman Schultz (D-FL), bioguide: W000797
+  Paid COMMUNITY COM $15,754 — vendor used by only 2 office(s) total
+  Amount: $15,754.44
+  Vendor: COMMUNITY COM
+  vendor_total_across_all_offices: 59809.67
+  vendor_distinct_offices: 2
+  vendor_transaction_count: 30
+  quarters: 2025Q1, 2025Q2, 2025Q3, 2025Q4, 2026Q2, 2026Q3
+
+[MEDIUM] E. Rare vendor
+  Jimmy Patronis (R-FL), bioguide: P000622
+  Paid NORTHWEST FLORIDA STATE COLLEGE $27,937 — vendor used by only 2 office(s) total
+  Amount: $27,936.67
+  Vendor: NORTHWEST FLORIDA STATE COLLEGE
+  vendor_total_across_all_offices: 59322.42
+  vendor_distinct_offices: 2
+  vendor_transaction_count: 27
+  quarters: 2025Q3, 2025Q4, 2026Q1, 2026Q2, 2026Q3
+
+[MEDIUM] E. Rare vendor
+  Troy Downing (R-MT), bioguide: D000634
+  Paid WORKMOSIS POWER $44,877 — vendor used by only 2 office(s) total
+  Amount: $44,877.00
+  Vendor: WORKMOSIS POWER
+  vendor_total_across_all_offices: 59227.0
+  vendor_distinct_offices: 2
+  vendor_transaction_count: 28
+  quarters: 2025Q1, 2025Q2, 2025Q3, 2025Q4, 2026Q1, 2026Q2, 2026Q3
+
+[MEDIUM] E. Rare vendor
+  Josh Riley (D-NY), bioguide: R000622
+  Paid BALLE MAYO PROPERTY MANAGEMENT $44,100 — vendor used by only 2 office(s) total
+  Amount: $44,100.00
+  Vendor: BALLE MAYO PROPERTY MANAGEMENT
+  vendor_total_across_all_offices: 58800.0
+  vendor_distinct_offices: 2
+  vendor_transaction_count: 28
+  quarters: 2025Q1, 2025Q2, 2025Q3, 2025Q4, 2026Q1, 2026Q2, 2026Q3
+
+[MEDIUM] E. Rare vendor
+  Robert Garcia (D-CA), bioguide: G000598
+  Paid OVERLAND STRATEGIES $19,733 — vendor used by only 2 office(s) total
+  Amount: $19,733.00
+  Vendor: OVERLAND STRATEGIES
+  vendor_total_across_all_offices: 58593.0
+  vendor_distinct_offices: 2
+  vendor_transaction_count: 9
+  quarters: 2026Q3
+
+[MEDIUM] E. Rare vendor
+  Josh Riley (D-NY), bioguide: R000622
+  Paid MARCHUSKA PRODUCTIONS $43,775 — vendor used by only 2 office(s) total
+  Amount: $43,775.00
+  Vendor: MARCHUSKA PRODUCTIONS
+  vendor_total_across_all_offices: 56335.0
+  vendor_distinct_offices: 2
+  vendor_transaction_count: 36
+  quarters: 2025Q1, 2025Q2, 2025Q3, 2025Q4, 2026Q1, 2026Q2, 2026Q3
+
+[MEDIUM] E. Rare vendor
+  Sarah McBride (D-DE), bioguide: M001238
+  Paid CITATION RENTALS $42,000 — vendor used by only 2 office(s) total
+  Amount: $42,000.00
+  Vendor: CITATION RENTALS
+  vendor_total_across_all_offices: 54000.0
+  vendor_distinct_offices: 2
+  vendor_transaction_count: 27
+  quarters: 2025Q1, 2025Q2, 2025Q3, 2025Q4, 2026Q1, 2026Q2, 2026Q3
+
+[MEDIUM] E. Rare vendor
+  Gregory W. Meeks (D-NY), bioguide: M001137
+  Paid PSEGLI $40,663 — vendor used by only 2 office(s) total
+  Amount: $40,663.03
+  Vendor: PSEGLI
+  vendor_total_across_all_offices: 52881.21
+  vendor_distinct_offices: 2
+  vendor_transaction_count: 45
+  quarters: 2024Q3, 2024Q4, 2025Q1, 2025Q2, 2025Q3, 2025Q4, 2026Q1, 2026Q2, 2026Q3
+
+[MEDIUM] E. Rare vendor
+  Mario Diaz-Balart (R-FL), bioguide: D000600
+  Paid GOVTEXT $15,899 — vendor used by only 2 office(s) total
+  Amount: $15,899.04
+  Vendor: GOVTEXT
+  vendor_total_across_all_offices: 51149.04
+  vendor_distinct_offices: 2
+  vendor_transaction_count: 28
+  quarters: 2024Q4, 2025Q4, 2026Q3
+
+[MEDIUM] E. Rare vendor
+  Tim Moore (R-NC), bioguide: M001236
+  Paid COUNTY OF GASTON NC $36,847 — vendor used by only 2 office(s) total
+  Amount: $36,847.38
+  Vendor: COUNTY OF GASTON NC
+  vendor_total_across_all_offices: 49097.38
+  vendor_distinct_offices: 2
+  vendor_transaction_count: 31
+  quarters: 2025Q1, 2025Q2, 2025Q3, 2025Q4, 2026Q1, 2026Q2, 2026Q3
+
+[MEDIUM] E. Rare vendor
+  George Whitesides (D-CA), bioguide: W000830
+  Paid EDWARDS INVESTMENT $37,674 — vendor used by only 2 office(s) total
+  Amount: $37,674.00
+  Vendor: EDWARDS INVESTMENT
+  vendor_total_across_all_offices: 48438.0
+  vendor_distinct_offices: 2
+  vendor_transaction_count: 27
+  quarters: 2025Q1, 2025Q2, 2025Q3, 2025Q4, 2026Q1, 2026Q2, 2026Q3
+
+[MEDIUM] E. Rare vendor
+  Emily Randall (D-WA), bioguide: R000621
+  Paid HOUSING KITSAP $36,225 — vendor used by only 2 office(s) total
+  Amount: $36,225.00
+  Vendor: HOUSING KITSAP
+  vendor_total_across_all_offices: 47775.0
+  vendor_distinct_offices: 2
+  vendor_transaction_count: 28
+  quarters: 2025Q1, 2025Q2, 2025Q3, 2025Q4, 2026Q1, 2026Q2, 2026Q3
+
+[MEDIUM] E. Rare vendor
+  David J. Taylor (R-OH), bioguide: T000490
+  Paid STEPHEN C RYAN $37,800 — vendor used by only 2 office(s) total
+  Amount: $37,800.00
+  Vendor: STEPHEN C RYAN
+  vendor_total_across_all_offices: 47600.0
+  vendor_distinct_offices: 2
+  vendor_transaction_count: 28
+  quarters: 2025Q1, 2025Q2, 2025Q3, 2025Q4, 2026Q1, 2026Q2, 2026Q3
+
+[MEDIUM] E. Rare vendor
+  Jeff Hurd (R-CO), bioguide: H001100
+  Paid LDC PROPERTIES T BUILDING $35,700 — vendor used by only 2 office(s) total
+  Amount: $35,700.00
+  Vendor: LDC PROPERTIES T BUILDING
+  vendor_total_across_all_offices: 45900.0
+  vendor_distinct_offices: 2
+  vendor_transaction_count: 27
+  quarters: 2025Q1, 2025Q2, 2025Q3, 2025Q4, 2026Q1, 2026Q2, 2026Q3
+
+[MEDIUM] E. Rare vendor
+  Marilyn Strickland (D-WA), bioguide: S001159
+  Paid CITY OF LAKEWOOD $41,507 — vendor used by only 2 office(s) total
+  Amount: $41,507.07
+  Vendor: CITY OF LAKEWOOD
+  vendor_total_across_all_offices: 44370.57
+  vendor_distinct_offices: 2
+  vendor_transaction_count: 29
+  quarters: 2024Q3, 2024Q4, 2025Q1, 2025Q2, 2025Q3, 2025Q4, 2026Q1, 2026Q2, 2026Q3
+
+[MEDIUM] E. Rare vendor
+  Aaron Bean (R-FL), bioguide: B001314
+  Paid WBOB FM $41,170 — vendor used by only 2 office(s) total
+  Amount: $41,170.00
+  Vendor: WBOB FM
+  vendor_total_across_all_offices: 42185.0
+  vendor_distinct_offices: 2
+  vendor_transaction_count: 25
+  quarters: 2024Q3, 2025Q2, 2025Q3, 2025Q4, 2026Q1, 2026Q2, 2026Q3
+
+[MEDIUM] E. Rare vendor
+  David J. Taylor (R-OH), bioguide: T000490
+  Paid TOWNSHIP OF UNION CLERMONT COUNTY OHIO $31,500 — vendor used by only 2 office(s) total
+  Amount: $31,500.00
+  Vendor: TOWNSHIP OF UNION CLERMONT COUNTY OHIO
+  vendor_total_across_all_offices: 42000.0
+  vendor_distinct_offices: 2
+  vendor_transaction_count: 28
+  quarters: 2025Q1, 2025Q2, 2025Q3, 2025Q4, 2026Q1, 2026Q2, 2026Q3
+
+[MEDIUM] E. Rare vendor
+  Eugene Simon Vindman (D-VA), bioguide: V000138
+  Paid TACKETTS MILL CENTER $31,500 — vendor used by only 2 office(s) total
+  Amount: $31,500.00
+  Vendor: TACKETTS MILL CENTER
+  vendor_total_across_all_offices: 40880.0
+  vendor_distinct_offices: 2
+  vendor_transaction_count: 28
+  quarters: 2025Q1, 2025Q2, 2025Q3, 2025Q4, 2026Q1, 2026Q2, 2026Q3
+
+[MEDIUM] E. Rare vendor
+  Jasmine Crockett (D-TX), bioguide: C001130
+  Paid CREDIT UNION SERVICES $26,991 — vendor used by only 2 office(s) total
+  Amount: $26,991.36
+  Vendor: CREDIT UNION SERVICES
+  vendor_total_across_all_offices: 39990.19
+  vendor_distinct_offices: 2
+  vendor_transaction_count: 31
+  quarters: 2024Q3, 2024Q4, 2025Q1, 2025Q2, 2025Q3, 2025Q4, 2026Q1, 2026Q2, 2026Q3
+
+[MEDIUM] E. Rare vendor
+  Pat Fallon (R-TX), bioguide: F000246
+  Paid CREDIT UNION SERVICES $12,999 — vendor used by only 2 office(s) total
+  Amount: $12,998.83
+  Vendor: CREDIT UNION SERVICES
+  vendor_total_across_all_offices: 39990.19
+  vendor_distinct_offices: 2
+  vendor_transaction_count: 31
+  quarters: 2026Q3
+
+[MEDIUM] E. Rare vendor
+  Herbert C. Conaway, Jr. (D-NJ), bioguide: C001136
+  Paid BOROUGH OF FREEHOLD $31,500 — vendor used by only 2 office(s) total
+  Amount: $31,500.00
+  Vendor: BOROUGH OF FREEHOLD
+  vendor_total_across_all_offices: 39900.0
+  vendor_distinct_offices: 2
+  vendor_transaction_count: 28
+  quarters: 2025Q1, 2025Q2, 2025Q3, 2025Q4, 2026Q1, 2026Q2, 2026Q3
+
+[MEDIUM] E. Rare vendor
+  Scott Perry (R-PA), bioguide: P000605
+  Paid ROCK LEASE ADMINISTRATION $22,442 — vendor used by only 2 office(s) total
+  Amount: $22,442.35
+  Vendor: ROCK LEASE ADMINISTRATION
+  vendor_total_across_all_offices: 38542.35
+  vendor_distinct_offices: 2
+  vendor_transaction_count: 56
+  quarters: 2024Q3, 2024Q4, 2025Q1, 2025Q2, 2025Q3, 2025Q4, 2026Q1, 2026Q2, 2026Q3
+
+[MEDIUM] E. Rare vendor
+  Lloyd Smucker (R-PA), bioguide: S001199
+  Paid ROCK LEASE ADMINISTRATION $16,100 — vendor used by only 2 office(s) total
+  Amount: $16,100.00
+  Vendor: ROCK LEASE ADMINISTRATION
+  vendor_total_across_all_offices: 38542.35
+  vendor_distinct_offices: 2
+  vendor_transaction_count: 56
+  quarters: 2024Q3, 2024Q4, 2025Q1, 2025Q2, 2025Q3, 2025Q4, 2026Q1, 2026Q2, 2026Q3
+
+[MEDIUM] E. Rare vendor
+  Doug LaMalfa (R-CA), bioguide: L000578
+  Paid ROBERT GREGORY BORELLO $34,578 — vendor used by only 2 office(s) total
+  Amount: $34,578.00
+  Vendor: ROBERT GREGORY BORELLO
+  vendor_total_across_all_offices: 38148.0
+  vendor_distinct_offices: 2
+  vendor_transaction_count: 28
+  quarters: 2024Q3, 2024Q4, 2025Q1, 2025Q2, 2025Q3, 2025Q4, 2026Q1, 2026Q2, 2026Q3
+
+[MEDIUM] E. Rare vendor
+  James Gallagher (R-CA), bioguide: G000607
+  Paid ROBERT GREGORY BORELLO $3,570 — vendor used by only 2 office(s) total
+  Amount: $3,570.00
+  Vendor: ROBERT GREGORY BORELLO
+  vendor_total_across_all_offices: 38148.0
+  vendor_distinct_offices: 2
+  vendor_transaction_count: 28
+  quarters: 2026Q3
+
+[MEDIUM] E. Rare vendor
+  Lizzie Fletcher (D-TX), bioguide: F000468
+  Paid MOBILEASE $10,892 — vendor used by only 2 office(s) total
+  Amount: $10,892.22
+  Vendor: MOBILEASE
+  vendor_total_across_all_offices: 37015.37
+  vendor_distinct_offices: 2
+  vendor_transaction_count: 64
+  quarters: 2024Q3, 2024Q4, 2025Q1, 2025Q2, 2025Q3, 2025Q4, 2026Q1, 2026Q2, 2026Q3
+
+[MEDIUM] E. Rare vendor
+  Al Green (D-TX), bioguide: G000553
+  Paid MOBILEASE $26,123 — vendor used by only 2 office(s) total
+  Amount: $26,123.15
+  Vendor: MOBILEASE
+  vendor_total_across_all_offices: 37015.37
+  vendor_distinct_offices: 2
+  vendor_transaction_count: 64
+  quarters: 2024Q3, 2024Q4, 2025Q1, 2025Q2, 2025Q3, 2025Q4, 2026Q1, 2026Q2, 2026Q3
+
+[MEDIUM] E. Rare vendor
+  Maggie Goodlander (D-NH), bioguide: G000604
+  Paid 170 186 LIMITED PARTNERSHIP $25,200 — vendor used by only 2 office(s) total
+  Amount: $25,200.00
+  Vendor: 170 186 LIMITED PARTNERSHIP
+  vendor_total_across_all_offices: 33600.0
+  vendor_distinct_offices: 2
+  vendor_transaction_count: 28
+  quarters: 2025Q1, 2025Q2, 2025Q3, 2025Q4, 2026Q1, 2026Q2, 2026Q3
+
+[MEDIUM] E. Rare vendor
+  Nicholas A. Langworthy (R-NY), bioguide: L000600
+  Paid STELLANTIS FINANCIAL SERVICES $17,312 — vendor used by only 2 office(s) total
+  Amount: $17,312.40
+  Vendor: STELLANTIS FINANCIAL SERVICES
+  vendor_total_across_all_offices: 30561.66
+  vendor_distinct_offices: 2
+  vendor_transaction_count: 46
+  quarters: 2024Q3, 2024Q4, 2025Q1, 2025Q2, 2025Q3, 2025Q4, 2026Q1, 2026Q2, 2026Q3
+
+[MEDIUM] E. Rare vendor
+  Troy Downing (R-MT), bioguide: D000634
+  Paid STELLANTIS FINANCIAL SERVICES $13,249 — vendor used by only 2 office(s) total
+  Amount: $13,249.26
+  Vendor: STELLANTIS FINANCIAL SERVICES
+  vendor_total_across_all_offices: 30561.66
+  vendor_distinct_offices: 2
+  vendor_transaction_count: 46
+  quarters: 2025Q2, 2025Q3, 2025Q4, 2026Q1, 2026Q2, 2026Q3
+
+[MEDIUM] E. Rare vendor
+  Gabe Vasquez (D-NM), bioguide: V000136
+  Paid ENTRAVISION COMMUNICATIONS $5,300 — vendor used by only 2 office(s) total
+  Amount: $5,300.00
+  Vendor: ENTRAVISION COMMUNICATIONS
+  vendor_total_across_all_offices: 30300.0
+  vendor_distinct_offices: 2
+  vendor_transaction_count: 5
+  quarters: 2026Q3
+
+[MEDIUM] E. Rare vendor
+  Henry Cuellar (D-TX), bioguide: C001063
+  Paid HYUNDAI MOTOR FINANCE $17,407 — vendor used by only 2 office(s) total
+  Amount: $17,406.60
+  Vendor: HYUNDAI MOTOR FINANCE
+  vendor_total_across_all_offices: 29528.64
+  vendor_distinct_offices: 2
+  vendor_transaction_count: 34
+  quarters: 2025Q1, 2025Q2, 2025Q3, 2025Q4, 2026Q1, 2026Q2, 2026Q3
+
+[MEDIUM] E. Rare vendor
+  Chuck Edwards (R-NC), bioguide: E000246
+  Paid WESTMORELAND PRINTERS $3,488 — vendor used by only 2 office(s) total
+  Amount: $3,487.56
+  Vendor: WESTMORELAND PRINTERS
+  vendor_total_across_all_offices: 29111.72
+  vendor_distinct_offices: 2
+  vendor_transaction_count: 9
+  quarters: 2026Q1, 2026Q3
+
+[MEDIUM] E. Rare vendor
+  Tim Moore (R-NC), bioguide: M001236
+  Paid WESTMORELAND PRINTERS $25,624 — vendor used by only 2 office(s) total
+  Amount: $25,624.16
+  Vendor: WESTMORELAND PRINTERS
+  vendor_total_across_all_offices: 29111.72
+  vendor_distinct_offices: 2
+  vendor_transaction_count: 9
+  quarters: 2026Q1, 2026Q2, 2026Q3
+
+[MEDIUM] E. Rare vendor
+  Jeff Hurd (R-CO), bioguide: H001100
+  Paid HR ADVENTURES $21,525 — vendor used by only 2 office(s) total
+  Amount: $21,525.00
+  Vendor: HR ADVENTURES
+  vendor_total_across_all_offices: 28350.0
+  vendor_distinct_offices: 2
+  vendor_transaction_count: 28
+  quarters: 2025Q1, 2025Q2, 2025Q3, 2025Q4, 2026Q1, 2026Q2, 2026Q3
+
+[MEDIUM] E. Rare vendor
+  Richard Hudson (R-NC), bioguide: H001067
+  Paid ALLISON HOLDINGS $13,912 — vendor used by only 2 office(s) total
+  Amount: $13,912.50
+  Vendor: ALLISON HOLDINGS
+  vendor_total_across_all_offices: 27825.0
+  vendor_distinct_offices: 2
+  vendor_transaction_count: 56
+  quarters: 2024Q3, 2024Q4, 2025Q1, 2025Q2, 2025Q3, 2025Q4, 2026Q1, 2026Q2, 2026Q3
+
+[MEDIUM] E. Rare vendor
+  David Rouzer (R-NC), bioguide: R000603
+  Paid ALLISON HOLDINGS $13,912 — vendor used by only 2 office(s) total
+  Amount: $13,912.50
+  Vendor: ALLISON HOLDINGS
+  vendor_total_across_all_offices: 27825.0
+  vendor_distinct_offices: 2
+  vendor_transaction_count: 56
+  quarters: 2024Q3, 2024Q4, 2025Q1, 2025Q2, 2025Q3, 2025Q4, 2026Q1, 2026Q2, 2026Q3
+
+[MEDIUM] E. Rare vendor
+  Jeff Hurd (R-CO), bioguide: H001100
+  Paid THE WEST BUILDING $22,050 — vendor used by only 2 office(s) total
+  Amount: $22,050.00
+  Vendor: THE WEST BUILDING
+  vendor_total_across_all_offices: 27750.0
+  vendor_distinct_offices: 2
+  vendor_transaction_count: 27
+  quarters: 2025Q1, 2025Q2, 2025Q3, 2025Q4, 2026Q1, 2026Q2, 2026Q3
+
+[MEDIUM] E. Rare vendor
+  Aaron Bean (R-FL), bioguide: B001314
+  Paid CMG MEDIA $5,000 — vendor used by only 2 office(s) total
+  Amount: $5,000.00
+  Vendor: CMG MEDIA
+  vendor_total_across_all_offices: 27610.0
+  vendor_distinct_offices: 2
+  vendor_transaction_count: 3
+  quarters: 2026Q3
+
+[MEDIUM] E. Rare vendor
+  Herbert C. Conaway, Jr. (D-NJ), bioguide: C001136
+  Paid MERCER MANAGEMENT & DEVELOPMENT $19,950 — vendor used by only 2 office(s) total
+  Amount: $19,950.00
+  Vendor: MERCER MANAGEMENT & DEVELOPMENT
+  vendor_total_across_all_offices: 24990.0
+  vendor_distinct_offices: 2
+  vendor_transaction_count: 28
+  quarters: 2025Q1, 2025Q2, 2025Q3, 2025Q4, 2026Q1, 2026Q2, 2026Q3
+
+[MEDIUM] E. Rare vendor
+  Nydia M. Velázquez (D-NY), bioguide: V000081
+  Paid NEW YORK CRYSTAL CLEANING $24,750 — vendor used by only 1 office(s) total
+  Amount: $24,750.00
+  Vendor: NEW YORK CRYSTAL CLEANING
+  vendor_total_across_all_offices: 24750.0
+  vendor_distinct_offices: 1
+  vendor_transaction_count: 28
+  quarters: 2024Q3, 2024Q4, 2025Q1, 2025Q2, 2025Q3, 2025Q4, 2026Q1, 2026Q2, 2026Q3
+
+[MEDIUM] E. Rare vendor
+  Chellie Pingree (D-ME), bioguide: P000597
+  Paid FOCUS $24,625 — vendor used by only 1 office(s) total
+  Amount: $24,624.60
+  Vendor: FOCUS
+  vendor_total_across_all_offices: 24624.6
+  vendor_distinct_offices: 1
+  vendor_transaction_count: 27
+  quarters: 2024Q3, 2024Q4, 2025Q1, 2025Q2, 2025Q3, 2025Q4, 2026Q1, 2026Q2, 2026Q3
+
+[MEDIUM] E. Rare vendor
+  Timothy M. Kennedy (D-NY), bioguide: K000402
+  Paid CCB ASSOCIATES HOLDING $24,450 — vendor used by only 1 office(s) total
+  Amount: $24,450.00
+  Vendor: CCB ASSOCIATES HOLDING
+  vendor_total_across_all_offices: 24450.0
+  vendor_distinct_offices: 1
+  vendor_transaction_count: 29
+  quarters: 2024Q3, 2024Q4, 2025Q1, 2025Q2, 2025Q3, 2025Q4, 2026Q1, 2026Q2, 2026Q3
+
+[MEDIUM] E. Rare vendor
+  Rashida Tlaib (D-MI), bioguide: T000481
+  Paid CITY OF SOUTHFIELD ADMIN $24,300 — vendor used by only 1 office(s) total
+  Amount: $24,300.00
+  Vendor: CITY OF SOUTHFIELD ADMIN
+  vendor_total_across_all_offices: 24300.0
+  vendor_distinct_offices: 1
+  vendor_transaction_count: 27
+  quarters: 2024Q3, 2024Q4, 2025Q1, 2025Q2, 2025Q3, 2025Q4, 2026Q1, 2026Q2, 2026Q3
+
+[MEDIUM] E. Rare vendor
+  Jimmy Panetta (D-CA), bioguide: P000613
+  Paid COUNTY OF SANTA CRUZ $24,192 — vendor used by only 1 office(s) total
+  Amount: $24,192.00
+  Vendor: COUNTY OF SANTA CRUZ
+  vendor_total_across_all_offices: 24192.0
+  vendor_distinct_offices: 1
+  vendor_transaction_count: 27
+  quarters: 2024Q3, 2024Q4, 2025Q1, 2025Q2, 2025Q3, 2025Q4, 2026Q1, 2026Q2, 2026Q3
+
+[MEDIUM] E. Rare vendor
+  Stacey E. Plaskett (D-VI), bioguide: P000610
+  Paid 2 GUYS & TOOLS $24,129 — vendor used by only 1 office(s) total
+  Amount: $24,129.31
+  Vendor: 2 GUYS & TOOLS
+  vendor_total_across_all_offices: 24129.31
+  vendor_distinct_offices: 1
+  vendor_transaction_count: 11
+  quarters: 2025Q1, 2025Q2, 2025Q3, 2026Q2, 2026Q3
+
+[MEDIUM] E. Rare vendor
+  Ashley Hinson (R-IA), bioguide: H001091
+  Paid WATERLOO COMMERCIAL $24,050 — vendor used by only 1 office(s) total
+  Amount: $24,050.00
+  Vendor: WATERLOO COMMERCIAL
+  vendor_total_across_all_offices: 24050.0
+  vendor_distinct_offices: 1
+  vendor_transaction_count: 34
+  quarters: 2024Q3, 2024Q4, 2025Q1, 2025Q2, 2025Q3, 2025Q4, 2026Q1, 2026Q2, 2026Q3
+
+[MEDIUM] E. Rare vendor
+  Tony Gonzales (R-TX), bioguide: G000594
+  Paid ALFONSO BORREGO III $24,000 — vendor used by only 1 office(s) total
+  Amount: $24,000.00
+  Vendor: ALFONSO BORREGO III
+  vendor_total_across_all_offices: 24000.0
+  vendor_distinct_offices: 1
+  vendor_transaction_count: 20
+  quarters: 2025Q1, 2025Q2, 2025Q3, 2025Q4, 2026Q1, 2026Q2, 2026Q3
+
+[MEDIUM] E. Rare vendor
+  Susie Lee (D-NV), bioguide: L000590
+  Paid GS CLEANING SERVICES $24,000 — vendor used by only 1 office(s) total
+  Amount: $24,000.00
+  Vendor: GS CLEANING SERVICES
+  vendor_total_across_all_offices: 24000.0
+  vendor_distinct_offices: 1
+  vendor_transaction_count: 28
+  quarters: 2024Q3, 2024Q4, 2025Q1, 2025Q2, 2025Q3, 2025Q4, 2026Q1, 2026Q2, 2026Q3
+
+[MEDIUM] E. Rare vendor
+  Nicholas A. Langworthy (R-NY), bioguide: L000600
+  Paid FENTON ASSOCIATES $23,975 — vendor used by only 1 office(s) total
+  Amount: $23,974.86
+  Vendor: FENTON ASSOCIATES
+  vendor_total_across_all_offices: 23974.86
+  vendor_distinct_offices: 1
+  vendor_transaction_count: 28
+  quarters: 2024Q3, 2024Q4, 2025Q2, 2025Q3, 2025Q4, 2026Q1, 2026Q2, 2026Q3
+
+[MEDIUM] E. Rare vendor
+  Sam Graves (R-MO), bioguide: G000546
+  Paid THE WALNUT PROJECT $23,800 — vendor used by only 1 office(s) total
+  Amount: $23,800.00
+  Vendor: THE WALNUT PROJECT
+  vendor_total_across_all_offices: 23800.0
+  vendor_distinct_offices: 1
+  vendor_transaction_count: 28
+  quarters: 2024Q3, 2024Q4, 2025Q1, 2025Q2, 2025Q3, 2025Q4, 2026Q1, 2026Q2, 2026Q3
+
+[MEDIUM] E. Rare vendor
+  Zachary Nunn (R-IA), bioguide: N000193
+  Paid ANTHONY J GEVOCK $23,800 — vendor used by only 1 office(s) total
+  Amount: $23,800.00
+  Vendor: ANTHONY J GEVOCK
+  vendor_total_across_all_offices: 23800.0
+  vendor_distinct_offices: 1
+  vendor_transaction_count: 28
+  quarters: 2024Q3, 2024Q4, 2025Q1, 2025Q2, 2025Q3, 2025Q4, 2026Q1, 2026Q2, 2026Q3
+
+[MEDIUM] E. Rare vendor
+  Christopher R. Deluzio (D-PA), bioguide: D000530
+  Paid BOROUGH OF CARNEGIE $23,781 — vendor used by only 1 office(s) total
+  Amount: $23,781.33
+  Vendor: BOROUGH OF CARNEGIE
+  vendor_total_across_all_offices: 23781.33
+  vendor_distinct_offices: 1
+  vendor_transaction_count: 6
+  quarters: 2026Q2, 2026Q3
+
+[MEDIUM] E. Rare vendor
+  Jason Smith (R-MO), bioguide: S001195
+  Paid OZARK PHYSICAL MEDICINE $23,613 — vendor used by only 1 office(s) total
+  Amount: $23,613.00
+  Vendor: OZARK PHYSICAL MEDICINE
+  vendor_total_across_all_offices: 23613.0
+  vendor_distinct_offices: 1
+  vendor_transaction_count: 29
+  quarters: 2024Q3, 2024Q4, 2025Q1, 2025Q2, 2025Q3, 2025Q4, 2026Q1, 2026Q2, 2026Q3
+
+[MEDIUM] E. Rare vendor
+  Sam Graves (R-MO), bioguide: G000546
+  Paid SAMUEL GRAVES DC REIMB $23,583 — vendor used by only 1 office(s) total
+  Amount: $23,583.00
+  Vendor: SAMUEL GRAVES DC REIMB
+  vendor_total_across_all_offices: 23583.0
+  vendor_distinct_offices: 1
+  vendor_transaction_count: 20
+  quarters: 2025Q4, 2026Q1, 2026Q2, 2026Q3
+
+[MEDIUM] E. Rare vendor
+  Johnny Olszewski, Jr. (D-MD), bioguide: O000176
+  Paid IN MATTERS OF STATE STRA $23,535 — vendor used by only 1 office(s) total
+  Amount: $23,535.00
+  Vendor: IN MATTERS OF STATE STRA
+  vendor_total_across_all_offices: 23535.0
+  vendor_distinct_offices: 1
+  vendor_transaction_count: 1
+  quarters: 2026Q3
+
+[MEDIUM] E. Rare vendor
+  André Carson (D-IN), bioguide: C001072
+  Paid TESLA FINANCE $23,447 — vendor used by only 1 office(s) total
+  Amount: $23,446.54
+  Vendor: TESLA FINANCE
+  vendor_total_across_all_offices: 23446.54
+  vendor_distinct_offices: 1
+  vendor_transaction_count: 26
+  quarters: 2024Q3, 2024Q4, 2025Q1, 2025Q2, 2025Q3, 2025Q4, 2026Q1, 2026Q2, 2026Q3
+
+[MEDIUM] E. Rare vendor
+  Tom Cole (R-OK), bioguide: C001053
+  Paid PONACO OIL $23,380 — vendor used by only 1 office(s) total
+  Amount: $23,380.00
+  Vendor: PONACO OIL
+  vendor_total_across_all_offices: 23380.0
+  vendor_distinct_offices: 1
+  vendor_transaction_count: 28
+  quarters: 2024Q3, 2024Q4, 2025Q1, 2025Q2, 2025Q3, 2025Q4, 2026Q1, 2026Q2, 2026Q3
+
+[MEDIUM] E. Rare vendor
+  Eric Sorensen (D-IL), bioguide: S001225
+  Paid KERT HUBER DEVELOPMENT $23,335 — vendor used by only 1 office(s) total
+  Amount: $23,335.46
+  Vendor: KERT HUBER DEVELOPMENT
+  vendor_total_across_all_offices: 23335.46
+  vendor_distinct_offices: 1
+  vendor_transaction_count: 38
+  quarters: 2024Q3, 2024Q4, 2025Q1, 2025Q2, 2025Q3, 2025Q4, 2026Q1, 2026Q2, 2026Q3
+
+[MEDIUM] E. Rare vendor
+  Stephanie I. Bice (R-OK), bioguide: B000740
+  Paid ENTECH SALES & SERVICE $23,324 — vendor used by only 1 office(s) total
+  Amount: $23,324.00
+  Vendor: ENTECH SALES & SERVICE
+  vendor_total_across_all_offices: 23324.0
+  vendor_distinct_offices: 1
+  vendor_transaction_count: 5
+  quarters: 2025Q3, 2025Q4, 2026Q1, 2026Q3
+
+[MEDIUM] E. Rare vendor
+  Al Green (D-TX), bioguide: G000553
+  Paid AOEDE $23,281 — vendor used by only 1 office(s) total
+  Amount: $23,280.95
+  Vendor: AOEDE
+  vendor_total_across_all_offices: 23280.95
+  vendor_distinct_offices: 1
+  vendor_transaction_count: 28
+  quarters: 2024Q3, 2024Q4, 2025Q1, 2025Q2, 2025Q3, 2025Q4, 2026Q1, 2026Q2, 2026Q3
+
+[MEDIUM] E. Rare vendor
+  Mark DeSaulnier (D-CA), bioguide: D000623
+  Paid HONDA FINCACIAL SERVICES $12,476 — vendor used by only 2 office(s) total
+  Amount: $12,476.36
+  Vendor: HONDA FINCACIAL SERVICES
+  vendor_total_across_all_offices: 23274.2
+  vendor_distinct_offices: 2
+  vendor_transaction_count: 45
+  quarters: 2024Q3, 2024Q4, 2025Q1, 2025Q2, 2025Q3, 2025Q4, 2026Q1, 2026Q2, 2026Q3
+
+[MEDIUM] E. Rare vendor
+  Danny K. Davis (D-IL), bioguide: D000096
+  Paid HONDA FINCACIAL SERVICES $10,798 — vendor used by only 2 office(s) total
+  Amount: $10,797.84
+  Vendor: HONDA FINCACIAL SERVICES
+  vendor_total_across_all_offices: 23274.2
+  vendor_distinct_offices: 2
+  vendor_transaction_count: 45
+  quarters: 2025Q2, 2025Q3, 2025Q4, 2026Q1, 2026Q2, 2026Q3
+
+[MEDIUM] E. Rare vendor
+  Eric Burlison (R-MO), bioguide: B001316
+  Paid KELLER WILLIAMS REALTY OF SWMO $23,100 — vendor used by only 1 office(s) total
+  Amount: $23,100.00
+  Vendor: KELLER WILLIAMS REALTY OF SWMO
+  vendor_total_across_all_offices: 23100.0
+  vendor_distinct_offices: 1
+  vendor_transaction_count: 28
+  quarters: 2024Q3, 2024Q4, 2025Q1, 2025Q2, 2025Q3, 2025Q4, 2026Q1, 2026Q2, 2026Q3
+
+[MEDIUM] E. Rare vendor
+  Gregory W. Meeks (D-NY), bioguide: M001137
+  Paid SUNSHINE BEST CLEANING $22,950 — vendor used by only 1 office(s) total
+  Amount: $22,950.00
+  Vendor: SUNSHINE BEST CLEANING
+  vendor_total_across_all_offices: 22950.0
+  vendor_distinct_offices: 1
+  vendor_transaction_count: 27
+  quarters: 2024Q3, 2024Q4, 2025Q1, 2025Q2, 2025Q3, 2025Q4, 2026Q1, 2026Q2, 2026Q3
+
+[MEDIUM] E. Rare vendor
+  Suhas Subramanyam (D-VA), bioguide: S001230
+  Paid ASAP PRINTING & GRAPHICS $22,915 — vendor used by only 1 office(s) total
+  Amount: $22,915.00
+  Vendor: ASAP PRINTING & GRAPHICS
+  vendor_total_across_all_offices: 22915.0
+  vendor_distinct_offices: 1
+  vendor_transaction_count: 4
+  quarters: 2026Q3
+
+[MEDIUM] E. Rare vendor
+  John R. Moolenaar (R-MI), bioguide: M001194
+  Paid UP NORTH RADIO $22,904 — vendor used by only 1 office(s) total
+  Amount: $22,904.00
+  Vendor: UP NORTH RADIO
+  vendor_total_across_all_offices: 22904.0
+  vendor_distinct_offices: 1
+  vendor_transaction_count: 18
+  quarters: 2024Q3, 2025Q3, 2025Q4, 2026Q1, 2026Q2, 2026Q3
+
+[MEDIUM] E. Rare vendor
+  Riley M. Moore (R-WV), bioguide: M001235
+  Paid LPI DIGITAL $22,894 — vendor used by only 1 office(s) total
+  Amount: $22,894.25
+  Vendor: LPI DIGITAL
+  vendor_total_across_all_offices: 22894.25
+  vendor_distinct_offices: 1
+  vendor_transaction_count: 3
+  quarters: 2025Q4, 2026Q3
+
+[MEDIUM] E. Rare vendor
+  Daniel Meuser (R-PA), bioguide: M001204
+  Paid WYOMING COUNTY CHAMBER OF COMMERCE $22,785 — vendor used by only 1 office(s) total
+  Amount: $22,785.00
+  Vendor: WYOMING COUNTY CHAMBER OF COMMERCE
+  vendor_total_across_all_offices: 22785.0
+  vendor_distinct_offices: 1
+  vendor_transaction_count: 29
+  quarters: 2024Q3, 2024Q4, 2025Q1, 2025Q2, 2025Q3, 2025Q4, 2026Q1, 2026Q2, 2026Q3
+
+[MEDIUM] E. Rare vendor
+  Carol D. Miller (R-WV), bioguide: M001205
+  Paid DEPARTMENT OF ADMINISTRATION $22,749 — vendor used by only 1 office(s) total
+  Amount: $22,749.46
+  Vendor: DEPARTMENT OF ADMINISTRATION
+  vendor_total_across_all_offices: 22749.46
+  vendor_distinct_offices: 1
+  vendor_transaction_count: 28
+  quarters: 2024Q3, 2024Q4, 2025Q1, 2025Q2, 2025Q3, 2025Q4, 2026Q1, 2026Q2, 2026Q3
+
+[MEDIUM] E. Rare vendor
+  April McClain Delaney (D-MD), bioguide: M001232
+  Paid THE CITY OF FREDERICK $22,123 — vendor used by only 2 office(s) total
+  Amount: $22,123.00
+  Vendor: THE CITY OF FREDERICK
+  vendor_total_across_all_offices: 22683.0
+  vendor_distinct_offices: 2
+  vendor_transaction_count: 23
+  quarters: 2025Q1, 2025Q2, 2025Q3, 2025Q4, 2026Q1, 2026Q2, 2026Q3
+
+[MEDIUM] E. Rare vendor
+  Glenn Thompson (R-PA), bioguide: T000467
+  Paid OIL REGION ALLIANCE $22,657 — vendor used by only 1 office(s) total
+  Amount: $22,657.00
+  Vendor: OIL REGION ALLIANCE
+  vendor_total_across_all_offices: 22657.0
+  vendor_distinct_offices: 1
+  vendor_transaction_count: 28
+  quarters: 2024Q3, 2024Q4, 2025Q1, 2025Q2, 2025Q3, 2025Q4, 2026Q1, 2026Q2, 2026Q3
+
+[MEDIUM] E. Rare vendor
+  Elise M. Stefanik (R-NY), bioguide: S001196
+  Paid CLINTON COUNTY TREASURER $22,648 — vendor used by only 1 office(s) total
+  Amount: $22,648.00
+  Vendor: CLINTON COUNTY TREASURER
+  vendor_total_across_all_offices: 22648.0
+  vendor_distinct_offices: 1
+  vendor_transaction_count: 26
+  quarters: 2024Q3, 2024Q4, 2025Q1, 2025Q2, 2025Q3, 2025Q4, 2026Q1, 2026Q2, 2026Q3
+
+[MEDIUM] E. Rare vendor
+  David P. Joyce (R-OH), bioguide: J000295
+  Paid TECH BELT ENERGY INNOVATION CENTER $22,536 — vendor used by only 1 office(s) total
+  Amount: $22,535.94
+  Vendor: TECH BELT ENERGY INNOVATION CENTER
+  vendor_total_across_all_offices: 22535.94
+  vendor_distinct_offices: 1
+  vendor_transaction_count: 28
+  quarters: 2024Q3, 2024Q4, 2025Q1, 2025Q2, 2025Q3, 2025Q4, 2026Q1, 2026Q2, 2026Q3
+
+[MEDIUM] E. Rare vendor
+  Tim Walberg (R-MI), bioguide: W000798
+  Paid WTRC FM $22,470 — vendor used by only 1 office(s) total
+  Amount: $22,470.00
+  Vendor: WTRC FM
+  vendor_total_across_all_offices: 22470.0
+  vendor_distinct_offices: 1
+  vendor_transaction_count: 14
+  quarters: 2024Q4, 2025Q2, 2025Q3, 2025Q4, 2026Q1, 2026Q2, 2026Q3
+
+[MEDIUM] E. Rare vendor
+  Stephen F. Lynch (D-MA), bioguide: L000562
+  Paid A & E REALTY TRUST $22,400 — vendor used by only 1 office(s) total
+  Amount: $22,400.00
+  Vendor: A & E REALTY TRUST
+  vendor_total_across_all_offices: 22400.0
+  vendor_distinct_offices: 1
+  vendor_transaction_count: 28
+  quarters: 2024Q3, 2024Q4, 2025Q1, 2025Q2, 2025Q3, 2025Q4, 2026Q1, 2026Q2, 2026Q3
+
+[MEDIUM] E. Rare vendor
+  Derek Schmidt (R-KS), bioguide: S001228
+  Paid PITTSBURG STATE UNIVERSITY $16,800 — vendor used by only 2 office(s) total
+  Amount: $16,800.00
+  Vendor: PITTSBURG STATE UNIVERSITY
+  vendor_total_across_all_offices: 22400.0
+  vendor_distinct_offices: 2
+  vendor_transaction_count: 28
+  quarters: 2025Q1, 2025Q2, 2025Q3, 2025Q4, 2026Q1, 2026Q2, 2026Q3
+
+[MEDIUM] E. Rare vendor
+  W. Gregory Steube (R-FL), bioguide: S001214
+  Paid CHARLOTTE COUNTY $22,400 — vendor used by only 1 office(s) total
+  Amount: $22,400.00
+  Vendor: CHARLOTTE COUNTY
+  vendor_total_across_all_offices: 22400.0
+  vendor_distinct_offices: 1
+  vendor_transaction_count: 28
+  quarters: 2024Q3, 2024Q4, 2025Q1, 2025Q2, 2025Q3, 2025Q4, 2026Q1, 2026Q2, 2026Q3
+
+[MEDIUM] E. Rare vendor
+  Pete Sessions (R-TX), bioguide: S000250
+  Paid SAM HOUSTON STATE UNIVERSITY $22,400 — vendor used by only 1 office(s) total
+  Amount: $22,400.00
+  Vendor: SAM HOUSTON STATE UNIVERSITY
+  vendor_total_across_all_offices: 22400.0
+  vendor_distinct_offices: 1
+  vendor_transaction_count: 28
+  quarters: 2024Q3, 2024Q4, 2025Q1, 2025Q2, 2025Q3, 2025Q4, 2026Q1, 2026Q2, 2026Q3
+
+[MEDIUM] E. Rare vendor
+  John W. Rose (R-TN), bioguide: R000612
+  Paid SUMNER COUNTY TN $22,400 — vendor used by only 1 office(s) total
+  Amount: $22,400.00
+  Vendor: SUMNER COUNTY TN
+  vendor_total_across_all_offices: 22400.0
+  vendor_distinct_offices: 1
+  vendor_transaction_count: 28
+  quarters: 2024Q3, 2024Q4, 2025Q1, 2025Q2, 2025Q3, 2025Q4, 2026Q1, 2026Q2, 2026Q3
+
+[MEDIUM] E. Rare vendor
+  Emanuel Cleaver (D-MO), bioguide: C001061
+  Paid STEEL CITY MEDIA $22,395 — vendor used by only 1 office(s) total
+  Amount: $22,395.00
+  Vendor: STEEL CITY MEDIA
+  vendor_total_across_all_offices: 22395.0
+  vendor_distinct_offices: 1
+  vendor_transaction_count: 1
+  quarters: 2026Q3
+
+[MEDIUM] E. Rare vendor
+  Alexandria Ocasio-Cortez (D-NY), bioguide: O000172
+  Paid MAGDALENA PEREZ CLEANING SERVICES $22,300 — vendor used by only 1 office(s) total
+  Amount: $22,300.00
+  Vendor: MAGDALENA PEREZ CLEANING SERVICES
+  vendor_total_across_all_offices: 22300.0
+  vendor_distinct_offices: 1
+  vendor_transaction_count: 26
+  quarters: 2024Q3, 2024Q4, 2025Q1, 2025Q2, 2025Q3, 2025Q4, 2026Q1, 2026Q2, 2026Q3
+
+[MEDIUM] E. Rare vendor
+  Jared Huffman (D-CA), bioguide: H001068
+  Paid G STREET $22,208 — vendor used by only 1 office(s) total
+  Amount: $22,208.25
+  Vendor: G STREET
+  vendor_total_across_all_offices: 22208.25
+  vendor_distinct_offices: 1
+  vendor_transaction_count: 55
+  quarters: 2024Q3, 2024Q4, 2025Q1, 2025Q2, 2025Q3, 2025Q4, 2026Q1, 2026Q2, 2026Q3
+
+[MEDIUM] E. Rare vendor
+  Eric A. "Rick" Crawford (R-AR), bioguide: C001087
+  Paid DAWN PROPERTIES $22,065 — vendor used by only 1 office(s) total
+  Amount: $22,065.00
+  Vendor: DAWN PROPERTIES
+  vendor_total_across_all_offices: 22065.0
+  vendor_distinct_offices: 1
+  vendor_transaction_count: 27
+  quarters: 2024Q3, 2024Q4, 2025Q1, 2025Q2, 2025Q3, 2025Q4, 2026Q1, 2026Q2, 2026Q3
+
+[MEDIUM] E. Rare vendor
+  Henry C. "Hank" Johnson, Jr. (D-GA), bioguide: J000288
+  Paid BEE WISE CLEANING $22,000 — vendor used by only 1 office(s) total
+  Amount: $22,000.00
+  Vendor: BEE WISE CLEANING
+  vendor_total_across_all_offices: 22000.0
+  vendor_distinct_offices: 1
+  vendor_transaction_count: 24
+  quarters: 2024Q3, 2024Q4, 2025Q1, 2025Q2, 2025Q3, 2025Q4, 2026Q1, 2026Q3
+
+[MEDIUM] E. Rare vendor
+  Ryan Mackenzie (R-PA), bioguide: M001230
+  Paid JOHN J DEMATTE $21,900 — vendor used by only 1 office(s) total
+  Amount: $21,900.00
+  Vendor: JOHN J DEMATTE
+  vendor_total_across_all_offices: 21900.0
+  vendor_distinct_offices: 1
+  vendor_transaction_count: 21
+  quarters: 2025Q1, 2025Q2, 2025Q3, 2025Q4, 2026Q1, 2026Q2, 2026Q3
+
+[MEDIUM] E. Rare vendor
+  Chris Pappas (D-NH), bioguide: P000614
+  Paid NORTH CONWAY HOLDINGS $21,857 — vendor used by only 1 office(s) total
+  Amount: $21,857.00
+  Vendor: NORTH CONWAY HOLDINGS
+  vendor_total_across_all_offices: 21857.0
+  vendor_distinct_offices: 1
+  vendor_transaction_count: 26
+  quarters: 2024Q3, 2024Q4, 2025Q1, 2025Q2, 2025Q3, 2025Q4, 2026Q1, 2026Q2, 2026Q3
+
+[MEDIUM] E. Rare vendor
+  Nikki Budzinski (D-IL), bioguide: B001315
+  Paid OSBORN GROUP $21,798 — vendor used by only 1 office(s) total
+  Amount: $21,798.19
+  Vendor: OSBORN GROUP
+  vendor_total_across_all_offices: 21798.19
+  vendor_distinct_offices: 1
+  vendor_transaction_count: 26
+  quarters: 2025Q1, 2025Q2, 2025Q3, 2025Q4, 2026Q1, 2026Q2, 2026Q3
+
+[MEDIUM] E. Rare vendor
+  Jamie Raskin (D-MD), bioguide: R000606
+  Paid BSREPII OFFICE POOLING $21,650 — vendor used by only 1 office(s) total
+  Amount: $21,650.00
+  Vendor: BSREPII OFFICE POOLING
+  vendor_total_across_all_offices: 21650.0
+  vendor_distinct_offices: 1
+  vendor_transaction_count: 26
+  quarters: 2024Q3, 2024Q4, 2025Q1, 2025Q4, 2026Q1, 2026Q2, 2026Q3
+
+[MEDIUM] E. Rare vendor
+  Al Green (D-TX), bioguide: G000553
+  Paid DEREK REY URESTI $21,630 — vendor used by only 1 office(s) total
+  Amount: $21,630.00
+  Vendor: DEREK REY URESTI
+  vendor_total_across_all_offices: 21630.0
+  vendor_distinct_offices: 1
+  vendor_transaction_count: 39
+  quarters: 2024Q3, 2024Q4, 2025Q1, 2025Q2, 2025Q3, 2025Q4, 2026Q1, 2026Q2, 2026Q3
+
+[MEDIUM] E. Rare vendor
+  Mike Ezell (R-MS), bioguide: E000235
+  Paid FORREST COUNTY BOARD OF SUPERVISORS $21,600 — vendor used by only 1 office(s) total
+  Amount: $21,600.00
+  Vendor: FORREST COUNTY BOARD OF SUPERVISORS
+  vendor_total_across_all_offices: 21600.0
+  vendor_distinct_offices: 1
+  vendor_transaction_count: 27
+  quarters: 2024Q3, 2024Q4, 2025Q1, 2025Q2, 2025Q3, 2025Q4, 2026Q1, 2026Q2, 2026Q3
+
+[MEDIUM] E. Rare vendor
+  Jennifer A. Kiggans (R-VA), bioguide: K000399
+  Paid MONUMENT DEVELOPMENT SIXTEEN $21,567 — vendor used by only 1 office(s) total
+  Amount: $21,566.73
+  Vendor: MONUMENT DEVELOPMENT SIXTEEN
+  vendor_total_across_all_offices: 21566.73
+  vendor_distinct_offices: 1
+  vendor_transaction_count: 28
+  quarters: 2024Q3, 2024Q4, 2025Q1, 2025Q2, 2025Q3, 2025Q4, 2026Q1, 2026Q2, 2026Q3
+
+[MEDIUM] E. Rare vendor
+  Young Kim (R-CA), bioguide: K000397
+  Paid CITY OF MISSION VIEJO $21,525 — vendor used by only 1 office(s) total
+  Amount: $21,525.00
+  Vendor: CITY OF MISSION VIEJO
+  vendor_total_across_all_offices: 21525.0
+  vendor_distinct_offices: 1
+  vendor_transaction_count: 27
+  quarters: 2024Q3, 2024Q4, 2025Q1, 2025Q2, 2025Q3, 2025Q4, 2026Q1, 2026Q2, 2026Q3
+
+[MEDIUM] E. Rare vendor
+  Mike Thompson (D-CA), bioguide: T000460
+  Paid COUNTY OF NAPA $21,483 — vendor used by only 1 office(s) total
+  Amount: $21,483.36
+  Vendor: COUNTY OF NAPA
+  vendor_total_across_all_offices: 21483.36
+  vendor_distinct_offices: 1
+  vendor_transaction_count: 29
+  quarters: 2024Q3, 2024Q4, 2025Q1, 2025Q2, 2025Q3, 2025Q4, 2026Q1, 2026Q2, 2026Q3
+
+[MEDIUM] E. Rare vendor
+  Brendan F. Boyle (D-PA), bioguide: B001296
+  Paid PECO ENERGY $11,886 — vendor used by only 2 office(s) total
+  Amount: $11,885.70
+  Vendor: PECO ENERGY
+  vendor_total_across_all_offices: 21472.82
+  vendor_distinct_offices: 2
+  vendor_transaction_count: 78
+  quarters: 2024Q4, 2025Q2, 2025Q4, 2026Q1, 2026Q2, 2026Q3
+
+========================================================================
+LOW FINDINGS (15)
+========================================================================
+
+[LOW] F. Vendor concentration — 2026Q3
+  Eugene Simon Vindman (D-VA), bioguide: V000138
+  ONTARIO STREET DIGITAL received 87.4% of non-personnel spend ($250,218 of $286,322)
+  Amount: $250,218.00
+  Vendor: ONTARIO STREET DIGITAL
+  vendor_share: 87.39%
+  office_non_personnel_total: 286322.05
+
+[LOW] F. Vendor concentration — 2026Q3
+  Kevin Kiley (R-CA), bioguide: K000401
+  POLLING AMERICA COMMUNICATIONS received 86.7% of non-personnel spend ($299,399 of $345,180)
+  Amount: $299,399.00
+  Vendor: POLLING AMERICA COMMUNICATIONS
+  vendor_share: 86.74%
+  office_non_personnel_total: 345179.8
+
+[LOW] F. Vendor concentration — 2026Q3
+  Grace Meng (D-NY), bioguide: M001188
+  THE AEJ GROUP received 79.8% of non-personnel spend ($228,829 of $286,827)
+  Amount: $228,828.61
+  Vendor: THE AEJ GROUP
+  vendor_share: 79.78%
+  office_non_personnel_total: 286827.49
+
+[LOW] F. Vendor concentration — 2026Q3
+  Shri Thanedar (D-MI), bioguide: T000488
+  HON SHRI THANEDAR received 79.1% of non-personnel spend ($288,836 of $365,121)
+  Amount: $288,836.50
+  Vendor: HON SHRI THANEDAR
+  vendor_share: 79.11%
+  office_non_personnel_total: 365121.32
+
+[LOW] F. Vendor concentration — 2026Q3
+  Derrick Van Orden (R-WI), bioguide: V000135
+  UNITED STATES POSTAL SERVICE received 78.9% of non-personnel spend ($167,021 of $211,747)
+  Amount: $167,020.69
+  Vendor: UNITED STATES POSTAL SERVICE
+  vendor_share: 78.88%
+  office_non_personnel_total: 211746.96
+
+[LOW] F. Vendor concentration — 2026Q3
+  Max L. Miller (R-OH), bioguide: M001222
+  AMPLIFY received 77.8% of non-personnel spend ($134,414 of $172,767)
+  Amount: $134,413.82
+  Vendor: AMPLIFY
+  vendor_share: 77.80%
+  office_non_personnel_total: 172767.05
+
+[LOW] F. Vendor concentration — 2026Q3
+  Gregory F. Murphy (R-NC), bioguide: M001210
+  AMPLIFY received 76.5% of non-personnel spend ($167,487 of $219,011)
+  Amount: $167,486.58
+  Vendor: AMPLIFY
+  vendor_share: 76.47%
+  office_non_personnel_total: 219011.22
+
+[LOW] F. Vendor concentration — 2026Q3
+  Scott Perry (R-PA), bioguide: P000605
+  AMPLIFY received 76.4% of non-personnel spend ($160,026 of $209,510)
+  Amount: $160,025.51
+  Vendor: AMPLIFY
+  vendor_share: 76.38%
+  office_non_personnel_total: 209510.14
+
+[LOW] F. Vendor concentration — 2026Q3
+  Doug LaMalfa (R-CA), bioguide: L000578
+  LEIDOS DIGITAL SOLUTIONS received 73.1% of non-personnel spend ($11,868 of $16,245)
+  Amount: $11,868.30
+  Vendor: LEIDOS DIGITAL SOLUTIONS
+  vendor_share: 73.06%
+  office_non_personnel_total: 16245.47
+
+[LOW] F. Vendor concentration — 2026Q3
+  Lance Gooden (R-TX), bioguide: G000589
+  VISIBLE DIALOGUE received 72.9% of non-personnel spend ($130,430 of $179,005)
+  Amount: $130,429.59
+  Vendor: VISIBLE DIALOGUE
+  vendor_share: 72.86%
+  office_non_personnel_total: 179005.47
+
+[LOW] F. Vendor concentration — 2026Q3
+  Herbert C. Conaway, Jr. (D-NJ), bioguide: C001136
+  THE AEJ GROUP received 72.8% of non-personnel spend ($165,086 of $226,795)
+  Amount: $165,085.93
+  Vendor: THE AEJ GROUP
+  vendor_share: 72.79%
+  office_non_personnel_total: 226794.72
+
+[LOW] F. Vendor concentration — 2026Q3
+  Anna Paulina Luna (R-FL), bioguide: L000596
+  IHEARTMEDIA received 71.0% of non-personnel spend ($150,000 of $211,199)
+  Amount: $150,000.00
+  Vendor: IHEARTMEDIA
+  vendor_share: 71.02%
+  office_non_personnel_total: 211198.86
+
+[LOW] F. Vendor concentration — 2026Q3
+  Thomas P. Tiffany (R-WI), bioguide: T000165
+  CITIBANK received 70.9% of non-personnel spend ($33,948 of $47,852)
+  Amount: $33,947.59
+  Vendor: CITIBANK
+  vendor_share: 70.94%
+  office_non_personnel_total: 47852.01
+
+[LOW] F. Vendor concentration — 2026Q3
+  Eleanor Holmes Norton (D-DC), bioguide: N000147
+  GSA PUBLIC BUILDING SERVICE received 70.0% of non-personnel spend ($45,167 of $64,489)
+  Amount: $45,166.98
+  Vendor: GSA PUBLIC BUILDING SERVICE
+  vendor_share: 70.04%
+  office_non_personnel_total: 64489.4
+
+[LOW] I. Round number clustering
+  Alma S. Adams (D-NC), bioguide: A000370
+  5 round-dollar payments to THE BEALE AGENCY, total $35,000
+  Amount: $35,000.00
+  Vendor: THE BEALE AGENCY
+  round_payment_count: 5
+  quarters: 2026Q2, 2026Q3
+  amounts_sample: $7,000, $7,000, $7,000, $7,000, $7,000

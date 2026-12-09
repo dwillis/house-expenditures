@@ -204,9 +204,12 @@ def detect_new_expensive_vendors(
         .min()
         .rename("first_quarter_key")
     )
+    # A vendor already present in the first loaded quarter may predate the
+    # data window, so its debut is unknown: never treat it as new.
+    debut = debut[debut > ap["quarter_sort_key"].min()]
     debut_year = (debut // 10).rename("debut_year")  # quarter_sort_key = year*10 + q
 
-    ap = ap.join(debut_year, on=vcol)
+    ap = ap.join(debut_year, on=vcol, how="inner")
 
     new_vendors = ap[ap["debut_year"] >= config.new_vendor_debut_year]
     if new_vendors.empty:
@@ -230,11 +233,9 @@ def detect_new_expensive_vendors(
     for _, row in flagged.iterrows():
         vendor = row[vcol]
         # Sample of paying offices
-        offices = (
-            new_vendors[new_vendors[vcol] == vendor]["member_name"]
-            .dropna()
-            .unique()[:5]
-        )
+        vendor_rows = new_vendors[new_vendors[vcol] == vendor]
+        offices = vendor_rows["member_name"].dropna().unique()[:5]
+        active_quarters = ", ".join(sorted(vendor_rows["quarter_label"].dropna().unique()))
         findings.append(Finding(
             detector_id="G",
             detector_name="New expensive vendor",
@@ -250,6 +251,7 @@ def detect_new_expensive_vendors(
                 "debut_year": int(row["debut_year"]),
                 "distinct_offices": int(row["distinct_offices"]),
                 "sample_offices": ", ".join(offices),
+                "active_quarters": active_quarters,
             },
         ))
 

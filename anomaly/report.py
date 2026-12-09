@@ -109,7 +109,13 @@ def _write_text_report(
     lines.append("=" * 72)
     lines.append("HOUSE EXPENDITURE ANOMALY REPORT")
     lines.append(f"Generated: {datetime.now().strftime('%Y-%m-%d %H:%M')}")
-    if config.since_quarter:
+    if config.focus_quarter:
+        lines.append(f"Quarter: {config.focus_quarter} (findings involving this quarter only)")
+        lines.append(
+            f"Compared against: {config.since_quarter or 'all earlier quarters'}"
+            f" – {config.focus_quarter}"
+        )
+    elif config.since_quarter:
         lines.append(f"Data range: {config.since_quarter} – present")
     else:
         lines.append("Data range: all available quarters")

@@ -14,6 +14,7 @@ from dataclasses import dataclass, field
 import pandas as pd
 
 from anomaly.config import CORROBORATION_ONLY_DETECTORS, AnomalyConfig
+from anomaly.focus import finding_involves_quarter
 from anomaly.report import Finding
 
 
@@ -145,6 +146,13 @@ def build_leads(findings: list[Finding], config: AnomalyConfig) -> list[StoryLea
         lead.score = _score(lead, config)
         lead.hook = _hook(lead)
         leads.append(lead)
+
+    if config.focus_quarter:
+        # Rank with full history, but keep only leads touching the focus quarter
+        leads = [
+            lead for lead in leads
+            if any(finding_involves_quarter(f, config.focus_quarter) for f in lead.findings)
+        ]
 
     leads.sort(key=lambda l: l.score, reverse=True)
     return leads[: config.max_leads]

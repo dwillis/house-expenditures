@@ -23,6 +23,12 @@ def _since_key(config: AnomalyConfig) -> int:
     return 0
 
 
+def _until_key(config: AnomalyConfig) -> int | None:
+    if config.focus_quarter:
+        return _quarter_sort_key(config.focus_quarter)
+    return None
+
+
 DETAIL_DTYPES: dict[str, str] = {
     "bioguide_id": "string",
     "organization": "string",
@@ -73,12 +79,14 @@ def _load_csvs(
     files: list[Path],
     dtypes: dict[str, str],
     since_key: int,
+    until_key: int | None = None,
 ) -> pd.DataFrame:
     frames: list[pd.DataFrame] = []
     for f in sorted(files):
         # Fast pre-filter by filename before reading
         stem = f.stem.split("-")[0]  # e.g. "2024Q3"
-        if _quarter_sort_key(stem) < since_key:
+        key = _quarter_sort_key(stem)
+        if key < since_key or (until_key is not None and key > until_key):
             continue
         try:
             df = pd.read_csv(
@@ -160,6 +168,7 @@ def load_data(config: AnomalyConfig) -> tuple[pd.DataFrame, pd.DataFrame]:
     """Return (detail_df, summary_df) loaded from output CSVs per config."""
     output_dir = config.output_dir
     since_key = _since_key(config)
+    until_key = _until_key(config)
 
     detail_files = sorted(output_dir.glob("*-detail.csv"))
     summary_files = sorted(output_dir.glob("*-summary.csv"))
@@ -167,11 +176,11 @@ def load_data(config: AnomalyConfig) -> tuple[pd.DataFrame, pd.DataFrame]:
     print(
         f"  Loading {len(detail_files)} detail files, "
         f"{len(summary_files)} summary files "
-        f"(since key={since_key or 'all'}) ..."
+        f"(since key={since_key or 'all'}, until key={until_key or 'latest'}) ..."
     )
 
-    detail_df = _load_csvs(detail_files, DETAIL_DTYPES, since_key)
-    summary_df = _load_csvs(summary_files, SUMMARY_DTYPES, since_key)
+    detail_df = _load_csvs(detail_files, DETAIL_DTYPES, since_key, until_key)
+    summary_df = _load_csvs(summary_files, SUMMARY_DTYPES, since_key, until_key)
 
     detail_df = _finalize_detail(detail_df, config.member_only)
     summary_df = _finalize_summary(summary_df, config.member_only)

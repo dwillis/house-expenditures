@@ -117,6 +117,7 @@ CORROBORATION_ONLY_DETECTORS: frozenset[str] = frozenset({"A", "I", "J", "K"})
 class AnomalyConfig:
     output_dir: Path = Path("output")
     since_quarter: str | None = None      # e.g. "2022Q1" — ignore earlier quarters
+    focus_quarter: str | None = None      # e.g. "2026Q3" — report only this quarter, ignore later ones
     member_only: bool = True
 
     # ── Negative amount detectors ──────────────────────────────────────────
