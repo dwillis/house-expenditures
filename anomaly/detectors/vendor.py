@@ -4,7 +4,12 @@ import pandas as pd
 
 from anomaly.config import PERSONNEL_CATEGORIES, AnomalyConfig
 from anomaly.report import Finding, severity_from_share
-from anomaly.vendors import _SEED_INSTITUTIONAL, clean_vendor_name, is_member_reimbursement
+from anomaly.vendors import (
+    _SEED_INSTITUTIONAL,
+    clean_vendor_name,
+    drop_staff_payees,
+    is_member_reimbursement,
+)
 
 
 def _vendor_col(df: pd.DataFrame) -> str:
@@ -47,6 +52,8 @@ def detect_rare_vendors(
     ap = ap[ap[vcol].notna()]
     # Member expense reimbursements ("HON ...") are solo-office by definition
     ap = ap[~ap[vcol].map(is_member_reimbursement)]
+    # So are reimbursements to the office's own staff
+    ap = drop_staff_payees(ap, detail_df, vcol)
 
     # Count distinct offices per vendor
     vendor_stats = (

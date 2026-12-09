@@ -7,7 +7,7 @@ import pandas as pd
 
 from anomaly.config import PERSONNEL_CATEGORIES, AnomalyConfig
 from anomaly.report import Finding
-from anomaly.vendors import ENTITY_SUFFIXES, is_member_reimbursement
+from anomaly.vendors import ENTITY_SUFFIXES, drop_staff_payees, is_member_reimbursement
 
 # Name suffixes that aren't surnames.
 _NAME_SUFFIXES = frozenset({"JR", "SR", "II", "III", "IV", "V", "MD", "DDS"})
@@ -172,6 +172,8 @@ def detect_person_payees(
     vcol = _vendor_col(ap)
     ap = ap[ap[vcol].notna() & (ap[vcol] != "")]
     ap = ap[~ap[vcol].map(is_member_reimbursement)]
+    # The office's own staff, reimbursed for costs they paid, are not outside payees
+    ap = drop_staff_payees(ap, detail_df, vcol)
     ap = ap[ap[vcol].map(lambda v: _looks_like_person(str(v)))]
     if ap.empty:
         return findings

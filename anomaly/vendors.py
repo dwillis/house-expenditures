@@ -13,7 +13,7 @@ import re
 
 import pandas as pd
 
-from anomaly.config import CARD_GATEWAY_PREFIXES, KNOWN_INSTITUTIONAL_VENDORS
+from anomaly.config import CARD_GATEWAY_PREFIXES, KNOWN_INSTITUTIONAL_VENDORS, PERSONNEL_CATEGORIES
 
 # Trailing tokens that distinguish legal form, not identity.
 ENTITY_SUFFIXES: frozenset[str] = frozenset({
@@ -31,7 +31,8 @@ def clean_vendor_name(raw: str | None) -> tuple[str, bool]:
     Canonical form: uppercased, gateway prefix stripped, punctuation collapsed
     to spaces, trailing entity suffixes removed.
     """
-    if raw is None or (isinstance(raw, float) and pd.isna(raw)):
+    # pd.isna covers None, float NaN and pd.NA (string-dtype columns use pd.NA)
+    if raw is None or pd.isna(raw):
         return "", False
     name = str(raw).strip().upper()
     is_gateway = False
@@ -50,18 +51,21 @@ def clean_vendor_name(raw: str | None) -> tuple[str, bool]:
 
 def _normalize_vendor_id(vid: str | None) -> str | None:
     """Strip inconsistent zero-padding; return None for blank ids."""
-    if vid is None or (isinstance(vid, float) and pd.isna(vid)):
+    if vid is None or pd.isna(vid):
         return None
     stripped = str(vid).strip().lstrip("0")
     return stripped or None
 
 
-def add_canonical_vendor(df: pd.DataFrame) -> pd.DataFrame:
+def add_canonical_vendor(df: pd.DataFrame, weight: str | None = None) -> pd.DataFrame:
     """Add `canonical_vendor` and `is_gateway_submerchant` columns.
 
     Non-gateway rows sharing a vendor_id are merged to the modal cleaned name
     for that id (catches typos and punctuation variants). Gateway sub-merchants
     keep their own cleaned name — their vendor_id belongs to the gateway.
+
+    `weight` names a column giving how many rows each row stands for, for a
+    frame of distinct (name, id) pairs; the modal name is then by those counts.
     """
     if df.empty or "vendor_name" not in df.columns:
         return df
@@ -76,10 +80,11 @@ def add_canonical_vendor(df: pd.DataFrame) -> pd.DataFrame:
         sub = pd.DataFrame({
             "norm_id": norm_id[eligible],
             "name": df.loc[eligible, "canonical_vendor"],
+            "n": df.loc[eligible, weight] if weight else 1,
         })
         if not sub.empty:
             # Modal cleaned name per id, by row count
-            counts = sub.groupby(["norm_id", "name"]).size().reset_index(name="n")
+            counts = sub.groupby(["norm_id", "name"])["n"].sum().reset_index()
             modal = counts.sort_values("n", ascending=False).drop_duplicates("norm_id")
             id_to_name = dict(zip(modal["norm_id"], modal["name"]))
             mapped = norm_id.map(id_to_name)
@@ -104,6 +109,28 @@ def is_member_reimbursement(vendor: str | None) -> bool:
         return False
     v = str(vendor)
     return v.startswith("HON ") or v.startswith("HONORABLE ")
+
+
+def drop_staff_payees(rows: pd.DataFrame, detail_df: pd.DataFrame, vcol: str) -> pd.DataFrame:
+    """Remove payments to an office's own staff from `rows`.
+
+    Staff who pay office costs themselves (airfare, lodging, supplies) are
+    reimbursed under their own names. Each staffer works for one office, so
+    they look like rare, person-shaped vendors, but they are payroll staff,
+    not outside payees. A payee counts as staff when the same office also
+    pays them salary or benefits, matched on cleaned name.
+    """
+    if rows.empty or "category" not in detail_df.columns:
+        return rows
+    pay = detail_df[detail_df["category"].isin(PERSONNEL_CATEGORIES)]
+    names = pay[vcol] if vcol in pay.columns else pay["vendor_name"].map(lambda v: clean_vendor_name(v)[0])
+    staff = set(zip(pay["bioguide_id"].astype("string"), names.astype("string")))
+    if not staff:
+        return rows
+    keys = pd.Series(
+        list(zip(rows["bioguide_id"].astype("string"), rows[vcol].astype("string"))), index=rows.index
+    )
+    return rows[~keys.isin(staff)]
 
 
 def institutional_vendors(

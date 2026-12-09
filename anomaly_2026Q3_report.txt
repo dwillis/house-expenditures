@@ -1,6 +1,6 @@
 ========================================================================
 HOUSE EXPENDITURE ANOMALY REPORT
-Generated: 2026-12-09 10:37
+Generated: 2026-12-09 11:14
 Quarter: 2026Q3 (findings involving this quarter only)
 Compared against: 2024Q3 – 2026Q3
 ========================================================================
@@ -12,18 +12,18 @@ Detector                                            HIGH   MED   LOW   TOTAL
 A. Office negative AP rate                             4    18     0      22
 B. Cross-quarter negative vendor pattern               2    18     0      20
 D. Rare category dominance                            34     2     0      36
-E. Rare vendor                                       601   682     0    1283
+E. Rare vendor                                       602   695     0    1297
 F. Vendor concentration                                1     0    14      15
 G. New expensive vendor                                7    27     0      34
 H. Large single transaction                           15    11     0      26
 I. Round number clustering                             0     4     1       5
 J. Wash transaction pair                               2    50     0      52
 K. Transaction velocity outlier                        1     3     0       4
-L. Member-name vendor match                            2     0     0       2
+L. Member-name vendor match                            4     0     0       4
 M. Person-shaped payee                                56    65     0     121
 N. Pre-election communications surge                 150    69     0     219
 ------------------------------------------------------------------------
-TOTAL                                                875   949    15    1839
+TOTAL                                                878   962    15    1855
 
 
 ========================================================================
@@ -576,7 +576,7 @@ STORY LEADS — top 50 by newsworthiness score
 
 
 ========================================================================
-HIGH FINDINGS (875, first 200 shown — full list in CSV)
+HIGH FINDINGS (878, first 200 shown — full list in CSV)
 ========================================================================
 
 [HIGH] A. Office negative AP rate — 2026Q3
@@ -2502,7 +2502,7 @@ HIGH FINDINGS (875, first 200 shown — full list in CSV)
   quarters: 2024Q3, 2024Q4, 2025Q1, 2025Q2, 2025Q3, 2025Q4, 2026Q1, 2026Q2, 2026Q3
 
 ========================================================================
-MEDIUM FINDINGS (949, first 200 shown — full list in CSV)
+MEDIUM FINDINGS (962, first 200 shown — full list in CSV)
 ========================================================================
 
 [MEDIUM] A. Office negative AP rate — 2026Q3
@@ -2650,6 +2650,15 @@ MEDIUM FINDINGS (949, first 200 shown — full list in CSV)
   peer_median_neg_rate: 1.075%
 
 [MEDIUM] B. Cross-quarter negative vendor pattern
+  Maxwell Frost (D-FL), bioguide: F000476
+  Negative transactions to AMAZON MKTPLACE PMTS in 5 separate quarters
+  Amount: $-602.39
+  Vendor: AMAZON MKTPLACE PMTS
+  quarters_with_negatives: 5
+  transaction_count: 7
+  quarters: 2024Q4, 2025Q3, 2025Q4, 2026Q1, 2026Q3
+
+[MEDIUM] B. Cross-quarter negative vendor pattern
   Tony Wied (R-WI), bioguide: W000829
   Negative transactions to AMAZON MKTPLACE PMTS in 5 separate quarters
   Amount: $-148.50
@@ -2668,15 +2677,6 @@ MEDIUM FINDINGS (949, first 200 shown — full list in CSV)
   quarters: 2025Q1, 2025Q2, 2026Q1, 2026Q2, 2026Q3
 
 [MEDIUM] B. Cross-quarter negative vendor pattern
-  Maxwell Frost (D-FL), bioguide: F000476
-  Negative transactions to AMAZON MKTPLACE PMTS in 5 separate quarters
-  Amount: $-602.39
-  Vendor: AMAZON MKTPLACE PMTS
-  quarters_with_negatives: 5
-  transaction_count: 7
-  quarters: 2024Q4, 2025Q3, 2025Q4, 2026Q1, 2026Q3
-
-[MEDIUM] B. Cross-quarter negative vendor pattern
   Diana Harshbarger (R-TN), bioguide: H001086
   Negative transactions to AMAZON MKTPLACE PMTS in 4 separate quarters
   Amount: $-72.19
@@ -2684,6 +2684,15 @@ MEDIUM FINDINGS (949, first 200 shown — full list in CSV)
   quarters_with_negatives: 4
   transaction_count: 4
   quarters: 2025Q3, 2026Q1, 2026Q2, 2026Q3
+
+[MEDIUM] B. Cross-quarter negative vendor pattern
+  Brian Babin (R-TX), bioguide: B001291
+  Negative transactions to AMAZON MKTPLACE PMTS in 4 separate quarters
+  Amount: $-480.27
+  Vendor: AMAZON MKTPLACE PMTS
+  quarters_with_negatives: 4
+  transaction_count: 6
+  quarters: 2024Q4, 2025Q2, 2026Q1, 2026Q3
 
 [MEDIUM] B. Cross-quarter negative vendor pattern
   Mike Johnson (R-LA), bioguide: J000299
@@ -2702,15 +2711,6 @@ MEDIUM FINDINGS (949, first 200 shown — full list in CSV)
   quarters_with_negatives: 4
   transaction_count: 6
   quarters: 2025Q2, 2025Q3, 2026Q1, 2026Q3
-
-[MEDIUM] B. Cross-quarter negative vendor pattern
-  Brian Babin (R-TX), bioguide: B001291
-  Negative transactions to AMAZON MKTPLACE PMTS in 4 separate quarters
-  Amount: $-480.27
-  Vendor: AMAZON MKTPLACE PMTS
-  quarters_with_negatives: 4
-  transaction_count: 6
-  quarters: 2024Q4, 2025Q2, 2026Q1, 2026Q3
 
 [MEDIUM] B. Cross-quarter negative vendor pattern
   Raul Ruiz (D-CA), bioguide: R000599
@@ -2740,15 +2740,6 @@ MEDIUM FINDINGS (949, first 200 shown — full list in CSV)
   quarters: 2025Q2, 2026Q1, 2026Q3
 
 [MEDIUM] B. Cross-quarter negative vendor pattern
-  Jefferson Van Drew (R-NJ), bioguide: V000133
-  Negative transactions to AMAZON MKTPLACE PMTS in 3 separate quarters
-  Amount: $-237.71
-  Vendor: AMAZON MKTPLACE PMTS
-  quarters_with_negatives: 3
-  transaction_count: 4
-  quarters: 2026Q1, 2026Q2, 2026Q3
-
-[MEDIUM] B. Cross-quarter negative vendor pattern
   Hillary J. Scholten (D-MI), bioguide: S001221
   Negative transactions to AMAZON MKTPLACE PMTS in 3 separate quarters
   Amount: $-29.23
@@ -2756,6 +2747,15 @@ MEDIUM FINDINGS (949, first 200 shown — full list in CSV)
   quarters_with_negatives: 3
   transaction_count: 3
   quarters: 2025Q3, 2026Q1, 2026Q3
+
+[MEDIUM] B. Cross-quarter negative vendor pattern
+  Jefferson Van Drew (R-NJ), bioguide: V000133
+  Negative transactions to AMAZON MKTPLACE PMTS in 3 separate quarters
+  Amount: $-237.71
+  Vendor: AMAZON MKTPLACE PMTS
+  quarters_with_negatives: 3
+  transaction_count: 4
+  quarters: 2026Q1, 2026Q2, 2026Q3
 
 [MEDIUM] B. Cross-quarter negative vendor pattern
   Doris O. Matsui (D-CA), bioguide: M001163
@@ -3968,16 +3968,6 @@ MEDIUM FINDINGS (949, first 200 shown — full list in CSV)
   quarters: 2024Q3, 2024Q4, 2025Q1, 2025Q2, 2025Q3, 2025Q4, 2026Q1, 2026Q2, 2026Q3
 
 [MEDIUM] E. Rare vendor
-  Tony Gonzales (R-TX), bioguide: G000594
-  Paid ALFONSO BORREGO III $24,000 — vendor used by only 1 office(s) total
-  Amount: $24,000.00
-  Vendor: ALFONSO BORREGO III
-  vendor_total_across_all_offices: 24000.0
-  vendor_distinct_offices: 1
-  vendor_transaction_count: 20
-  quarters: 2025Q1, 2025Q2, 2025Q3, 2025Q4, 2026Q1, 2026Q2, 2026Q3
-
-[MEDIUM] E. Rare vendor
   Susie Lee (D-NV), bioguide: L000590
   Paid GS CLEANING SERVICES $24,000 — vendor used by only 1 office(s) total
   Amount: $24,000.00
@@ -3986,6 +3976,16 @@ MEDIUM FINDINGS (949, first 200 shown — full list in CSV)
   vendor_distinct_offices: 1
   vendor_transaction_count: 28
   quarters: 2024Q3, 2024Q4, 2025Q1, 2025Q2, 2025Q3, 2025Q4, 2026Q1, 2026Q2, 2026Q3
+
+[MEDIUM] E. Rare vendor
+  Tony Gonzales (R-TX), bioguide: G000594
+  Paid ALFONSO BORREGO III $24,000 — vendor used by only 1 office(s) total
+  Amount: $24,000.00
+  Vendor: ALFONSO BORREGO III
+  vendor_total_across_all_offices: 24000.0
+  vendor_distinct_offices: 1
+  vendor_transaction_count: 20
+  quarters: 2025Q1, 2025Q2, 2025Q3, 2025Q4, 2026Q1, 2026Q2, 2026Q3
 
 [MEDIUM] E. Rare vendor
   Nicholas A. Langworthy (R-NY), bioguide: L000600
@@ -3998,20 +3998,20 @@ MEDIUM FINDINGS (949, first 200 shown — full list in CSV)
   quarters: 2024Q3, 2024Q4, 2025Q2, 2025Q3, 2025Q4, 2026Q1, 2026Q2, 2026Q3
 
 [MEDIUM] E. Rare vendor
-  Sam Graves (R-MO), bioguide: G000546
-  Paid THE WALNUT PROJECT $23,800 — vendor used by only 1 office(s) total
+  Zachary Nunn (R-IA), bioguide: N000193
+  Paid ANTHONY J GEVOCK $23,800 — vendor used by only 1 office(s) total
   Amount: $23,800.00
-  Vendor: THE WALNUT PROJECT
+  Vendor: ANTHONY J GEVOCK
   vendor_total_across_all_offices: 23800.0
   vendor_distinct_offices: 1
   vendor_transaction_count: 28
   quarters: 2024Q3, 2024Q4, 2025Q1, 2025Q2, 2025Q3, 2025Q4, 2026Q1, 2026Q2, 2026Q3
 
 [MEDIUM] E. Rare vendor
-  Zachary Nunn (R-IA), bioguide: N000193
-  Paid ANTHONY J GEVOCK $23,800 — vendor used by only 1 office(s) total
+  Sam Graves (R-MO), bioguide: G000546
+  Paid THE WALNUT PROJECT $23,800 — vendor used by only 1 office(s) total
   Amount: $23,800.00
-  Vendor: ANTHONY J GEVOCK
+  Vendor: THE WALNUT PROJECT
   vendor_total_across_all_offices: 23800.0
   vendor_distinct_offices: 1
   vendor_transaction_count: 28
@@ -4096,6 +4096,16 @@ MEDIUM FINDINGS (949, first 200 shown — full list in CSV)
   vendor_distinct_offices: 1
   vendor_transaction_count: 5
   quarters: 2025Q3, 2025Q4, 2026Q1, 2026Q3
+
+[MEDIUM] E. Rare vendor
+  Guy Reschenthaler (R-PA), bioguide: R000610
+  Paid NEVALA NATHANIEL $23,296 — vendor used by only 1 office(s) total
+  Amount: $23,295.53
+  Vendor: NEVALA NATHANIEL
+  vendor_total_across_all_offices: 23295.53
+  vendor_distinct_offices: 1
+  vendor_transaction_count: 35
+  quarters: 2024Q3, 2024Q4, 2025Q1, 2025Q2, 2025Q3, 2025Q4, 2026Q1, 2026Q2, 2026Q3
 
 [MEDIUM] E. Rare vendor
   Al Green (D-TX), bioguide: G000553
@@ -4248,30 +4258,10 @@ MEDIUM FINDINGS (949, first 200 shown — full list in CSV)
   quarters: 2024Q4, 2025Q2, 2025Q3, 2025Q4, 2026Q1, 2026Q2, 2026Q3
 
 [MEDIUM] E. Rare vendor
-  Stephen F. Lynch (D-MA), bioguide: L000562
-  Paid A & E REALTY TRUST $22,400 — vendor used by only 1 office(s) total
+  John W. Rose (R-TN), bioguide: R000612
+  Paid SUMNER COUNTY TN $22,400 — vendor used by only 1 office(s) total
   Amount: $22,400.00
-  Vendor: A & E REALTY TRUST
-  vendor_total_across_all_offices: 22400.0
-  vendor_distinct_offices: 1
-  vendor_transaction_count: 28
-  quarters: 2024Q3, 2024Q4, 2025Q1, 2025Q2, 2025Q3, 2025Q4, 2026Q1, 2026Q2, 2026Q3
-
-[MEDIUM] E. Rare vendor
-  Derek Schmidt (R-KS), bioguide: S001228
-  Paid PITTSBURG STATE UNIVERSITY $16,800 — vendor used by only 2 office(s) total
-  Amount: $16,800.00
-  Vendor: PITTSBURG STATE UNIVERSITY
-  vendor_total_across_all_offices: 22400.0
-  vendor_distinct_offices: 2
-  vendor_transaction_count: 28
-  quarters: 2025Q1, 2025Q2, 2025Q3, 2025Q4, 2026Q1, 2026Q2, 2026Q3
-
-[MEDIUM] E. Rare vendor
-  W. Gregory Steube (R-FL), bioguide: S001214
-  Paid CHARLOTTE COUNTY $22,400 — vendor used by only 1 office(s) total
-  Amount: $22,400.00
-  Vendor: CHARLOTTE COUNTY
+  Vendor: SUMNER COUNTY TN
   vendor_total_across_all_offices: 22400.0
   vendor_distinct_offices: 1
   vendor_transaction_count: 28
@@ -4288,10 +4278,30 @@ MEDIUM FINDINGS (949, first 200 shown — full list in CSV)
   quarters: 2024Q3, 2024Q4, 2025Q1, 2025Q2, 2025Q3, 2025Q4, 2026Q1, 2026Q2, 2026Q3
 
 [MEDIUM] E. Rare vendor
-  John W. Rose (R-TN), bioguide: R000612
-  Paid SUMNER COUNTY TN $22,400 — vendor used by only 1 office(s) total
+  Derek Schmidt (R-KS), bioguide: S001228
+  Paid PITTSBURG STATE UNIVERSITY $16,800 — vendor used by only 2 office(s) total
+  Amount: $16,800.00
+  Vendor: PITTSBURG STATE UNIVERSITY
+  vendor_total_across_all_offices: 22400.0
+  vendor_distinct_offices: 2
+  vendor_transaction_count: 28
+  quarters: 2025Q1, 2025Q2, 2025Q3, 2025Q4, 2026Q1, 2026Q2, 2026Q3
+
+[MEDIUM] E. Rare vendor
+  Stephen F. Lynch (D-MA), bioguide: L000562
+  Paid A & E REALTY TRUST $22,400 — vendor used by only 1 office(s) total
   Amount: $22,400.00
-  Vendor: SUMNER COUNTY TN
+  Vendor: A & E REALTY TRUST
+  vendor_total_across_all_offices: 22400.0
+  vendor_distinct_offices: 1
+  vendor_transaction_count: 28
+  quarters: 2024Q3, 2024Q4, 2025Q1, 2025Q2, 2025Q3, 2025Q4, 2026Q1, 2026Q2, 2026Q3
+
+[MEDIUM] E. Rare vendor
+  W. Gregory Steube (R-FL), bioguide: S001214
+  Paid CHARLOTTE COUNTY $22,400 — vendor used by only 1 office(s) total
+  Amount: $22,400.00
+  Vendor: CHARLOTTE COUNTY
   vendor_total_across_all_offices: 22400.0
   vendor_distinct_offices: 1
   vendor_transaction_count: 28
@@ -4368,6 +4378,16 @@ MEDIUM FINDINGS (949, first 200 shown — full list in CSV)
   quarters: 2024Q3, 2024Q4, 2025Q1, 2025Q2, 2025Q3, 2025Q4, 2026Q1, 2026Q2, 2026Q3
 
 [MEDIUM] E. Rare vendor
+  Tom Barrett (R-MI), bioguide: B001321
+  Paid LANE KEITH D $21,810 — vendor used by only 1 office(s) total
+  Amount: $21,810.19
+  Vendor: LANE KEITH D
+  vendor_total_across_all_offices: 21810.19
+  vendor_distinct_offices: 1
+  vendor_transaction_count: 40
+  quarters: 2025Q3, 2025Q4, 2026Q1, 2026Q2, 2026Q3
+
+[MEDIUM] E. Rare vendor
   Nikki Budzinski (D-IL), bioguide: B001315
   Paid OSBORN GROUP $21,798 — vendor used by only 1 office(s) total
   Amount: $21,798.19
@@ -4426,26 +4446,6 @@ MEDIUM FINDINGS (949, first 200 shown — full list in CSV)
   vendor_distinct_offices: 1
   vendor_transaction_count: 27
   quarters: 2024Q3, 2024Q4, 2025Q1, 2025Q2, 2025Q3, 2025Q4, 2026Q1, 2026Q2, 2026Q3
-
-[MEDIUM] E. Rare vendor
-  Mike Thompson (D-CA), bioguide: T000460
-  Paid COUNTY OF NAPA $21,483 — vendor used by only 1 office(s) total
-  Amount: $21,483.36
-  Vendor: COUNTY OF NAPA
-  vendor_total_across_all_offices: 21483.36
-  vendor_distinct_offices: 1
-  vendor_transaction_count: 29
-  quarters: 2024Q3, 2024Q4, 2025Q1, 2025Q2, 2025Q3, 2025Q4, 2026Q1, 2026Q2, 2026Q3
-
-[MEDIUM] E. Rare vendor
-  Brendan F. Boyle (D-PA), bioguide: B001296
-  Paid PECO ENERGY $11,886 — vendor used by only 2 office(s) total
-  Amount: $11,885.70
-  Vendor: PECO ENERGY
-  vendor_total_across_all_offices: 21472.82
-  vendor_distinct_offices: 2
-  vendor_transaction_count: 78
-  quarters: 2024Q4, 2025Q2, 2025Q4, 2026Q1, 2026Q2, 2026Q3
 
 ========================================================================
 LOW FINDINGS (15)
