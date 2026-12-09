@@ -1,6 +1,19 @@
 [
   {
     "year": 2026,
+    "quarter": 3,
+    "congress": 119,
+    "detail": {
+      "filename": "2026Q3-detail.csv",
+      "size_bytes": 28592151
+    },
+    "summary": {
+      "filename": "2026Q3-summary.csv",
+      "size_bytes": 636179
+    }
+  },
+  {
+    "year": 2026,
     "quarter": 2,
     "congress": 119,
     "detail": {

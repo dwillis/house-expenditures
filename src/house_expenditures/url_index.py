@@ -110,6 +110,13 @@ KNOWN_URLS: dict[tuple[int, int, str], str] = {
     (2025, 3, "summary"): "/sites/default/files/2025-11/grids/JULY-SEPTEMBER%202025%20SOD%20SUMMARY%20GRID-FINAL.csv",
     (2025, 4, "detail"): "/sites/default/files/2026-02/OCT-DEC-2025-SOD-DETAIL-GRID-FINAL.csv",
     (2025, 4, "summary"): "/sites/default/files/2026-02/OCT-DEC-2025-SOD-SUMMARY-GRID-FINAL.csv",
+    # 2026
+    (2026, 1, "detail"): "/sites/default/files/2026-05/grids/JAN-MAR%202026%20SOD%20DETAIL%20GRID-FINAL.csv",
+    (2026, 1, "summary"): "/sites/default/files/2026-05/grids/JAN-MAR%202026%20SOD%20SUMMARY%20GRID-FINAL.csv",
+    (2026, 2, "detail"): "/sites/default/files/2026-08/grids/APRIL-JUNE%202026%20SOD%20DETAIL%20GRID-FINAL.csv",
+    (2026, 2, "summary"): "/sites/default/files/2026-08/grids/APRIL-JUNE%202026%20SOD%20SUMM%20GRID-FINAL.csv",
+    (2026, 3, "detail"): "/sites/default/files/2026-11/grids/JULY-SEPT-2026-SOD-DETAIL-GRID-FINAL.csv",
+    (2026, 3, "summary"): "/sites/default/files/2026-11/grids/JULY-SEPT-2026-SOD-SUMMARY-GRID-FINAL.csv",
 }
 
 
