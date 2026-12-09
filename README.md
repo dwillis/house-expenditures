@@ -50,6 +50,14 @@ uv run house-expenditures download --year 2024 --quarter 4
 uv run house-expenditures staffers --year 2024 --quarter 4
 ```
 
+### Check for new quarters
+
+```bash
+uv run house-expenditures check-new
+```
+
+Lists quarters whose files are on house.gov but have no `output/YYYYQn-detail.csv` yet. The `Check for new disbursement files` GitHub Action runs this every day and opens an issue (assigned to the repo owner) for each new quarter it finds.
+
 ### List available quarters
 
 ```bash

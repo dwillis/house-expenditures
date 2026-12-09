@@ -1,0 +1,63 @@
+name: Check for new disbursement files
+
+on:
+  schedule:
+    # Daily at 13:00 UTC (8 or 9 a.m. Eastern)
+    - cron: "0 13 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  issues: write
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: astral-sh/setup-uv@v6
+
+      - name: Install dependencies
+        run: uv sync --no-dev
+
+      - name: Look for unprocessed quarters on house.gov
+        run: uv run house-expenditures check-new --json > new.json
+
+      - name: Open an issue for each new quarter
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          OWNER: ${{ github.repository_owner }}
+        run: |
+          cat new.json
+          jq -c '.[]' new.json | while read -r entry; do
+            year=$(jq -r '.year' <<<"$entry")
+            quarter=$(jq -r '.quarter' <<<"$entry")
+            detail=$(jq -r '.detail // "(not found)"' <<<"$entry")
+            summary=$(jq -r '.summary // "(not found yet)"' <<<"$entry")
+            title="New Statement of Disbursements: ${year} Q${quarter}"
+
+            existing=$(gh issue list --state all --limit 200 --json title \
+              --jq "map(select(.title == \"${title}\")) | length")
+            if [ "$existing" != "0" ]; then
+              echo "Issue already exists: ${title}"
+              continue
+            fi
+
+            body=$(cat <<BODY
+          house.gov has published Statement of Disbursements data for **${year} Q${quarter}**, and \`output/${year}Q${quarter}-detail.csv\` does not exist yet.
+
+          - Detail: ${detail}
+          - Summary: ${summary}
+
+          To process:
+
+          \`\`\`bash
+          uv run house-expenditures process --year ${year} --quarter ${quarter} --format csv
+          \`\`\`
+
+          Then add the URLs to \`KNOWN_URLS\` in \`src/house_expenditures/url_index.py\`, regenerate the manifest, and commit the output.
+          BODY
+            )
+            gh issue create --title "$title" --body "$body" --assignee "$OWNER"
+          done

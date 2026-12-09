@@ -208,3 +208,33 @@ def list_quarters() -> None:
     quarters = get_available_quarters()
     for q_year, q_num in quarters:
         click.echo(f"{q_year} Q{q_num}")
+
+
+@cli.command("check-new")
+@click.option("--json", "as_json", is_flag=True, help="Print results as JSON.")
+@click.pass_context
+def check_new(ctx: click.Context, as_json: bool) -> None:
+    """Check house.gov for quarters that have not been processed yet.
+
+    Scrapes the Statement of Disbursements pages and reports any quarter
+    whose detail CSV is published but has no file in the output directory.
+    Exits with status 2 if house.gov could not be scraped at all.
+    """
+    import json
+    import sys
+
+    from house_expenditures.url_index import find_unprocessed_quarters, scrape_urls
+
+    scraped = scrape_urls()
+    if not scraped:
+        click.echo("Could not find any CSV links on house.gov.", err=True)
+        sys.exit(2)
+
+    new = find_unprocessed_quarters(ctx.obj["output_dir"], scraped)
+    if as_json:
+        click.echo(json.dumps(new, indent=2))
+    elif not new:
+        click.echo("No new quarters.")
+    else:
+        for entry in new:
+            click.echo(f"{entry['year']} Q{entry['quarter']}: {entry.get('detail', '')}")

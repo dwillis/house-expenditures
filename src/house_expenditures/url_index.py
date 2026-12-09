@@ -192,3 +192,32 @@ def get_available_quarters() -> list[tuple[int, int]]:
     for year, quarter, _ in KNOWN_URLS:
         seen.add((year, quarter))
     return sorted(seen)
+
+
+def find_unprocessed_quarters(
+    output_dir, scraped: dict[tuple[int, int, str], str] | None = None
+) -> list[dict]:
+    """Return quarters published on house.gov that have no detail output yet.
+
+    A quarter counts as published once its detail CSV is linked from
+    house.gov. It counts as processed once ``{year}Q{quarter}-detail.csv``
+    exists in ``output_dir``.
+    """
+    from pathlib import Path
+
+    if scraped is None:
+        scraped = scrape_urls()
+    output_dir = Path(output_dir)
+
+    quarters = sorted({(y, q) for (y, q, t) in scraped if t == "detail"})
+    new = []
+    for year, quarter in quarters:
+        if (output_dir / f"{year}Q{quarter}-detail.csv").exists():
+            continue
+        entry = {"year": year, "quarter": quarter}
+        for file_type in ("detail", "summary"):
+            href = scraped.get((year, quarter, file_type))
+            if href:
+                entry[file_type] = href if href.startswith("http") else HOUSE_GOV_BASE + href
+        new.append(entry)
+    return new
