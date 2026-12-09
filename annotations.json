@@ -1,0 +1,41 @@
+{
+  "_comment": "Hand-maintained notes for trends.html. Events are dated; line_item_groups tie old House description codes to the codes that replaced them.",
+  "events": [
+    {"date": "2020-03-01", "label": "COVID-19 halts most travel"},
+    {"date": "2021-10-01", "label": "House reorganizes its line items"},
+    {"date": "2022-03-01", "label": "Office budgets raised; staff pay floor set later in 2022"}
+  ],
+  "elections": ["2016-11-08", "2018-11-06", "2020-11-03", "2022-11-08", "2024-11-05", "2026-11-03"],
+  "line_item_groups": [
+    {
+      "name": "Printing",
+      "note": "Split into frankable and non-frankable printing in late 2021.",
+      "codes": ["PRINTING & REPRODUCTION", "FRANKABLE PRINTING & REPROD", "NON-FRANKABLE PRINTING & REPRO"]
+    },
+    {
+      "name": "Phone charges",
+      "note": "Telephone town halls got their own line in late 2021, about the size of the combined code they left.",
+      "codes": ["TELECOMSRV/EQ/TOLL CHARGE", "FRANKABLE TELECOM/TELETOWNHALL"]
+    },
+    {
+      "name": "Fares",
+      "note": "Commercial transportation split into airfare and everything else.",
+      "codes": ["COMMERCIAL TRANSPORTATION", "AIRFARE COMMERCIAL TRANSPORT", "NON-AIRFARE COMMERCIAL TRANSP"]
+    },
+    {
+      "name": "Local travel",
+      "note": "Taxis, parking and tolls each got their own line, and Wi-Fi on trips appeared.",
+      "codes": ["TAXI/PARKING/TOLLS", "TAXI/RIDE SHARE", "PARKING", "TOLLS", "WI-FI ON TRAVEL"]
+    },
+    {
+      "name": "Small software",
+      "note": "The small-software threshold rose from $500 to $1,000 in 2025.",
+      "codes": ["SOFTWARE LESS THAN $500", "SOFTWARE LESS THAN $1000"]
+    },
+    {
+      "name": "Paid interns",
+      "note": "The House paid intern program starts in 2019, adding district office interns in 2020.",
+      "codes": ["PAID INTERN - HOUSE PROGRAM", "DISTRICT OFFICE PAID INTERN -"]
+    }
+  ]
+}

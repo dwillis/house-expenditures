@@ -1,0 +1,442 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Quarter in Review: House Expenditures</title>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      color: #1a1a1a;
+      background: #f8f9fa;
+      line-height: 1.6;
+    }
+
+    header {
+      background: #1a3a5c;
+      color: #fff;
+      padding: 2rem 1rem;
+      text-align: center;
+    }
+    header h1 { font-size: 1.8rem; font-weight: 700; margin-bottom: 0.25rem; }
+    header p { font-size: 1rem; opacity: 0.85; }
+    header nav { margin-top: 0.75rem; font-size: 0.95rem; }
+    header nav a { color: #fff; opacity: 0.85; margin: 0 0.5rem; }
+    header nav a[aria-current] { opacity: 1; font-weight: 600; text-decoration: underline; }
+
+    .container { max-width: 960px; margin: 0 auto; padding: 1.5rem 1rem; }
+
+    a { color: #2563eb; text-decoration: none; }
+    a:hover { text-decoration: underline; }
+
+    .picker { display: flex; gap: 0.75rem; align-items: center; flex-wrap: wrap; margin-bottom: 1rem; }
+    .picker label { font-size: 0.95rem; color: #495057; }
+    .picker select {
+      padding: 0.35rem 0.6rem; border: 1px solid #ced4da; border-radius: 6px;
+      font-size: 0.95rem; background: #fff; color: #1a1a1a;
+    }
+    .picker .hint { font-size: 0.85rem; color: #6c757d; }
+
+    h2.title { font-size: 1.6rem; color: #1a3a5c; margin-bottom: 0.25rem; }
+    .lede { color: #343a40; margin-bottom: 1.25rem; }
+
+    .tiles { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 0.75rem; margin-bottom: 2rem; }
+    .tile { background: #fff; border: 1px solid #dee2e6; border-radius: 6px; padding: 0.9rem 1rem; }
+    .tile .label { font-size: 0.85rem; color: #495057; }
+    .tile .value { font-size: 1.6rem; font-weight: 700; color: #1a1a1a; font-variant-numeric: tabular-nums; }
+    .tile .delta { font-size: 0.85rem; color: #495057; }
+
+    .card {
+      background: #fff;
+      border: 1px solid #dee2e6;
+      border-radius: 6px;
+      padding: 1.25rem 1.25rem 1rem;
+      margin-bottom: 2rem;
+    }
+    .card h3 { font-size: 1.2rem; font-weight: 600; color: #1a3a5c; margin-bottom: 0.3rem; }
+    .card .dek { color: #495057; margin-bottom: 0.75rem; }
+    .card .note { color: #495057; font-size: 0.85rem; margin-top: 0.5rem; }
+    .empty { color: #6c757d; font-style: italic; }
+
+    .legend { display: flex; gap: 1rem; flex-wrap: wrap; font-size: 0.85rem; color: #495057; margin-bottom: 0.25rem; }
+    .legend span { display: inline-flex; align-items: center; gap: 0.35rem; }
+    .legend i { display: inline-block; width: 12px; height: 12px; border-radius: 2px; }
+
+    .two-col { display: grid; grid-template-columns: 1fr 1fr; gap: 1.25rem; }
+    @media (max-width: 700px) { .two-col { grid-template-columns: 1fr; } }
+    .two-col h4 { font-size: 0.95rem; color: #1a1a1a; margin-bottom: 0.35rem; }
+
+    table { width: 100%; border-collapse: collapse; font-size: 0.88rem; }
+    th { text-align: left; padding: 0.4rem 0.5rem; font-weight: 600; color: #495057; border-bottom: 1px solid #dee2e6; }
+    td { padding: 0.4rem 0.5rem; border-top: 1px solid #f1f3f5; vertical-align: top; }
+    td.num, th.num { text-align: right; font-variant-numeric: tabular-nums; white-space: nowrap; }
+    .table-wrap { overflow-x: auto; }
+
+    .tag {
+      display: inline-block; font-size: 0.72rem; font-weight: 600; padding: 0 0.4rem; border-radius: 4px;
+      background: #e7f0fc; color: #1b4f8f; margin-left: 0.35rem; white-space: nowrap;
+    }
+    .tag.ended { background: #f1f3f5; color: #495057; }
+    .sub { display: block; font-size: 0.8rem; color: #6c757d; }
+
+    .lead { border-top: 1px solid #f1f3f5; padding: 0.7rem 0; }
+    .lead:first-child { border-top: none; }
+    .lead .who { font-weight: 600; }
+    .lead .rank { color: #6c757d; font-variant-numeric: tabular-nums; margin-right: 0.35rem; }
+    .chips { margin: 0.25rem 0; }
+    .chip {
+      display: inline-block; font-size: 0.75rem; padding: 0.05rem 0.45rem; border-radius: 999px;
+      border: 1px solid #ced4da; color: #343a40; margin: 0 0.3rem 0.25rem 0;
+    }
+    .lead .hook { font-size: 0.88rem; color: #495057; }
+
+    code { background: #f1f3f5; padding: 0.05rem 0.3rem; border-radius: 4px; font-size: 0.85em; }
+    .error { color: #a61b1b; }
+
+    footer {
+      text-align: center;
+      padding: 1.5rem 1rem;
+      font-size: 0.85rem;
+      color: #6c757d;
+      border-top: 1px solid #dee2e6;
+    }
+    footer a { color: #495057; }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>House Expenditures Data</h1>
+    <p>Enriched U.S. House Statement of Disbursements, Q1 2016 &ndash; present</p>
+    <nav>
+      <a href="index.html">Downloads</a>
+      <a href="trends.html">Trends</a>
+      <a href="quarter.html" aria-current="page">Quarter in Review</a>
+      <a href="office.html">Offices</a>
+    </nav>
+  </header>
+
+  <div class="container">
+    <div class="picker">
+      <label for="quarter-select">Quarter</label>
+      <select id="quarter-select"></select>
+      <span class="hint">Compared with the same quarter two years earlier, the same point in the last election cycle.</span>
+    </div>
+
+    <div id="review">
+      <p class="empty">Loading&hellip;</p>
+    </div>
+  </div>
+
+  <footer>
+    Covers spending by the offices of House members; committees and other House offices are left out.
+    Source: <a href="https://www.house.gov/the-house-explained/open-government/statement-of-disbursements">U.S. House of Representatives</a>.
+    Code on <a href="https://github.com/dwillis/house-expenditures">GitHub</a>.
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/d3@7"></script>
+  <script src="https://cdn.jsdelivr.net/npm/@observablehq/plot@0.6"></script>
+  <script>
+    // Categorical slots 1-4 of the validated reference palette, same order as trends.html.
+    const CHANNELS = ["Advertising", "Telephone town halls", "Franked mail", "Printing and mailers"];
+    const COLORS = ["#257de0", "#f47230", "#00b894", "#f2a600"];
+    // Diverging pair for change: blue up, red down.
+    const UP = "#257de0", DOWN = "#ec4647";
+    const TEXT = "#1a1a1a", TEXT_2 = "#495057";
+
+    const fmtQuarter = q => `${q.slice(0, 4)} Q${q.slice(-1)}`;
+    const money = v => {
+      const a = Math.abs(v), sign = v < 0 ? "−" : "";
+      if (a >= 1e6) return `${sign}$${(a / 1e6).toFixed(1)}M`;
+      if (a >= 1e3) return `${sign}$${Math.round(a / 1e3).toLocaleString()}K`;
+      return `${sign}$${Math.round(a).toLocaleString()}`;
+    };
+    const signedMoney = v => (v > 0 ? "+" : "") + money(v);
+    const pct = (a, b) => b ? `${a >= b ? "+" : "−"}${Math.abs((a - b) / b * 100).toFixed(1)}%` : "—";
+    const SMALL_WORDS = new Set(["and", "of", "or", "the", "for", "to", "in", "on"]);
+    const titleCase = s => s.toLowerCase()
+      .replace(/(^|[\s/(&-])([a-z]+)/g, (m, p, w) =>
+        p + (p && SMALL_WORDS.has(w) ? w
+          : w.length <= 2 && !SMALL_WORDS.has(w) ? w.toUpperCase()  // DC, IT, ...
+          : w[0].toUpperCase() + w.slice(1)));
+    const esc = s => String(s ?? "").replace(/[&<>"']/g, c => ({"&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;"}[c]));
+    const who = o => {
+      const tag = [o.party, o.state].filter(Boolean).join("-");
+      return `${esc(o.member_name || "Unknown office")}${tag ? ` (${esc(tag)})` : ""}`;
+    };
+
+    async function load(path) {
+      const res = await fetch(path);
+      if (!res.ok) throw new Error(`${path}: ${res.status}`);
+      return res.json();
+    }
+
+    function tile(label, value, delta) {
+      return `<div class="tile"><div class="label">${label}</div><div class="value">${value}</div>` +
+        (delta ? `<div class="delta">${delta}</div>` : "") + `</div>`;
+    }
+
+    // Row layout for horizontal bar charts. Wide screens put names in a left margin;
+    // narrow ones put each name above its bar so the bars keep the full width.
+    function rowLayout(width, marginLeft) {
+      const narrow = width < 600;
+      return {
+        narrow,
+        rowHeight: narrow ? 42 : 30,
+        marginLeft: narrow ? 8 : marginLeft,
+        insetTop: narrow ? 20 : 6,
+        insetBottom: narrow ? 4 : 6,
+        yAxis: narrow ? null : "left",
+        names: (data, y) => narrow ? Plot.text(data, {
+          y, text: y, frameAnchor: "left", textAnchor: "start", dy: -10, fill: TEXT_2, fontSize: 12,
+        }) : null,
+        // Value labels sit beside the bars, about 6px below the row's center on narrow screens
+        labelDy: narrow ? 7 : 0,
+      };
+    }
+
+    // ---- Category change chart (diverging bars) --------------------------------
+    function categoryChart(r, width) {
+      const rows = r.categories
+        .filter(c => c.compare_amount !== null)
+        .map(c => ({...c, name: titleCase(c.category), change: c.amount - c.compare_amount}))
+        .filter(c => Math.abs(c.change) >= 1)
+        .sort((a, b) => b.change - a.change);
+      const L = rowLayout(width, 230);
+      const label = d => L.narrow ? signedMoney(d.change) : `${signedMoney(d.change)} (${pct(d.amount, d.compare_amount)})`;
+      const extent = d3.extent(rows, d => d.change);
+      const pad = L.narrow ? 1.8 : 1.6;
+      return Plot.plot({
+        width,
+        height: 30 + rows.length * L.rowHeight,
+        marginLeft: L.marginLeft,
+        marginRight: 20,
+        style: {color: TEXT_2, fontSize: "12px"},
+        // Pad the domain so value labels fit beside the longest bar on each side
+        x: {
+          label: null, grid: true, tickFormat: d => signedMoney(d), ticks: L.narrow ? 3 : 5,
+          domain: [Math.min(0, extent[0]) * pad, Math.max(0, extent[1]) * pad],
+        },
+        y: {label: null, domain: rows.map(d => d.name), tickSize: 0, axis: L.yAxis},
+        marks: [
+          L.names(rows, "name"),
+          Plot.barX(rows, {
+            y: "name", x: "change", fill: d => d.change >= 0 ? UP : DOWN, rx: 3,
+            insetTop: L.insetTop, insetBottom: L.insetBottom,
+            title: d => `${d.name}\n${fmtQuarter(r.quarter)}: ${money(d.amount)}\n` +
+              `${fmtQuarter(r.compare_quarter)}: ${money(d.compare_amount)}\nChange: ${signedMoney(d.change)} (${pct(d.amount, d.compare_amount)})`,
+            tip: {fill: "#fff", stroke: "#dee2e6"},
+          }),
+          Plot.ruleX([0], {stroke: "#868e96"}),
+          // dx and textAnchor must be constants, so increases and decreases get separate marks
+          Plot.text(rows.filter(d => d.change >= 0), {
+            y: "name", x: "change", text: label, dx: 6, dy: L.labelDy, textAnchor: "start", fill: TEXT, fontSize: 11,
+          }),
+          Plot.text(rows.filter(d => d.change < 0), {
+            y: "name", x: "change", text: label, dx: -6, dy: L.labelDy, textAnchor: "end", fill: TEXT, fontSize: 11,
+          }),
+        ],
+      });
+    }
+
+    // ---- Top outreach offices (stacked bars by channel) ------------------------
+    function outreachChart(r, width) {
+      const offices = r.top_outreach_offices;
+      const label = o => `${o.member_name || "Unknown"} (${[o.party, o.state].filter(Boolean).join("-")})`;
+      const rows = offices.flatMap(o => CHANNELS.map(c => ({
+        office: label(o), channel: c, amount: o.by_channel[c] || 0, total: o.amount,
+      }))).filter(d => d.amount > 0);
+      const L = rowLayout(width, 220);
+      return Plot.plot({
+        width,
+        height: 30 + offices.length * L.rowHeight,
+        marginLeft: L.marginLeft,
+        marginRight: 60,
+        style: {color: TEXT_2, fontSize: "12px"},
+        x: {label: null, grid: true, tickFormat: d => money(d), ticks: L.narrow ? 3 : 6},
+        y: {label: null, domain: offices.map(label), tickSize: 0, axis: L.yAxis},
+        color: {domain: CHANNELS, range: COLORS},
+        marks: [
+          L.names(offices.map(o => ({office: label(o)})), "office"),
+          Plot.barX(rows, Plot.stackX({
+            y: "office", x: "amount", fill: "channel", order: CHANNELS,
+            insetTop: L.insetTop, insetBottom: L.insetBottom, stroke: "#fff", strokeWidth: 1,
+            title: d => `${d.office}\n${d.channel}: ${money(d.amount)}\nTotal outreach: ${money(d.total)}`,
+            tip: {fill: "#fff", stroke: "#dee2e6"},
+          })),
+          Plot.text(offices, {
+            y: label, x: "amount", text: d => money(d.amount), dx: 6, dy: L.labelDy,
+            textAnchor: "start", fill: TEXT, fontSize: 11,
+          }),
+        ],
+      });
+    }
+
+    function renameNote(desc, groups) {
+      const g = groups.find(g => g.codes.includes(desc));
+      return g ? `<span class="sub">${esc(g.note)}</span>` : "";
+    }
+
+    function changeTable(items, r, groups) {
+      if (!items.length) return `<p class="empty">None above $50K.</p>`;
+      return `<div class="table-wrap"><table><thead><tr><th>Line item</th><th class="num">${fmtQuarter(r.quarter)}</th>` +
+        `<th class="num">${fmtQuarter(r.compare_quarter)}</th></tr></thead><tbody>` +
+        items.map(i => `<tr><td>${esc(titleCase(i.description))}` +
+          (i.status === "new" ? `<span class="tag">new line</span>` : i.status === "ended" ? `<span class="tag ended">ended</span>` : "") +
+          `<span class="sub">${esc(titleCase(i.category))}</span>${i.status ? renameNote(i.description, groups) : ""}</td>` +
+          `<td class="num">${money(i.amount)}</td><td class="num">${money(i.compare_amount)}</td></tr>`).join("") +
+        `</tbody></table></div>`;
+    }
+
+    function render(r, annotations) {
+      const el = document.getElementById("review");
+      const q = fmtQuarter(r.quarter);
+      const cq = r.compare_quarter ? fmtQuarter(r.compare_quarter) : null;
+      const pq = r.previous_quarter ? fmtQuarter(r.previous_quarter) : null;
+      const t = r.totals, c = r.compare_totals, p = r.previous_totals;
+      const groups = annotations.line_item_groups;
+
+      const totalDelta = [
+        c ? `${pct(t.amount, c.amount)} vs ${cq}` : null,
+        p ? `${pct(t.amount, p.amount)} vs ${pq}` : null,
+      ].filter(Boolean).join(" · ");
+
+      const outreachTotal = r.top_outreach_offices.length;
+      el.innerHTML = `
+        <h2 class="title">${q} in review</h2>
+        <p class="lede">
+          Member offices spent ${money(t.amount)} in ${q}${c ? `, ${pct(t.amount, c.amount)} from ${money(c.amount)} in ${cq}` : ""}.
+          ${c ? "" : "There is no data from two years earlier to compare with."}
+        </p>
+        <div class="tiles">
+          ${tile("Total spending", money(t.amount), totalDelta)}
+          ${tile("Member offices", t.offices.toLocaleString(), c ? `${c.offices.toLocaleString()} in ${cq}` : "")}
+          ${tile("Average per office", money(t.per_office), c ? `${pct(t.per_office, c.per_office)} vs ${cq}` : "")}
+        </div>
+
+        <section class="card">
+          <h3>Where spending changed</h3>
+          ${c ? `<p class="dek">Change in each category from ${cq} to ${q}. Hover a bar for both amounts.</p>
+            <div class="legend"><span><i style="background:${UP}"></i>Increase</span><span><i style="background:${DOWN}"></i>Decrease</span></div>
+            <div class="chart" id="category-chart"></div>`
+          : `<p class="empty">No data from ${fmtQuarter(shift(r.quarter, -8))} to compare with.</p>`}
+        </section>
+
+        <section class="card">
+          <h3>Biggest line-item changes</h3>
+          <p class="dek">Line items (excluding staff pay) whose spending changed by at least $50,000 from ${cq || "two years earlier"}.
+            A line marked new or ended may have been renamed rather than started or stopped.</p>
+          ${c ? `<div class="two-col">
+            <div><h4>Up</h4>${changeTable(r.line_item_changes.up, r, groups)}</div>
+            <div><h4>Down</h4>${changeTable(r.line_item_changes.down, r, groups)}</div>
+          </div>` : `<p class="empty">No comparison quarter.</p>`}
+        </section>
+
+        <section class="card">
+          <h3>New vendors</h3>
+          <p class="dek">Payees that no member office had paid before ${q}, with at least $5,000 this quarter.
+            Spellings of the same vendor are merged; staff and member expense reimbursements are left out.</p>
+          ${newVendors(r)}
+        </section>
+
+        <section class="card">
+          <h3>New line items</h3>
+          <p class="dek">Spending codes used for the first time in ${q}.</p>
+          ${newLineItems(r, groups)}
+        </section>
+
+        <section class="card">
+          <h3>Top outreach spenders</h3>
+          <p class="dek">Offices that spent the most on advertising, telephone town halls, franked mail and printing in ${q}.</p>
+          ${outreachTotal ? `<div class="legend">${CHANNELS.map((ch, i) => `<span><i style="background:${COLORS[i]}"></i>${ch}</span>`).join("")}</div>
+            <div class="chart" id="outreach-chart"></div>` : `<p class="empty">No outreach spending recorded.</p>`}
+        </section>
+
+        <section class="card">
+          <h3>Story leads</h3>
+          ${leads(r)}
+        </section>`;
+
+      const width = el.clientWidth - 42;
+      if (c) document.getElementById("category-chart").appendChild(categoryChart(r, width));
+      if (outreachTotal) document.getElementById("outreach-chart").appendChild(outreachChart(r, width));
+    }
+
+    function shift(q, n) {
+      const idx = +q.slice(0, 4) * 4 + (+q.slice(-1) - 1) + n;
+      return `${Math.floor(idx / 4)}Q${idx % 4 + 1}`;
+    }
+
+    function newVendors(r) {
+      if (r.new_vendors === null) return `<p class="empty">Not shown for the first year of data, which has no history to compare with.</p>`;
+      if (!r.new_vendors.length) return `<p class="empty">None this quarter.</p>`;
+      return `<div class="table-wrap"><table><thead><tr><th>Vendor</th><th>Paid by</th><th class="num">Amount</th></tr></thead><tbody>` +
+        r.new_vendors.map(v => `<tr><td>${esc(v.vendor)}<span class="sub">${esc(titleCase(v.category))}</span></td>` +
+          `<td>${v.sample_offices.map(esc).join(", ")}${v.offices > v.sample_offices.length ? ` and ${v.offices - v.sample_offices.length} more` : ""}</td>` +
+          `<td class="num">${money(v.amount)}</td></tr>`).join("") +
+        `</tbody></table></div>`;
+    }
+
+    function newLineItems(r, groups) {
+      if (r.new_line_items === null) return `<p class="empty">Not shown for the first year of data.</p>`;
+      if (!r.new_line_items.length) return `<p class="empty">None this quarter.</p>`;
+      return `<div class="table-wrap"><table><thead><tr><th>Line item</th><th class="num">Offices</th><th class="num">Amount</th></tr></thead><tbody>` +
+        r.new_line_items.map(i => `<tr><td>${esc(titleCase(i.description))}<span class="sub">${esc(titleCase(i.category))}</span>` +
+          `${renameNote(i.description, groups)}</td><td class="num">${i.offices}</td><td class="num">${money(i.amount)}</td></tr>`).join("") +
+        `</tbody></table></div>`;
+    }
+
+    function leads(r) {
+      if (!r.leads) {
+        return `<p class="empty">No anomaly report for ${fmtQuarter(r.quarter)} yet.</p>
+          <p class="note">Generate one with <code>uv run python anomaly/run_anomaly.py --quarter ${r.quarter}</code>, then rebuild the site data.</p>`;
+      }
+      return `<p class="dek">The highest-ranked leads from the anomaly report. These are statistical flags to check against the
+          detail records, not findings of wrongdoing. Amounts can cover earlier quarters too.</p>` +
+        r.leads.map(l => `<div class="lead">
+          <div><span class="rank">${l.rank}.</span><span class="who">${who(l)}</span>${l.vendor_name ? ` · ${esc(l.vendor_name)}` : ""}</div>
+          <div class="chips">${l.signals.map(s => `<span class="chip">${esc(s)}</span>`).join("")}</div>
+          <div class="hook">${esc(l.hook)}</div>
+        </div>`).join("") +
+        `<p class="note">All leads: <a href="${esc(r.leads_csv)}">${esc(r.leads_csv)}</a>.</p>`;
+    }
+
+    async function main() {
+      const [index, annotations] = await Promise.all([
+        load("output/aggregates/quarters/index.json"),
+        load("annotations.json"),
+      ]);
+      const select = document.getElementById("quarter-select");
+      for (const q of index) select.add(new Option(fmtQuarter(q.quarter), q.quarter));
+
+      const requested = new URLSearchParams(location.search).get("q");
+      const known = new Set(index.map(q => q.quarter));
+      select.value = known.has(requested) ? requested : index[0].quarter;
+
+      let current;
+      const show = async q => {
+        current = await load(`output/aggregates/quarters/${q}.json`);
+        render(current, annotations);
+      };
+      select.addEventListener("change", () => {
+        history.replaceState(null, "", `?q=${select.value}`);
+        show(select.value).catch(fail);
+      });
+      let timer;
+      window.addEventListener("resize", () => {
+        clearTimeout(timer);
+        timer = setTimeout(() => current && render(current, annotations), 150);
+      });
+      await show(select.value);
+    }
+
+    function fail(err) {
+      document.getElementById("review").innerHTML = `<p class="error">Could not load the review (${esc(err.message)}).</p>`;
+      console.error(err);
+    }
+
+    main().catch(fail);
+  </script>
+</body>
+</html>

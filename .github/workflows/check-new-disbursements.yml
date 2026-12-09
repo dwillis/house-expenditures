@@ -53,10 +53,14 @@ jobs:
           To process:
 
           \`\`\`bash
-          uv run house-expenditures process --year ${year} --quarter ${quarter} --format csv
+          uv run house-expenditures process --year ${year} --quarter ${quarter} --format csv --overrides overrides.json
+          uv run python anomaly/run_anomaly.py --quarter ${year}Q${quarter}
+          uv run python build_site.py
           \`\`\`
 
-          Then add the URLs to \`KNOWN_URLS\` in \`src/house_expenditures/url_index.py\`, regenerate the manifest, and commit the output.
+          Then add the URLs to \`KNOWN_URLS\` in \`src/house_expenditures/url_index.py\` and commit the output, anomaly report and site data.
+
+          Once pushed, the review of this quarter will be at http://thescoop.org/house-expenditures/quarter.html?q=${year}Q${quarter}
           BODY
             )
             gh issue create --title "$title" --body "$body" --assignee "$OWNER"

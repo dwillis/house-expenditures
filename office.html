@@ -1,0 +1,456 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Office Spending: House Expenditures</title>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      color: #1a1a1a;
+      background: #f8f9fa;
+      line-height: 1.6;
+    }
+
+    header {
+      background: #1a3a5c;
+      color: #fff;
+      padding: 2rem 1rem;
+      text-align: center;
+    }
+    header h1 { font-size: 1.8rem; font-weight: 700; margin-bottom: 0.25rem; }
+    header p { font-size: 1rem; opacity: 0.85; }
+    header nav { margin-top: 0.75rem; font-size: 0.95rem; }
+    header nav a { color: #fff; opacity: 0.85; margin: 0 0.5rem; }
+    header nav a[aria-current] { opacity: 1; font-weight: 600; text-decoration: underline; }
+
+    .container { max-width: 960px; margin: 0 auto; padding: 1.5rem 1rem; }
+
+    a { color: #2563eb; text-decoration: none; }
+    a:hover { text-decoration: underline; }
+
+    .picker { display: flex; gap: 0.75rem; align-items: center; flex-wrap: wrap; margin-bottom: 1rem; }
+    .picker label { font-size: 0.95rem; color: #495057; }
+    .picker select {
+      padding: 0.35rem 0.6rem; border: 1px solid #ced4da; border-radius: 6px;
+      font-size: 0.95rem; background: #fff; color: #1a1a1a;
+    }
+    .picker .hint { font-size: 0.85rem; color: #6c757d; }
+
+    h2.title { font-size: 1.6rem; color: #1a3a5c; margin-bottom: 0.25rem; }
+    .lede { color: #343a40; margin-bottom: 1.25rem; }
+
+    .tiles { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 0.75rem; margin-bottom: 2rem; }
+    .tile { background: #fff; border: 1px solid #dee2e6; border-radius: 6px; padding: 0.9rem 1rem; }
+    .tile .label { font-size: 0.85rem; color: #495057; }
+    .tile .value { font-size: 1.6rem; font-weight: 700; color: #1a1a1a; font-variant-numeric: tabular-nums; }
+    .tile .delta { font-size: 0.85rem; color: #495057; }
+
+    .card {
+      background: #fff;
+      border: 1px solid #dee2e6;
+      border-radius: 6px;
+      padding: 1.25rem 1.25rem 1rem;
+      margin-bottom: 2rem;
+    }
+    .card h3 { font-size: 1.2rem; font-weight: 600; color: #1a3a5c; margin-bottom: 0.3rem; }
+    .card .dek { color: #495057; margin-bottom: 0.75rem; }
+    .card .note { color: #495057; font-size: 0.85rem; margin-top: 0.5rem; }
+    .empty { color: #6c757d; font-style: italic; }
+
+    .legend { display: flex; gap: 1rem; flex-wrap: wrap; font-size: 0.85rem; color: #495057; margin-bottom: 0.25rem; }
+    .legend span { display: inline-flex; align-items: center; gap: 0.35rem; }
+    .legend i { display: inline-block; width: 12px; height: 12px; border-radius: 2px; }
+
+    .two-col { display: grid; grid-template-columns: 1fr 1fr; gap: 1.25rem; }
+    @media (max-width: 700px) { .two-col { grid-template-columns: 1fr; } }
+    .two-col h4 { font-size: 0.95rem; color: #1a1a1a; margin-bottom: 0.35rem; }
+
+    table { width: 100%; border-collapse: collapse; font-size: 0.88rem; }
+    th { text-align: left; padding: 0.4rem 0.5rem; font-weight: 600; color: #495057; border-bottom: 1px solid #dee2e6; }
+    td { padding: 0.4rem 0.5rem; border-top: 1px solid #f1f3f5; vertical-align: top; }
+    td.num, th.num { text-align: right; font-variant-numeric: tabular-nums; white-space: nowrap; }
+    .table-wrap { overflow-x: auto; }
+
+    .tag {
+      display: inline-block; font-size: 0.72rem; font-weight: 600; padding: 0 0.4rem; border-radius: 4px;
+      background: #e7f0fc; color: #1b4f8f; margin-left: 0.35rem; white-space: nowrap;
+    }
+    .tag.ended { background: #f1f3f5; color: #495057; }
+    .sub { display: block; font-size: 0.8rem; color: #6c757d; }
+
+    .lead { border-top: 1px solid #f1f3f5; padding: 0.7rem 0; }
+    .lead:first-child { border-top: none; }
+    .lead .who { font-weight: 600; }
+    .lead .rank { color: #6c757d; font-variant-numeric: tabular-nums; margin-right: 0.35rem; }
+    .chips { margin: 0.25rem 0; }
+    .chip {
+      display: inline-block; font-size: 0.75rem; padding: 0.05rem 0.45rem; border-radius: 999px;
+      border: 1px solid #ced4da; color: #343a40; margin: 0 0.3rem 0.25rem 0;
+    }
+    .lead .hook { font-size: 0.88rem; color: #495057; }
+
+    code { background: #f1f3f5; padding: 0.05rem 0.3rem; border-radius: 4px; font-size: 0.85em; }
+    .error { color: #a61b1b; }
+
+    footer {
+      text-align: center;
+      padding: 1.5rem 1rem;
+      font-size: 0.85rem;
+      color: #6c757d;
+      border-top: 1px solid #dee2e6;
+    }
+    footer a { color: #495057; }
+    .picker input {
+      padding: 0.35rem 0.6rem; border: 1px solid #ced4da; border-radius: 6px;
+      font-size: 0.95rem; background: #fff; color: #1a1a1a; min-width: min(100%, 22rem);
+    }
+    .chart svg { overflow: visible; }
+    .legend i.tick { width: 3px; height: 14px; border-radius: 1px; background: #1a1a1a; }
+    .legend i.band { width: 14px; height: 12px; background: #dee2e6; }
+    .legend i.line { width: 16px; height: 3px; }
+    .legend i.dash { width: 16px; height: 0; border-top: 2px dashed #495057; border-radius: 0; }
+    details { margin-top: 0.75rem; font-size: 0.9rem; }
+    details summary { cursor: pointer; color: #2563eb; }
+    .former { font-size: 0.85rem; color: #6c757d; font-weight: 400; }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>House Expenditures Data</h1>
+    <p>Enriched U.S. House Statement of Disbursements, Q1 2016 &ndash; present</p>
+    <nav>
+      <a href="index.html">Downloads</a>
+      <a href="trends.html">Trends</a>
+      <a href="quarter.html">Quarter in Review</a>
+      <a href="office.html" aria-current="page">Offices</a>
+    </nav>
+  </header>
+  <div class="container">
+    <div class="picker">
+      <label for="office-search">Member</label>
+      <input id="office-search" list="office-list" placeholder="Type a name or state, e.g. Adams or MD" autocomplete="off">
+      <datalist id="office-list"></datalist>
+      <label for="year-select">Year</label>
+      <select id="year-select"></select>
+    </div>
+    <div id="office">
+      <p class="empty">Loading&hellip;</p>
+    </div>
+  </div>
+
+  <footer>
+    Covers spending by the offices of House members, by the quarter it was paid; committees and other House offices are left out.
+    &ldquo;Median office&rdquo; figures are for offices that served the whole year.
+    Source: <a href="https://www.house.gov/the-house-explained/open-government/statement-of-disbursements">U.S. House of Representatives</a>.
+    Code on <a href="https://github.com/dwillis/house-expenditures">GitHub</a>.
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/d3@7"></script>
+  <script src="https://cdn.jsdelivr.net/npm/@observablehq/plot@0.6"></script>
+  <script>
+    // Categorical slots 1-4 of the validated reference palette, same order as trends.html.
+    const CHANNELS = ["Advertising", "Telephone town halls", "Franked mail", "Printing and mailers"];
+    const COLORS = ["#257de0", "#f47230", "#00b894", "#f2a600"];
+    const OFFICE = "#257de0";     // this office: categorical slot 1
+    const MEDIAN = "#1a1a1a";     // median office: a neutral tick, not a second hue
+    const BAND = "#dee2e6";
+    const TEXT = "#1a1a1a", TEXT_2 = "#495057";
+    const STAFF = new Set(["PERSONNEL COMPENSATION", "PERSONNEL BENEFITS"]);
+    const DATA = "output/aggregates/offices";
+
+    const fmtQuarter = q => `${q.slice(0, 4)} Q${q.slice(-1)}`;
+    const money = v => {
+      const a = Math.abs(v), sign = v < 0 ? "−" : "";
+      if (a >= 1e6) return `${sign}$${(a / 1e6).toFixed(2)}M`;
+      if (a >= 1e3) return `${sign}$${Math.round(a / 1e3).toLocaleString()}K`;
+      return `${sign}$${Math.round(a).toLocaleString()}`;
+    };
+    const pctOf = (a, b) => b ? `${(a / b * 100).toFixed(0)}%` : "—";
+    const vsMedian = (v, m) => {
+      if (!m) return "";
+      const d = (v - m) / m * 100;
+      return Math.abs(d) < 1 ? "about the same as the median office"
+        : `${Math.abs(d).toFixed(0)}% ${d > 0 ? "more" : "less"} than the median office (${money(m)})`;
+    };
+    const SMALL_WORDS = new Set(["and", "of", "or", "the", "for", "to", "in", "on"]);
+    const titleCase = s => s.toLowerCase()
+      .replace(/(^|[\s/(&-])([a-z]+)/g, (m, p, w) =>
+        p + (p && SMALL_WORDS.has(w) ? w
+          : w.length <= 2 && !SMALL_WORDS.has(w) ? w.toUpperCase()
+          : w[0].toUpperCase() + w.slice(1)));
+    const esc = s => String(s ?? "").replace(/[&<>"']/g, c => ({"&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;"}[c]));
+    const seat = o => [o.party, o.state, o.district && o.district !== "0" ? o.district : (o.district === "0" ? "AL" : null)]
+      .filter(Boolean).join("-");
+    const optionLabel = o => `${o.name} (${seat(o)})${o.current ? "" : `, ${o.first.slice(0, 4)}–${o.last.slice(0, 4)}`}`;
+
+    async function load(path) {
+      const res = await fetch(path);
+      if (!res.ok) throw new Error(`${path}: ${res.status}`);
+      return res.json();
+    }
+
+    function tile(label, value, delta) {
+      return `<div class="tile"><div class="label">${label}</div><div class="value">${value}</div>` +
+        (delta ? `<div class="delta">${delta}</div>` : "") + `</div>`;
+    }
+
+    function renderTable(columns, rows) {
+      return `<div class="table-wrap"><table><thead><tr>${columns.map(c =>
+        `<th${c.num ? ' class="num"' : ""}>${esc(c.label)}</th>`).join("")}</tr></thead><tbody>` +
+        rows.map(r => `<tr>${columns.map(c =>
+          `<td${c.num ? ' class="num"' : ""}>${c.html ? c.value(r) : esc(c.value(r))}</td>`).join("")}</tr>`).join("") +
+        `</tbody></table></div>`;
+    }
+
+    // ---- Spending mix: this office's bars against the median office's ticks ----
+    function mixChart(p, bench, year, width) {
+      const y = p.years[year], b = bench.by_year[year];
+      const cats = new Set([...Object.keys(y.categories), ...Object.keys(b ? b.categories : {})]);
+      const rows = [...cats].filter(c => !STAFF.has(c)).map(c => ({
+        name: titleCase(c), amount: y.categories[c] || 0, median: b?.categories[c]?.median ?? null,
+      })).filter(d => d.amount > 0 || d.median > 0).sort((a, b) => b.amount - a.amount);
+      const narrow = width < 600;
+      const xMax = d3.max(rows, d => Math.max(d.amount, d.median || 0)) * 1.25;
+      return Plot.plot({
+        width, height: 30 + rows.length * (narrow ? 42 : 32),
+        marginLeft: narrow ? 8 : 220, marginRight: 20,
+        style: {color: TEXT_2, fontSize: "12px"},
+        x: {label: null, grid: true, ticks: narrow ? 3 : 5, tickFormat: money, domain: [Math.min(0, d3.min(rows, d => d.amount)), xMax]},
+        y: {label: null, domain: rows.map(d => d.name), tickSize: 0, axis: narrow ? null : "left"},
+        marks: [
+          narrow ? Plot.text(rows, {y: "name", text: "name", frameAnchor: "left", textAnchor: "start", dy: -12, fill: TEXT_2}) : null,
+          Plot.barX(rows, {
+            y: "name", x: "amount", fill: OFFICE, rx: 3, insetTop: narrow ? 20 : 7, insetBottom: narrow ? 6 : 7,
+            title: d => `${d.name}, ${year}\nThis office: ${money(d.amount)}` + (d.median !== null ? `\nMedian office: ${money(d.median)}` : ""),
+            tip: {fill: "#fff", stroke: "#dee2e6"},
+          }),
+          Plot.ruleX([0], {stroke: "#868e96"}),
+          Plot.tickX(rows.filter(d => d.median !== null), {
+            y: "name", x: "median", stroke: MEDIAN, strokeWidth: 2.5, insetTop: narrow ? 16 : 3, insetBottom: narrow ? 2 : 3,
+          }),
+          Plot.text(rows, {
+            y: "name", x: d => Math.max(d.amount, d.median || 0), text: d => money(d.amount),
+            dx: 8, dy: narrow ? 7 : 0, textAnchor: "start", fill: TEXT, fontSize: 11,
+          }),
+        ],
+      });
+    }
+
+    // ---- Spending by quarter, against the middle half of offices ---------------
+    function quarterChart(p, bench, width) {
+      const quarters = bench.quarters;
+      const qDate = q => new Date(+q.slice(0, 4), (+q.slice(-1) - 1) * 3 + 1, 15);
+      const band = quarters.filter(q => bench.by_quarter[q]).map(q => ({date: qDate(q), q, ...bench.by_quarter[q]}));
+      const mine = quarters.map(q => ({date: qDate(q), q, amount: p.quarters[q] ?? NaN}));
+      const served = mine.filter(d => !isNaN(d.amount));
+      const narrow = width < 600;
+      return Plot.plot({
+        width, height: narrow ? 240 : 280, marginLeft: 56, marginRight: 16,
+        style: {color: TEXT_2, fontSize: "12px"},
+        x: {label: null, type: "time", ticks: narrow ? 5 : 10},
+        y: {label: null, grid: true, tickFormat: money, ticks: 5, domain: [0, d3.max([...served.map(d => d.amount), ...band.map(d => d.p75)]) * 1.08]},
+        marks: [
+          Plot.areaY(band, {x: "date", y1: "p25", y2: "p75", fill: BAND, curve: "monotone-x"}),
+          Plot.lineY(band, {x: "date", y: "median", stroke: TEXT_2, strokeWidth: 1.5, strokeDasharray: "4,3", curve: "monotone-x"}),
+          Plot.lineY(mine, {x: "date", y: "amount", stroke: OFFICE, strokeWidth: 2}),
+          Plot.dot(served, {x: "date", y: "amount", r: 3, fill: OFFICE, stroke: "#fff", strokeWidth: 1.5}),
+          Plot.ruleY([0], {stroke: "#868e96"}),
+          Plot.tip(served, Plot.pointerX({
+            x: "date", y: "amount", fill: "#fff", stroke: "#dee2e6",
+            title: d => {
+              const b = bench.by_quarter[d.q];
+              return `${fmtQuarter(d.q)}\nThis office: ${money(d.amount)}` + (b ? `\nMedian office: ${money(b.median)}\nMiddle half: ${money(b.p25)}–${money(b.p75)}` : "");
+            },
+          })),
+        ],
+      });
+    }
+
+    // ---- Outreach by year, stacked by channel ---------------------------------
+    function outreachChart(p, bench, width) {
+      const years = bench.years.filter(y => p.years[y]);
+      const rows = years.flatMap(y => CHANNELS.map(c => ({year: y, channel: c, amount: p.years[y].outreach[c] || 0})));
+      const totals = years.map(y => ({year: y, total: d3.sum(CHANNELS, c => p.years[y].outreach[c] || 0), median: bench.by_year[y]?.outreach.median ?? null}));
+      const partial = y => y === bench.years.at(-1) && bench.quarters.filter(q => q.startsWith(y)).length < 4;
+      const narrow = width < 600;
+      return Plot.plot({
+        width, height: 240, marginLeft: 56, marginTop: 20,
+        style: {color: TEXT_2, fontSize: "12px"},
+        x: {label: null, domain: years, padding: 0.25, tickFormat: y => (narrow ? `’${y.slice(2)}` : y) + (partial(y) ? "*" : "")},
+        y: {label: null, grid: true, tickFormat: money, ticks: 4},
+        color: {domain: CHANNELS, range: COLORS},
+        marks: [
+          Plot.barY(rows, Plot.stackY({
+            x: "year", y: "amount", fill: "channel", order: CHANNELS, stroke: "#fff", strokeWidth: 1,
+            title: d => `${d.year} · ${d.channel}: ${money(d.amount)}`, tip: {fill: "#fff", stroke: "#dee2e6"},
+          })),
+          Plot.tickY(totals.filter(d => d.median !== null), {x: "year", y: "median", stroke: MEDIAN, strokeWidth: 2.5, strokeDasharray: "3,2"}),
+          Plot.ruleY([0], {stroke: "#868e96"}),
+          narrow ? null : Plot.text(totals.filter(d => d.total > 0), {x: "year", y: d => Math.max(d.total, d.median || 0), text: d => money(d.total), dy: -8, fill: TEXT, fontSize: 11}),
+        ],
+      });
+    }
+
+    // ---- Page ---------------------------------------------------------------
+    function defaultYear(p, bench) {
+      // Latest year this office served in full; else its latest year
+      const years = bench.years.filter(y => p.years[y]);
+      const full = years.filter(y => p.years[y].full_year && bench.quarters.filter(q => q.startsWith(y)).length === 4);
+      return full.at(-1) || years.at(-1);
+    }
+
+    function render(p, bench, year) {
+      const el = document.getElementById("office");
+      const y = p.years[year], b = bench.by_year[year];
+      const quartersIn = bench.quarters.filter(q => q.startsWith(year)).length;
+      const partialNote = quartersIn < 4 ? ` (${quartersIn} quarters so far)` : "";
+      const total = Object.values(p.years).reduce((s, v) => s + v.total, 0);
+      const staff = Object.entries(y.categories).filter(([c]) => STAFF.has(c)).reduce((s, [, v]) => s + v, 0);
+      const outreach = CHANNELS.reduce((s, c) => s + (y.outreach[c] || 0), 0);
+      const fullNote = y.full_year ? "" :
+        `<p class="note">This office did not serve all of ${year}, so it is not ranked and its totals cover part of the year.</p>`;
+
+      el.innerHTML = `
+        <h2 class="title">${esc(p.name)} <span class="former">${esc(seat(p))}${p.current ? "" : " · former member"}</span></h2>
+        <p class="lede">${p.current ? `In office since at least ${fmtQuarter(p.served_first)}` : `Served ${fmtQuarter(p.served_first)} through ${fmtQuarter(p.served_last)}`};
+          ${money(total)} spent in all${p.last_quarter > p.served_last ? `, including late bills paid through ${fmtQuarter(p.last_quarter)}` : ""}.
+          The figures below are for ${year}${partialNote}.</p>
+        <div class="tiles">
+          ${tile(`Total spending, ${year}`, money(y.total),
+            y.rank ? `${y.rank === 1 ? "Highest" : `${y.rank}${ordinal(y.rank)}-highest`} of ${y.ranked} offices; ${vsMedian(y.total, b?.total.median)}` : "Not ranked: partial year")}
+          ${tile("Staff pay", pctOf(staff, y.total), b ? `of spending; median office ${(b.staff_share.median * 100).toFixed(0)}%` : "of spending")}
+          ${tile("Outreach", money(outreach), b ? `ads, town halls, mail and printing; ${vsMedian(outreach, b.outreach.median) || "median office $0"}` : "ads, town halls, mail and printing")}
+        </div>
+        ${fullNote}
+
+        <section class="card">
+          <h3>Where the money went, besides staff pay</h3>
+          <p class="dek">Spending by category in ${year}, compared with the median office that served the whole year.</p>
+          <div class="legend"><span><i style="background:${OFFICE}"></i>${esc(p.name)}</span><span><i class="tick"></i>Median office</span></div>
+          <div class="chart" id="mix-chart"></div>
+        </section>
+
+        <section class="card">
+          <h3>Spending by quarter</h3>
+          <p class="dek">Total spending in each quarter, by the quarter it was paid. The shaded band is the middle half of offices.</p>
+          <div class="legend"><span><i class="line" style="background:${OFFICE}"></i>${esc(p.name)}</span><span><i class="dash"></i>Median office</span><span><i class="band"></i>Middle half of offices</span></div>
+          <div class="chart" id="quarter-chart"></div>
+          <p class="note">Bills often arrive a quarter or more after the work, so January–March totals include the end of the previous year.</p>
+        </section>
+
+        <section class="card">
+          <h3>Outreach spending by year</h3>
+          <p class="dek">Advertising, telephone town halls, franked mail and printing. Mail and printing usually rise in election years.</p>
+          <div class="legend">${CHANNELS.map((c, i) => `<span><i style="background:${COLORS[i]}"></i>${c}</span>`).join("")}<span><i class="dash"></i>Median office</span></div>
+          <div class="chart" id="outreach-chart"></div>
+          <p class="note">Before late 2021 telephone town halls shared a code with other phone charges.${bench.quarters.filter(q => q.startsWith(bench.years.at(-1))).length < 4 ? ` *${bench.years.at(-1)} is partial.` : ""}</p>
+        </section>
+
+        <section class="card">
+          <h3>Top payees, ${year}</h3>
+          <p class="dek">The firms and people this office paid the most, leaving out staff salaries.</p>
+          ${y.vendors.length ? renderTable([
+            {label: "Payee", html: true, value: v => esc(v.vendor) + payeeNote(v.vendor)},
+            {label: "Mostly for", value: v => titleCase(v.category)},
+            {label: "Paid", num: true, value: v => money(v.amount)},
+          ], y.vendors) : '<p class="empty">No payees recorded.</p>'}
+          <p class="note">Names are merged across spellings. Payments to individuals are often staff reimbursed for travel or supplies.</p>
+        </section>
+
+        <section class="card">
+          <h3>Story leads</h3>
+          ${p.leads.length ? `<p class="dek">Anomaly-report leads that involve this office. These are statistical flags to check against the detail records, not findings of wrongdoing.</p>` +
+            p.leads.map(l => `<div class="lead">
+              <div><span class="rank">${fmtQuarter(l.report)} report, #${l.rank}</span>${l.vendor_name ? `<span class="who">${esc(l.vendor_name)}</span> · ` : ""}${money(l.amount)}</div>
+              <div class="chips">${l.signals.map(s => `<span class="chip">${esc(s)}</span>`).join("")}</div>
+              <div class="hook">${esc(l.hook)} <a href="${esc(l.file)}">leads file</a></div></div>`).join("")
+            : `<p class="empty">No leads involving this office in the anomaly reports published so far.</p>`}
+        </section>
+
+        <details><summary>Show spending by category for every year</summary>${yearTable(p, bench)}</details>
+      `;
+      const draw = () => {
+        const w = id => Math.max(300, document.getElementById(id).clientWidth);
+        document.getElementById("mix-chart").replaceChildren(mixChart(p, bench, year, w("mix-chart")));
+        document.getElementById("quarter-chart").replaceChildren(quarterChart(p, bench, w("quarter-chart")));
+        document.getElementById("outreach-chart").replaceChildren(outreachChart(p, bench, w("outreach-chart")));
+      };
+      draw();
+      return draw;
+    }
+
+    const ordinal = n => ({1: "st", 2: "nd", 3: "rd"}[(n % 100 > 10 && n % 100 < 14) ? 0 : n % 10] || "th");
+    const payeeNote = v => /^(HON|HONORABLE) /.test(v) ? '<span class="sub">Reimbursement to the member</span>'
+      : /^CITI(BANK| PCARD)/.test(v) ? '<span class="sub">House government card program (mostly travel)</span>' : "";
+
+    function yearTable(p, bench) {
+      const years = bench.years.filter(y => p.years[y]);
+      const cats = [...new Set(years.flatMap(y => Object.keys(p.years[y].categories)))].sort();
+      return renderTable([
+        {label: "Category", value: r => titleCase(r)},
+        ...years.map(y => ({label: y, num: true, value: c => p.years[y].categories[c] ? money(p.years[y].categories[c]) : "–"})),
+      ], cats) + renderTable([
+        {label: "", value: r => r},
+        ...years.map(y => ({label: y, num: true, value: () => money(p.years[y].total)})),
+      ], ["Total"]);
+    }
+
+    async function main() {
+      const [index, bench] = await Promise.all([load(`${DATA}/index.json`), load(`${DATA}/benchmarks.json`)]);
+      const byLabel = new Map(index.offices.map(o => [optionLabel(o), o]));
+      document.getElementById("office-list").replaceChildren(...index.offices.map(o => new Option(optionLabel(o))));
+      const search = document.getElementById("office-search");
+      const yearSelect = document.getElementById("year-select");
+      let profile = null, redraw = null;
+
+      const showYear = year => {
+        yearSelect.value = year;
+        redraw = render(profile, bench, year);
+        const url = new URL(location);
+        url.searchParams.set("id", profile.id);
+        url.searchParams.set("year", year);
+        history.replaceState(null, "", url);
+      };
+      const showOffice = async (id, year) => {
+        const o = index.offices.find(x => x.id === id);
+        if (!o) throw new Error(`No office with id ${id}`);
+        search.value = optionLabel(o);
+        profile = await load(`${DATA}/${id}.json`);
+        const years = bench.years.filter(y => profile.years[y]);
+        yearSelect.replaceChildren(...[...years].reverse().map(y => new Option(y, y)));
+        showYear(years.includes(year) ? year : defaultYear(profile, bench));
+      };
+
+      // Pick an office from the list (exact label), or the single match for what was typed
+      const pick = () => {
+        const v = search.value.trim();
+        let o = byLabel.get(v);
+        if (!o && v.length >= 2) {
+          const q = v.toLowerCase();
+          const hits = index.offices.filter(x => optionLabel(x).toLowerCase().includes(q));
+          if (hits.length === 1) o = hits[0];
+        }
+        if (o && o.id !== profile?.id) showOffice(o.id).catch(fail);
+      };
+      search.addEventListener("change", pick);
+      search.addEventListener("input", () => { if (byLabel.has(search.value)) pick(); });
+      yearSelect.addEventListener("change", () => showYear(yearSelect.value));
+      let t;
+      window.addEventListener("resize", () => { clearTimeout(t); t = setTimeout(() => redraw && redraw(), 150); });
+
+      const params = new URLSearchParams(location.search);
+      const start = params.get("id") || index.offices.find(o => o.current)?.id;
+      await showOffice(start, params.get("year"));
+    }
+
+    function fail(err) {
+      document.getElementById("office").innerHTML = `<p class="error">Could not load office data (${esc(err.message)}).</p>`;
+      console.error(err);
+    }
+    main().catch(fail);
+  </script>
+</body>
+</html>

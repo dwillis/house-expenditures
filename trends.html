@@ -1,0 +1,645 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>House Expenditures Trends</title>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      color: #1a1a1a;
+      background: #f8f9fa;
+      line-height: 1.6;
+    }
+
+    header {
+      background: #1a3a5c;
+      color: #fff;
+      padding: 2rem 1rem;
+      text-align: center;
+    }
+    header h1 { font-size: 1.8rem; font-weight: 700; margin-bottom: 0.25rem; }
+    header p { font-size: 1rem; opacity: 0.85; }
+    header nav { margin-top: 0.75rem; font-size: 0.95rem; }
+    header nav a { color: #fff; opacity: 0.85; margin: 0 0.5rem; }
+    header nav a[aria-current] { opacity: 1; font-weight: 600; text-decoration: underline; }
+
+    .container { max-width: 960px; margin: 0 auto; padding: 1.5rem 1rem; }
+
+    a { color: #2563eb; text-decoration: none; }
+    a:hover { text-decoration: underline; }
+
+    .intro { margin-bottom: 2rem; color: #343a40; }
+
+    .chart-card {
+      --text-primary: #1a1a1a;
+      --text-secondary: #495057;
+      --grid: #e9ecef;
+      background: #fff;
+      border: 1px solid #dee2e6;
+      border-radius: 6px;
+      padding: 1.25rem 1.25rem 1rem;
+      margin-bottom: 2rem;
+    }
+    .chart-card h2 { font-size: 1.25rem; font-weight: 600; color: #1a3a5c; line-height: 1.35; margin-bottom: 0.35rem; }
+    .chart-card .dek { color: var(--text-secondary); margin-bottom: 0.75rem; }
+    .chart-card .note { color: var(--text-secondary); font-size: 0.85rem; margin-top: 0.5rem; }
+
+    .controls { display: flex; gap: 0.75rem; align-items: center; margin-bottom: 0.5rem; flex-wrap: wrap; }
+    .controls label { font-size: 0.9rem; color: var(--text-secondary); }
+    .controls select {
+      padding: 0.3rem 0.5rem; border: 1px solid #ced4da; border-radius: 6px;
+      font-size: 0.9rem; background: #fff; color: var(--text-primary);
+    }
+
+    .legend { display: flex; gap: 1rem; flex-wrap: wrap; font-size: 0.85rem; color: var(--text-secondary); margin-bottom: 0.25rem; }
+    .legend span { display: inline-flex; align-items: center; gap: 0.35rem; }
+    .legend i { display: inline-block; width: 14px; height: 4px; border-radius: 2px; }
+    .legend i.box { height: 12px; width: 12px; border-radius: 2px; }
+    .legend i.outline { height: 12px; width: 12px; border: 1.5px solid #1a1a1a; border-radius: 2px; }
+
+    .chart svg { overflow: visible; }
+    .chart [aria-label="tip"] text { font-size: 12px; }
+
+    .group { margin-top: 1.25rem; }
+    .group:first-of-type { margin-top: 0.5rem; }
+    .group h3 { font-size: 1rem; font-weight: 600; color: var(--text-primary); }
+    .group p { font-size: 0.9rem; color: var(--text-secondary); }
+
+    details { margin-top: 0.75rem; font-size: 0.9rem; }
+    details summary { cursor: pointer; color: #2563eb; }
+    .table-wrap { max-height: 320px; overflow: auto; margin-top: 0.5rem; border: 1px solid #dee2e6; border-radius: 6px; }
+    table { width: 100%; border-collapse: collapse; background: #fff; font-size: 0.85rem; }
+    th { position: sticky; top: 0; background: #f1f3f5; text-align: left; padding: 0.4rem 0.6rem; font-weight: 600; color: #495057; }
+    td { padding: 0.35rem 0.6rem; border-top: 1px solid #eee; }
+    td.num, th.num { text-align: right; font-variant-numeric: tabular-nums; }
+
+    .error { color: #a61b1b; }
+    .vendor-detail { margin-top: 0.75rem; padding-top: 0.75rem; border-top: 1px solid #e9ecef; }
+    .vendor-detail h3 { font-size: 1rem; font-weight: 600; color: var(--text-primary); }
+    .vendor-detail p { font-size: 0.9rem; color: var(--text-secondary); margin-bottom: 0.25rem; }
+    .vendor-detail .pair { display: grid; grid-template-columns: 1fr 1fr; gap: 1.25rem; }
+    .vendor-detail h4 { font-size: 0.85rem; font-weight: 600; color: var(--text-secondary); margin-top: 0.5rem; }
+    @media (max-width: 600px) { .vendor-detail .pair { grid-template-columns: 1fr; gap: 0.25rem; } }
+
+    footer {
+      text-align: center;
+      padding: 1.5rem 1rem;
+      font-size: 0.85rem;
+      color: #6c757d;
+      border-top: 1px solid #dee2e6;
+    }
+    footer a { color: #495057; }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>House Expenditures Data</h1>
+    <p>Enriched U.S. House Statement of Disbursements, Q1 2016 &ndash; present</p>
+    <nav>
+      <a href="index.html">Downloads</a>
+      <a href="trends.html" aria-current="page">Trends</a>
+      <a href="quarter.html">Quarter in Review</a>
+      <a href="office.html">Offices</a>
+    </nav>
+  </header>
+
+  <div class="container">
+    <p class="intro">
+      These charts summarize spending by the offices of House members (committees and other House
+      offices are left out), from every quarterly Statement of Disbursements since 2016. All amounts
+      are in nominal dollars, not adjusted for inflation.
+    </p>
+
+    <section class="chart-card" id="outreach">
+      <h2>Advertising is now House offices' biggest outreach cost</h2>
+      <p class="dek">
+        Offices spent more on ads than on franked mail or printing in the first three quarters of 2026.
+        In 2016 ads cost a fraction of either. Mail and printing still jump in every election year (shaded).
+      </p>
+      <div class="legend" id="outreach-legend"></div>
+      <div class="chart" id="outreach-chart"></div>
+      <p class="note">
+        Telephone town halls got their own line item in late 2021. Before that they were recorded in a
+        combined phone code of about the same size, which this line uses, so figures before 2021 Q4 also
+        include other phone charges.
+        Data: <a href="output/aggregates/outreach_channels.json">outreach_channels.json</a>.
+      </p>
+      <details><summary>Show data table</summary><div class="table-wrap" id="outreach-table"></div></details>
+    </section>
+
+    <section class="chart-card" id="vendors">
+      <h2 id="vendors-title">Which firms House offices pay</h2>
+      <p class="dek" id="vendors-dek"></p>
+      <div class="controls">
+        <label for="vendors-market">Market</label>
+        <select id="vendors-market"></select>
+        <label for="vendors-vendor">Highlight</label>
+        <select id="vendors-vendor"></select>
+      </div>
+      <div class="chart" id="vendors-chart"></div>
+      <div class="vendor-detail" id="vendors-detail"></div>
+      <p class="note" id="vendors-note"></p>
+      <details><summary>Show data table</summary><div class="table-wrap" id="vendors-table"></div></details>
+    </section>
+
+    <section class="chart-card" id="calendar">
+      <h2>Outreach bills peak in January, and in September of election years</h2>
+      <p class="dek">
+        Each cell is one month's outreach spending, by the date each bill was paid. In election years spending
+        builds through September and drops after Election Day (outlined).
+      </p>
+      <div class="controls">
+        <label for="calendar-channel">Show</label>
+        <select id="calendar-channel"></select>
+      </div>
+      <div class="legend"><span><i class="outline"></i>Election month</span></div>
+      <div class="chart" id="calendar-chart"></div>
+      <p class="note">
+        Payment dates lag behind mailings and ad runs, so a bill paid in September may be for work done in
+        the summer. Only accounts-payable records carry dates; other adjustments are left out.
+        Data: <a href="output/aggregates/monthly_outreach.json">monthly_outreach.json</a>.
+      </p>
+      <details><summary>Show data table</summary><div class="table-wrap" id="calendar-table"></div></details>
+    </section>
+
+    <section class="chart-card" id="line-items">
+      <h2>In late 2021 the House reorganized how it labels office spending</h2>
+      <p class="dek">
+        Each bar shows when a line item was in use. Old catch-all codes ended in 2021 and more specific ones
+        replaced them, so comparisons across 2021 need to combine the old and new codes.
+      </p>
+      <div class="legend">
+        <span><i class="box" style="background:#257de0"></i>Still in use</span>
+        <span><i class="box" style="background:#adb5bd"></i>No longer used</span>
+      </div>
+      <div id="line-items-chart"></div>
+      <p class="note">
+        Shows line items with at least $200,000 in spending that started or stopped after Q1 2016. Staff pay
+        codes are job titles and are left out, except the paid intern program.
+        Data: <a href="output/aggregates/line_items.json">line_items.json</a>,
+        groupings in <a href="annotations.json">annotations.json</a>.
+      </p>
+      <details><summary>Show data table</summary><div class="table-wrap" id="line-items-table"></div></details>
+    </section>
+  </div>
+
+  <footer>
+    Source: <a href="https://www.house.gov/the-house-explained/open-government/statement-of-disbursements">U.S. House of Representatives</a>.
+    Code on <a href="https://github.com/dwillis/house-expenditures">GitHub</a>.
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/d3@7"></script>
+  <script src="https://cdn.jsdelivr.net/npm/@observablehq/plot@0.6"></script>
+  <script>
+    // Categorical slots 1-4 of the validated reference palette, in fixed order.
+    const CHANNELS = ["Advertising", "Telephone town halls", "Franked mail", "Printing and mailers"];
+    const COLORS = ["#257de0", "#f47230", "#00b894", "#f2a600"];
+    const TEXT = "#1a1a1a";
+    const TEXT_2 = "#495057";
+    const MONTHS = ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"];
+
+    const quarterStart = q => new Date(+q.slice(0, 4), (+q.slice(-1) - 1) * 3, 1);
+    const quarterEnd = q => new Date(+q.slice(0, 4), (+q.slice(-1)) * 3, 1);
+    const fmtQuarter = q => `${q.slice(0, 4)} Q${q.slice(-1)}`;
+    const money = v => {
+      const a = Math.abs(v);
+      if (a >= 1e6) return `$${(v / 1e6).toFixed(1)}M`;
+      if (a >= 1e3) return `$${Math.round(v / 1e3).toLocaleString()}K`;
+      return `$${Math.round(v).toLocaleString()}`;
+    };
+
+    function renderTable(el, columns, rows) {
+      const table = document.createElement("table");
+      const head = table.createTHead().insertRow();
+      for (const c of columns) {
+        const th = document.createElement("th");
+        th.textContent = c.label;
+        if (c.num) th.className = "num";
+        head.appendChild(th);
+      }
+      const body = table.createTBody();
+      for (const r of rows) {
+        const tr = body.insertRow();
+        for (const c of columns) {
+          const td = tr.insertCell();
+          td.textContent = c.value(r);
+          if (c.num) td.className = "num";
+        }
+      }
+      el.replaceChildren(table);
+    }
+
+    function legend(el) {
+      el.innerHTML = CHANNELS.map((c, i) =>
+        `<span><i style="background:${COLORS[i]}"></i>${c}</span>`).join("");
+    }
+
+    // Spread end-of-line labels apart so they never overlap (minGap in data units).
+    function spreadLabels(points, minGap) {
+      const sorted = [...points].sort((a, b) => a.y - b.y);
+      for (let i = 1; i < sorted.length; i++) {
+        if (sorted[i].labelY - sorted[i - 1].labelY < minGap) sorted[i].labelY = sorted[i - 1].labelY + minGap;
+      }
+      return points;
+    }
+
+    // ---- Chart 1: outreach channels by quarter --------------------------------
+    function drawOutreach(data, annotations, width) {
+      const rows = data.map(d => ({...d, date: quarterStart(d.quarter), m: d.amount / 1e6}));
+      const maxY = d3.max(rows, d => d.m);
+      const lastQ = d3.max(rows, d => d.quarter);
+      const ends = spreadLabels(
+        rows.filter(d => d.quarter === lastQ).map(d => ({...d, y: d.m, labelY: d.m})),
+        maxY * 0.065
+      );
+      const elections = annotations.elections.map(d => +d.slice(0, 4));
+      const byQuarter = d3.groups(rows, d => d.quarter).map(([q, items]) => ({
+        quarter: q,
+        date: quarterStart(q),
+        top: d3.max(items, d => d.m),
+        text: [fmtQuarter(q), ...CHANNELS.map(c => {
+          const it = items.find(d => d.channel === c);
+          return `${c}: ${money(it ? it.amount : 0)}`;
+        })].join("\n"),
+      }));
+
+      // Narrow screens: no end-of-line labels (the legend sits right above) and short years
+      const narrow = width < 600;
+      return Plot.plot({
+        width,
+        height: narrow ? 320 : 380,
+        marginLeft: 48,
+        marginRight: narrow ? 12 : 150,
+        style: {color: TEXT_2, fontSize: "12px"},
+        x: {label: null, ticks: narrow ? 4 : undefined},
+        y: {label: null, grid: true, tickFormat: d => `$${d}M`, nice: true},
+        color: {domain: CHANNELS, range: COLORS},
+        marks: [
+          Plot.rect(elections, {
+            x1: y => new Date(y, 0, 1), x2: y => new Date(y + 1, 0, 1),
+            fill: "#f1f3f5",
+          }),
+          Plot.text(elections, {
+            x: y => new Date(y, 6, 1), frameAnchor: "top", dy: -6,
+            text: y => narrow ? `'${String(y).slice(2)}` : `${y}`, fill: TEXT_2, fontSize: 11,
+          }),
+          Plot.ruleY([0], {stroke: "#ced4da"}),
+          Plot.lineY(rows, {x: "date", y: "m", stroke: "channel", strokeWidth: 2}),
+          Plot.dot(ends, {x: "date", y: "m", fill: "channel", r: 4, stroke: "#fff", strokeWidth: 2}),
+          narrow ? null : Plot.text(ends, {
+            x: "date", y: "labelY", text: d => `${d.channel} ${money(d.amount)}`,
+            dx: 8, textAnchor: "start", fill: TEXT, fontSize: 12,
+          }),
+          Plot.ruleX(byQuarter, Plot.pointerX({x: "date", stroke: "#adb5bd"})),
+          Plot.tip(byQuarter, Plot.pointerX({
+            x: "date", y: "top", title: "text",
+            fill: "#fff", stroke: "#dee2e6", textPadding: 8,
+          })),
+        ],
+      });
+    }
+
+    // ---- Chart 2: monthly calendar heatmap ------------------------------------
+    function drawCalendar(data, annotations, channel, width) {
+      const pick = channel === "All outreach" ? data : data.filter(d => d.channel === channel);
+      const cells = d3.rollups(pick, v => d3.sum(v, d => d.amount), d => d.month)
+        .map(([month, amount]) => ({
+          month, amount,
+          year: +month.slice(0, 4),
+          m: +month.slice(5, 7),
+        }));
+      const years = d3.range(d3.min(cells, d => d.year), d3.max(cells, d => d.year) + 1);
+      const electionCells = annotations.elections.map(d => ({year: +d.slice(0, 4), m: +d.slice(5, 7)}))
+        .filter(d => cells.some(c => c.year === d.year && c.m === d.m));
+
+      return Plot.plot({
+        width,
+        height: 40 + years.length * 30,
+        marginLeft: 48,
+        padding: 0,
+        style: {color: TEXT_2, fontSize: "12px"},
+        x: {label: null, domain: d3.range(1, 13), tickFormat: m => MONTHS[m - 1], axis: "top", tickSize: 0},
+        y: {label: null, domain: years, tickFormat: d => `${d}`, tickSize: 0},
+        color: {
+          type: "linear", range: ["#cce3fd", "#0e3d7e"], interpolate: "lab",
+          legend: true, label: "Spending per month", tickFormat: d => money(d), width: 280,
+        },
+        marks: [
+          Plot.cell(cells, {
+            x: "m", y: "year", fill: "amount", inset: 1.5, rx: 3,
+            title: d => `${MONTHS[d.m - 1]} ${d.year}\n${channel}: ${money(d.amount)}`,
+            tip: {fill: "#fff", stroke: "#dee2e6"},
+          }),
+          Plot.cell(electionCells, {x: "m", y: "year", fill: null, stroke: TEXT, strokeWidth: 1.5, inset: 0.5, rx: 3}),
+        ],
+      });
+    }
+
+    // ---- Chart 3: line item lifespans -----------------------------------------
+    function lineItemGroups(items, annotations) {
+      const byCode = new Map(items.codes.map(c => [c.description, c]));
+      const used = new Set();
+      const groups = annotations.line_item_groups.map(g => {
+        const codes = g.codes.filter(c => byCode.has(c)).map(c => byCode.get(c));
+        codes.forEach(c => used.add(c.description));
+        return {name: g.name, note: g.note, codes};
+      });
+      const other = items.codes.filter(c => !used.has(c.description));
+      if (other.length) groups.push({name: "Other line items", note: "Line items that started or stopped on their own.", codes: other});
+      return groups.filter(g => g.codes.length);
+    }
+
+    function drawLineItems(container, items, annotations, width) {
+      const groups = lineItemGroups(items, annotations);
+      const domain = [quarterStart(items.first_quarter), quarterEnd(items.last_quarter)];
+      const reorg = annotations.events.find(e => e.label.startsWith("House reorganizes"));
+      container.replaceChildren();
+      groups.forEach((g, i) => {
+        const wrap = document.createElement("div");
+        wrap.className = "group";
+        wrap.innerHTML = `<h3></h3><p></p>`;
+        wrap.querySelector("h3").textContent = g.name;
+        wrap.querySelector("p").textContent = g.note;
+        const rows = g.codes.map(c => ({
+          ...c,
+          start: quarterStart(c.first_quarter),
+          end: quarterEnd(c.last_quarter),
+          status: c.last_quarter === items.last_quarter ? "Still in use" : "No longer used",
+        }));
+        // On narrow screens, labels go above each bar instead of in a left margin
+        const narrow = width < 600;
+        const rowHeight = narrow ? 40 : 26;
+        wrap.appendChild(Plot.plot({
+          width,
+          height: 28 + rows.length * rowHeight + (i === groups.length - 1 ? 24 : 0),
+          marginLeft: narrow ? 8 : 250,
+          marginRight: narrow ? 8 : 20,
+          marginTop: 4,
+          marginBottom: i === groups.length - 1 ? 28 : 4,
+          style: {color: TEXT_2, fontSize: "12px"},
+          x: {domain, label: null, axis: i === groups.length - 1 ? "bottom" : null, ticks: narrow ? 5 : undefined},
+          y: {label: null, domain: rows.map(r => r.description), tickSize: 0, axis: narrow ? null : "left"},
+          color: {domain: ["Still in use", "No longer used"], range: ["#257de0", "#adb5bd"]},
+          marks: [
+            Plot.ruleX(reorg ? [new Date(reorg.date)] : [], {stroke: "#868e96", strokeDasharray: "3,3"}),
+            narrow ? Plot.text(rows, {
+              y: "description", text: "description", frameAnchor: "left",
+              textAnchor: "start", dy: -12, fill: TEXT_2, fontSize: 11,
+            }) : null,
+            Plot.barX(rows, {
+              x1: "start", x2: "end", y: "description", fill: "status", rx: 4,
+              insetTop: narrow ? 18 : 6, insetBottom: narrow ? 4 : 6,
+              title: d => `${d.description}\n${fmtQuarter(d.first_quarter)} – ${fmtQuarter(d.last_quarter)}` +
+                `\n${money(d.total)} across ${d.rows.toLocaleString()} records`,
+              tip: {fill: "#fff", stroke: "#dee2e6"},
+            }),
+          ],
+        }));
+        container.appendChild(wrap);
+      });
+      return groups;
+    }
+
+    // ---- Chart: vendor rankings by year (bump chart) ---------------------------
+    const HIGHLIGHT = "#257de0";   // categorical slot 1
+    const MUTED = "#adb5bd";
+    const VENDOR_STORIES = {
+      outreach: {
+        title: "Two firms that were small players before 2022 now lead House outreach spending",
+        dek: "Amplify, which first billed House offices in 2019, and The AEJ Group, which started in 2021, " +
+          "sell ads, telephone town halls and mail. They passed the franking firms that led most years " +
+          "before 2022, and each has been paid by more than 100 offices a year since 2025.",
+        note: "Ranked by spending on advertising, telephone town halls, franked mail and printing; " +
+          "postage, phone carriers, card-program payments and government printers are left out. Before " +
+          "late 2021 the town hall code also held other phone charges. Leidos and Fireside21, which also " +
+          "sell constituent-mail software, lead 2020 because they billed for phone town halls when " +
+          "offices could not hold meetings in person, most of it in April through June.",
+        start: "AMPLIFY",
+      },
+      technology: {
+        title: "Leidos has led office technology for a decade, while Indigov took iConstituent's place",
+        dek: "Leidos, which took over Lockheed Martin's government IT business in 2016, has been paid by " +
+          "more than 250 offices every year. iConstituent went from 102 offices in 2016 to none after 2021; " +
+          "Indigov, which started in 2020, reached second place in 2025.",
+        note: "Ranked by spending on technology service contracts and web, hosting and email services, " +
+          "where constituent-mail systems (CRMs) and IT support firms bill.",
+        start: "INDIGOVERN",
+      },
+    };
+
+    function vendorSeries(market, years) {
+      // One point per vendor per year; ranks outside the top list become gaps in the line
+      const top = market.top;
+      return market.vendors.flatMap(v => years.map(y => {
+        const d = v.years[y];
+        return {
+          vendor: v.vendor, name: v.name, year: y,
+          rank: d && d.rank <= top ? d.rank : NaN,
+          amount: d ? d.amount : 0, offices: d ? d.offices : 0,
+          share: d ? d.amount / market.totals[y] : 0,
+        };
+      }));
+    }
+
+    function drawVendorRanks(data, market, selected, width) {
+      const years = data.years;
+      const first = years[0], last = years[years.length - 1];
+      const partial = data.quarters_per_year[last] < 4;
+      const narrow = width < 600;
+      const rows = vendorSeries({...market, top: data.vendors_per_year}, years);
+      const shown = rows.filter(d => !isNaN(d.rank));
+      const sel = shown.filter(d => d.vendor === selected);
+      const label = d => narrow && d.name.length > 18 ? d.name.slice(0, 17) + "…" : d.name;
+      const tip = d => `${d.name}, ${d.year}${d.year === last && partial ? " (Q1–Q3)" : ""}\n` +
+        `Rank ${d.rank} · ${money(d.amount)} · ${(d.share * 100).toFixed(1)}% of market\n` +
+        `Paid by ${d.offices} office${d.offices === 1 ? "" : "s"}`;
+      return Plot.plot({
+        width,
+        height: narrow ? 340 : 380,
+        marginLeft: narrow ? 28 : 190,
+        marginRight: narrow ? 140 : 190,
+        marginTop: 10,
+        marginBottom: 24,
+        style: {color: TEXT_2, fontSize: "12px"},
+        x: {
+          type: "point", domain: years, label: null,
+          // Every other year on narrow screens, always including the last
+          ticks: narrow ? years.filter((y, i) => (years.length - 1 - i) % 2 === 0) : years,
+          tickFormat: y => (narrow ? `’${y.slice(2)}` : y) + (y === last && partial ? "*" : ""),
+        },
+        y: {domain: [1, data.vendors_per_year], reverse: true, insetTop: 6, insetBottom: 14, axis: narrow ? "left" : null, label: null, ticks: data.vendors_per_year, tickFormat: d => `#${d}`},
+        marks: [
+          Plot.line(rows, {x: "year", y: "rank", z: "vendor", stroke: MUTED, strokeWidth: 1.5, strokeOpacity: 0.7}),
+          Plot.line(rows.filter(d => d.vendor === selected), {x: "year", y: "rank", stroke: HIGHLIGHT, strokeWidth: 3}),
+          Plot.dot(shown, {x: "year", y: "rank", r: 4, fill: d => d.vendor === selected ? HIGHLIGHT : MUTED, stroke: "#fff", strokeWidth: 2}),
+          Plot.dot(sel, {x: "year", y: "rank", r: 5.5, fill: HIGHLIGHT, stroke: "#fff", strokeWidth: 2}),
+          // Direct labels: the top list at each end of the chart
+          narrow ? null : Plot.text(shown.filter(d => d.year === first), {
+            x: "year", y: "rank", text: d => `${label(d)}  ${d.rank}`, dx: -10, textAnchor: "end",
+            fill: d => d.vendor === selected ? TEXT : TEXT_2, fontWeight: 400,
+          }),
+          Plot.text(shown.filter(d => d.year === last), {
+            x: "year", y: "rank", text: d => `${d.rank}  ${label(d)}`, dx: 10, textAnchor: "start",
+            fill: d => d.vendor === selected ? TEXT : TEXT_2,
+          }),
+          // Hover and click target bigger than the dots
+          Plot.dot(shown, Plot.pointer({x: "year", y: "rank", r: 12, fill: "transparent", title: tip, tip: {fill: "#fff", stroke: "#dee2e6"}, maxRadius: 20})),
+        ],
+      });
+    }
+
+    function drawVendorDetail(el, data, market, vendor, width) {
+      const v = market.vendors.find(d => d.vendor === vendor);
+      if (!v) { el.replaceChildren(); return; }
+      const years = data.years, last = years[years.length - 1];
+      const partial = data.quarters_per_year[last] < 4;
+      const rows = years.map(y => ({year: y, amount: v.years[y]?.amount || 0, offices: v.years[y]?.offices || 0}));
+      const active = rows.filter(d => d.amount > 0);
+      const peak = d3.greatest(rows, d => d.amount);
+      const lastRow = rows[rows.length - 1];
+      const half = width < 600 ? width : (width - 20) / 2;
+      const yearLabel = y => `’${y.slice(2)}` + (y === last && partial ? "*" : "");
+      const small = (key, fmt, title) => Plot.plot({
+        width: half, height: 150, marginLeft: 48, marginTop: 16,
+        style: {color: TEXT_2, fontSize: "11px"},
+        x: {type: "band", domain: years, label: null, tickFormat: yearLabel, padding: 0.25},
+        y: {label: null, grid: true, ticks: 3, tickFormat: fmt},
+        marks: [
+          Plot.barY(rows, {x: "year", y: key, fill: HIGHLIGHT, rx: 2, title: d => `${d.year}: ${title(d)}`, tip: {fill: "#fff", stroke: "#dee2e6"}}),
+          Plot.ruleY([0], {stroke: "#868e96"}),
+          // Label only the peak and the latest year
+          Plot.text(rows.filter(d => d[key] > 0 && (d === lastRow || d[key] === d3.max(rows, r => r[key]))), {
+            x: "year", y: key, text: d => fmt(d[key]), dy: -7, fill: TEXT, fontSize: 11,
+          }),
+        ],
+      });
+      const firstYear = active[0]?.year;
+      const lastYear = active[active.length - 1]?.year;
+      el.innerHTML = `<h3>${v.name}</h3><p>${money(v.total)} from House offices in this market` +
+        (firstYear ? `, ${firstYear === lastYear ? `in ${firstYear}` : `${firstYear}–${lastYear}`}` : "") +
+        `. Peak year: ${peak.year} (${money(peak.amount)}, ${peak.offices} offices).</p>` +
+        `<div class="pair"><div><h4>Spending by year</h4><div data-k="amount"></div></div>` +
+        `<div><h4>Offices that paid it</h4><div data-k="offices"></div></div></div>`;
+      el.querySelector('[data-k="amount"]').append(small("amount", d => money(d), d => money(d.amount)));
+      el.querySelector('[data-k="offices"]').append(small("offices", d => String(d), d => `${d.offices} offices`));
+    }
+
+    // ---- Load and render ------------------------------------------------------
+    async function load(path) {
+      const res = await fetch(path);
+      if (!res.ok) throw new Error(`${path}: ${res.status}`);
+      return res.json();
+    }
+
+    async function main() {
+      const [outreach, monthly, items, annotations, vendorData] = await Promise.all([
+        load("output/aggregates/outreach_channels.json"),
+        load("output/aggregates/monthly_outreach.json"),
+        load("output/aggregates/line_items.json"),
+        load("annotations.json"),
+        load("output/aggregates/vendor_markets.json"),
+      ]);
+
+      legend(document.getElementById("outreach-legend"));
+      const select = document.getElementById("calendar-channel");
+      for (const c of ["All outreach", ...CHANNELS]) select.add(new Option(c, c));
+
+      const outreachEl = document.getElementById("outreach-chart");
+      const calendarEl = document.getElementById("calendar-chart");
+      const itemsEl = document.getElementById("line-items-chart");
+      const widthOf = el => Math.max(320, el.clientWidth);
+
+      // Vendor rankings: a market picker, a vendor picker (also set by clicking a dot), and detail
+      const vendorsEl = document.getElementById("vendors-chart");
+      const detailEl = document.getElementById("vendors-detail");
+      const marketSelect = document.getElementById("vendors-market");
+      const vendorSelect = document.getElementById("vendors-vendor");
+      for (const m of vendorData.markets) marketSelect.add(new Option(m.name, m.id));
+      const vendorState = {market: vendorData.markets[0], vendor: null};
+      const drawVendors = () => {
+        const {market, vendor} = vendorState;
+        const chart = drawVendorRanks(vendorData, market, vendor, widthOf(vendorsEl));
+        chart.addEventListener("click", () => {
+          if (chart.value && chart.value.vendor !== vendorState.vendor) setVendor(chart.value.vendor);
+        });
+        vendorsEl.replaceChildren(chart);
+        drawVendorDetail(detailEl, vendorData, market, vendor, widthOf(detailEl));
+      };
+      const setVendor = vendor => {
+        vendorState.vendor = vendor;
+        vendorSelect.value = vendor;
+        drawVendors();
+      };
+      const setMarket = id => {
+        const market = vendorData.markets.find(m => m.id === id);
+        const story = VENDOR_STORIES[id];
+        vendorState.market = market;
+        document.getElementById("vendors-title").textContent = story.title;
+        document.getElementById("vendors-dek").textContent = story.dek;
+        document.getElementById("vendors-note").innerHTML = `${story.note} ` +
+          (vendorData.quarters_per_year[vendorData.years.at(-1)] < 4
+            ? `*${vendorData.years.at(-1)} covers ${vendorData.quarters_per_year[vendorData.years.at(-1)]} quarters so far. ` : "") +
+          `Vendor names are merged across spellings. Data: <a href="output/aggregates/vendor_markets.json">vendor_markets.json</a>.`;
+        vendorSelect.replaceChildren(...market.vendors.map(v => new Option(v.name, v.vendor)));
+        renderTable(document.getElementById("vendors-table"), [
+          {label: "Vendor", value: r => r.name},
+          ...vendorData.years.map(y => ({label: y, num: true, value: r => r.years[y] ? money(r.years[y].amount) : "–"})),
+          {label: "Total", num: true, value: r => money(r.total)},
+        ], market.vendors);
+        setVendor(market.vendors.some(v => v.vendor === story.start) ? story.start : market.vendors[0].vendor);
+      };
+      marketSelect.addEventListener("change", () => setMarket(marketSelect.value));
+      vendorSelect.addEventListener("change", () => setVendor(vendorSelect.value));
+      setMarket(marketSelect.value);
+
+      const draw = () => {
+        drawVendors();
+        outreachEl.replaceChildren(drawOutreach(outreach, annotations, widthOf(outreachEl)));
+        calendarEl.replaceChildren(drawCalendar(monthly, annotations, select.value, widthOf(calendarEl)));
+        drawLineItems(itemsEl, items, annotations, widthOf(itemsEl));
+      };
+      draw();
+      select.addEventListener("change", () =>
+        calendarEl.replaceChildren(drawCalendar(monthly, annotations, select.value, widthOf(calendarEl))));
+      let resizeTimer;
+      window.addEventListener("resize", () => { clearTimeout(resizeTimer); resizeTimer = setTimeout(draw, 150); });
+
+      // Table views
+      const wide = d3.groups(outreach, d => d.quarter).map(([q, it]) => ({
+        quarter: q, ...Object.fromEntries(it.map(d => [d.channel, d.amount])),
+      })).reverse();
+      renderTable(document.getElementById("outreach-table"), [
+        {label: "Quarter", value: r => fmtQuarter(r.quarter)},
+        ...CHANNELS.map(c => ({label: c, num: true, value: r => money(r[c] || 0)})),
+      ], wide);
+
+      const monthWide = d3.groups(monthly, d => d.month).map(([m, it]) => ({
+        month: m, ...Object.fromEntries(it.map(d => [d.channel, d.amount])),
+      })).reverse();
+      renderTable(document.getElementById("calendar-table"), [
+        {label: "Month", value: r => `${MONTHS[+r.month.slice(5) - 1]} ${r.month.slice(0, 4)}`},
+        ...CHANNELS.map(c => ({label: c, num: true, value: r => money(r[c] || 0)})),
+      ], monthWide);
+
+      renderTable(document.getElementById("line-items-table"), [
+        {label: "Line item", value: r => r.description},
+        {label: "Category", value: r => r.category},
+        {label: "First", value: r => fmtQuarter(r.first_quarter)},
+        {label: "Last", value: r => fmtQuarter(r.last_quarter)},
+        {label: "Records", num: true, value: r => r.rows.toLocaleString()},
+        {label: "Total", num: true, value: r => money(r.total)},
+      ], items.codes);
+    }
+
+    main().catch(err => {
+      for (const id of ["outreach-chart", "vendors-chart", "calendar-chart", "line-items-chart"]) {
+        document.getElementById(id).innerHTML = `<p class="error">Could not load chart data (${err.message}).</p>`;
+      }
+      console.error(err);
+    });
+  </script>
+</body>
+</html>

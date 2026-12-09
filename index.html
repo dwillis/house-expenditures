@@ -23,6 +23,9 @@
 
     header h1 { font-size: 1.8rem; font-weight: 700; margin-bottom: 0.25rem; }
     header p { font-size: 1rem; opacity: 0.85; }
+    header nav { margin-top: 0.75rem; font-size: 0.95rem; }
+    header nav a { color: #fff; opacity: 0.85; margin: 0 0.5rem; }
+    header nav a[aria-current] { opacity: 1; font-weight: 600; text-decoration: underline; }
 
     .container { max-width: 960px; margin: 0 auto; padding: 1.5rem 1rem; }
 
@@ -297,6 +300,12 @@
   <header>
     <h1>House Expenditures Data</h1>
     <p>Enriched U.S. House Statement of Disbursements, Q1 2016 &ndash; present</p>
+    <nav>
+      <a href="index.html" aria-current="page">Downloads</a>
+      <a href="trends.html">Trends</a>
+      <a href="quarter.html">Quarter in Review</a>
+      <a href="office.html">Offices</a>
+    </nav>
   </header>
 
   <div class="container">
